@@ -84,6 +84,11 @@ code {
   background: #3a3a3a;
 }
 
+.scrollbar-thin {
+  scrollbar-color: #2f2b24 #0a0a0a;
+  scrollbar-width: thin;
+}
+
 /* Film grain overlay */
 .grain::before {
   content: "";
@@ -201,13 +206,13 @@ code {
 }
 
 .lb-backdrop {
-  animation: lb-fade 0.25s ease-out;
-  background: rgba(0, 0, 0, 0.96);
+  animation: lb-fade 0.14s ease-out;
+  background: #050505;
   display: flex;
   flex-direction: column;
   inset: 0;
   position: fixed;
-  z-index: 80;
+  z-index: 90;
 }
 
 .lb-img-wrap {

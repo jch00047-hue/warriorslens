@@ -50,9 +50,9 @@ const AnimatedStat = ({ value, label }) => {
   }, [value]);
 
   return (
-    <div ref={ref} className="py-5 lg:py-6 px-5 first:pl-0">
+    <div ref={ref} className="py-5 lg:py-6 px-4 sm:px-5">
       <div className="font-display text-2xl lg:text-3xl text-[#f1ecdf] tabular-nums">{display}</div>
-      <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275] mt-1">
+      <div className="font-mono-x text-[10px] tracking-[0.22em] text-[#8a8275] mt-1">
         {label.toUpperCase()}
       </div>
     </div>
@@ -220,7 +220,7 @@ const Hero = () => {
 
       {/* Stats bar */}
       <div className="relative z-10 border-t border-white/10 bg-[#0a0a0a]/60 backdrop-blur-sm">
-        <div className="max-w-[1500px] mx-auto px-6 lg:px-10 grid grid-cols-3 lg:grid-cols-6 divide-x divide-white/10">
+        <div className="max-w-[1500px] mx-auto px-6 lg:px-10 grid grid-cols-2 lg:grid-cols-6 divide-x divide-y lg:divide-y-0 divide-white/10">
           {(hero.stats || [])
             .filter((s) => !s.hidden)
             .map((s) => (

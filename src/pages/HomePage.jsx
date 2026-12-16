@@ -198,7 +198,9 @@ const HomePage = () => {
                             {story.title}
                           </div>
                           <div className="font-mono-x text-[9.5px] tracking-[0.18em] text-[#8a8275] truncate mt-0.5">
-                            {String(story.subtitle || story.location || "COLLECTION").toUpperCase()}
+                            {String(story.subtitle || story.location || "COLLECTION")
+                              .replace(/^Description:\s*/i, "")
+                              .toUpperCase()}
                           </div>
                         </div>
                       </div>
@@ -228,6 +230,7 @@ const HomePage = () => {
                       alt={previewStory.title}
                       loading="eager"
                       className="w-full h-full object-cover"
+                      style={{ objectPosition: "center 22%" }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent" />
                     <div className="absolute top-3 left-3 font-mono-x text-[9.5px] tracking-[0.22em] text-[#c9a961] bg-[#0a0a0a]/90 border border-[#c9a961]/30 px-2.5 py-1">
