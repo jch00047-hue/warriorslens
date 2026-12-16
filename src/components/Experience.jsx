@@ -1,44 +1,79 @@
 import React from "react";
 import { useContent } from "../data/ContentProvider";
+import CollapsibleSection from "./common/CollapsibleSection";
 
 const Experience = () => {
-  const { experience } = useContent();
+  const { experience, sectionMeta } = useContent();
+  const num = sectionMeta?.experience?.number || "06";
+  const entries = experience?.entries || [];
+
+  const preview = (
+    <div className="grid sm:grid-cols-2 gap-3">
+      {entries.slice(0, 2).map((item, idx) => (
+        <div
+          key={`${item.year}-${idx}`}
+          className="border border-white/10 bg-[#0e0e0e] hover:border-[#c9a961]/50 transition-colors p-4"
+        >
+          <div className="flex items-baseline justify-between gap-3 mb-1">
+            <span className="font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961]">
+              {item.year}
+            </span>
+            <span className="font-mono-x text-[9px] tracking-[0.25em] text-[#8a8275] truncate">
+              {String(item.location || "").toUpperCase()}
+            </span>
+          </div>
+          <div className="font-display text-[15px] lg:text-base text-[#f1ecdf] leading-snug tracking-tight">
+            {item.role}
+          </div>
+          <div className="text-[#8a8275] text-[11.5px] leading-snug mt-1">{item.org}</div>
+        </div>
+      ))}
+    </div>
+  );
 
   return (
-    <section id="experience" className="py-24 lg:py-32">
-      <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
-        <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
-          <div className="lg:col-span-5">
-            <div className="flex items-center gap-4 mb-5">
-              <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">05 / DEPLOYMENT RECORD</span>
-            </div>
-            <h2 className="font-display text-5xl lg:text-6xl leading-[0.95] text-[#f1ecdf] tracking-tight">
-              Service <span className="italic font-light text-[#c9a961]">history.</span>
-            </h2>
-          </div>
-          <p className="lg:col-span-6 lg:col-start-7 text-[#bdb6a5] leading-relaxed">
-            Thirteen years across military police, multimedia, and public affairs — from Fort Polk patrols to Combat Camera Team Lead at the theater level.
-          </p>
-        </div>
-
-        <ol className="relative reveal">
-          {experience.entries.map((e, i) => (
-            <li key={i} className="grid lg:grid-cols-12 gap-6 lg:gap-10 py-8 lg:py-10 border-t border-white/10 first:border-t-0 group">
-              <div className="lg:col-span-3 flex items-start gap-4">
-                <span className="mt-2 inline-block w-2 h-2 bg-[#c9a961] group-hover:scale-150 transition-transform" />
-                <span className="font-mono-x text-[12px] tracking-[0.25em] text-[#c9a961]">{e.year}</span>
+    <CollapsibleSection
+      targetId="experience"
+      eyebrow={`${num} / Deployment Record`}
+      title="Service history."
+      subtitle="Thirteen years across military police, multimedia, and public affairs — from Fort Polk patrols to Combat Camera Team Lead and brigade Public Affairs."
+      meta={`${entries.length} postings`}
+      preview={preview}
+    >
+      <div className="max-w-[1500px] mx-auto px-6 lg:px-10 pb-12 lg:pb-16">
+        <ol className="grid md:grid-cols-2 auto-rows-fr gap-px bg-white/8 border border-white/8 reveal">
+          {entries.map((item, idx) => (
+            <li
+              key={`${item.year}-${idx}`}
+              className="bg-[#0a0a0a] hover:bg-[#111] transition-colors p-4 lg:p-5 group flex flex-col"
+            >
+              <div className="flex items-baseline justify-between gap-3 mb-1.5">
+                <span className="font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961]">
+                  {item.year}
+                </span>
+                <span className="font-mono-x text-[9px] tracking-[0.25em] text-[#8a8275] truncate">
+                  {String(item.location || "").toUpperCase()}
+                </span>
               </div>
-              <div className="lg:col-span-5">
-                <h3 className="font-display text-2xl lg:text-3xl text-[#f1ecdf] tracking-tight">{e.role}</h3>
-                <div className="mt-1 text-[#bdb6a5] text-sm">{e.org}</div>
-                <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275] mt-2">{e.location.toUpperCase()}</div>
-              </div>
-              <p className="lg:col-span-4 text-[#bdb6a5] leading-relaxed text-[15px]">{e.body}</p>
+              <h3 className="font-display text-base lg:text-lg text-[#f1ecdf] tracking-tight leading-snug">
+                {item.role}
+              </h3>
+              <div className="mt-0.5 mb-2 text-[#8a8275] text-[12px] leading-snug">{item.org}</div>
+              <p
+                className="text-[#bdb6a5] leading-snug text-[12.5px] overflow-hidden"
+                style={{
+                  display: "-webkit-box",
+                  WebkitLineClamp: 3,
+                  WebkitBoxOrient: "vertical"
+                }}
+              >
+                {item.body}
+              </p>
             </li>
           ))}
         </ol>
       </div>
-    </section>
+    </CollapsibleSection>
   );
 };
 

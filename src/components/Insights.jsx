@@ -1,104 +1,123 @@
 import React from "react";
-import { ArrowRight } from "lucide-react";
+import { Briefcase, Film, Target } from "lucide-react";
 import { useContent } from "../data/ContentProvider";
 
+const ICONS = [Target, Briefcase, Film];
+
 const Insights = () => {
-  const { insights } = useContent();
-  const campaigns = insights.campaigns || [];
-  const advantage = insights.advantage || {};
+  const { insights, sectionMeta } = useContent();
+  const num = sectionMeta?.insights?.number || "08";
+  const campaigns = insights?.campaigns || [];
+  const advantage = insights?.advantage;
 
   if (!campaigns.length) return null;
 
-  const words = String(insights.title || "Campaigns built on evidence.").split(" ");
-  const tail = words.pop();
-  const head = words.join(" ");
-
   return (
-    <section id="insights" className="py-24 lg:py-32">
+    <section id="insights" className="relative py-20 lg:py-28 bg-[#0a0a0a]">
       <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
-        <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
-          <div className="lg:col-span-6">
-            <div className="flex items-center gap-4 mb-5">
-              <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">
-                08 / {String(insights.eyebrow || "IMC").toUpperCase()}
-              </span>
-            </div>
-            {insights.kicker && (
-              <div className="inline-flex items-center h-7 px-3 border border-[#c9a961]/40 text-[#c9a961] font-mono-x text-[10px] tracking-[0.25em] mb-5">
-                {String(insights.kicker).toUpperCase()}
-              </div>
-            )}
-            <h2 className="font-display text-5xl lg:text-6xl leading-[0.95] text-[#f1ecdf] tracking-tight">
-              {head} <span className="italic font-light text-[#c9a961]">{tail}</span>
-            </h2>
-          </div>
-          <p className="lg:col-span-5 lg:col-start-8 text-[#bdb6a5] text-base lg:text-lg leading-relaxed">
-            {insights.intro}
-          </p>
+        <div className="flex items-center gap-4 mb-10 lg:mb-14 reveal">
+          <span className="font-mono-x text-[10px] tracking-[0.35em] text-[#c9a961]">
+            {num} / {String(insights?.eyebrow || "STRATEGY · APPLIED COURSEWORK").toUpperCase()}
+          </span>
+          <span className="h-px flex-1 bg-white/10" />
+          <span className="font-mono-x text-[10px] tracking-[0.35em] text-[#8a8275]">
+            STRATEGY · APPLIED COURSEWORK
+          </span>
         </div>
 
-        <div className="grid gap-px bg-white/10 reveal">
-          {campaigns.map((c) => (
-            <article key={c.code} className="bg-[#0a0a0a] grid lg:grid-cols-12 gap-8 p-7 lg:p-10">
-              <div className="lg:col-span-4">
-                <div className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">{c.code}</div>
-                <div className="mt-2 font-mono-x text-[10px] tracking-[0.2em] text-[#8a8275] uppercase">{c.course}</div>
-                <h3 className="mt-4 font-display text-2xl lg:text-3xl leading-tight text-[#f1ecdf]">{c.title}</h3>
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {(c.pillars || []).map((p) => (
+        <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
+          <div className="lg:col-span-7">
+            <div className="font-display text-[#c9a961] text-base tracking-[0.22em] mb-4">
+              IMC STRATEGY &amp; CAMPAIGNS
+            </div>
+            <h2 className="font-display text-5xl lg:text-7xl leading-[0.95] tracking-tight text-[#f1ecdf]">
+              Audience research, brand positioning,{" "}
+              <span className="italic font-light text-[#c9a961]">deployed.</span>
+            </h2>
+          </div>
+          <div className="lg:col-span-5 lg:pt-6">
+            <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961] mb-4">
+              {String(insights?.kicker || "").toUpperCase()}
+            </div>
+            <p className="text-[#bdb6a5] leading-relaxed text-[15px]">{insights?.intro}</p>
+          </div>
+        </div>
+
+        <div className="grid lg:grid-cols-3 gap-4 lg:gap-5 reveal">
+          {campaigns.map((camp, idx) => {
+            const Icon = ICONS[idx % ICONS.length];
+            return (
+              <article
+                key={camp.code}
+                className="relative flex flex-col bg-[#141414] border border-white/8 hover:border-[#c9a961]/60 transition-colors p-7 lg:p-8"
+              >
+                <div className="flex items-center justify-between mb-5">
+                  <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961]">
+                    CAMPAIGN {camp.code}
+                  </div>
+                  <Icon size={16} className="text-[#c9a961]" />
+                </div>
+                <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275] mb-3">
+                  {String(camp.course || "").toUpperCase()}
+                </div>
+                <h3 className="font-display text-2xl lg:text-3xl text-[#f1ecdf] leading-snug mb-4">
+                  {camp.title}
+                </h3>
+                <p className="text-[#bdb6a5] text-[14px] leading-relaxed mb-5">
+                  {camp.objective}
+                </p>
+                <div className="flex flex-wrap gap-2 mb-5">
+                  {(camp.pillars || []).map((pillar) => (
                     <span
-                      key={p}
-                      className="inline-flex items-center h-7 px-3 border border-[#c9a961]/40 text-[#c9a961] font-mono-x text-[10px] tracking-[0.2em]"
+                      key={pillar}
+                      className="font-mono-x text-[10px] tracking-[0.2em] text-[#c9a961] border border-[#c9a961]/30 px-2 py-1"
                     >
-                      {String(p).toUpperCase()}
+                      {pillar.toUpperCase()}
                     </span>
                   ))}
                 </div>
-              </div>
-
-              <div className="lg:col-span-8">
-                <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#8a8275]">OBJECTIVE</div>
-                <p className="mt-2 text-[#bdb6a5] leading-relaxed">{c.objective}</p>
-
-                <div className="mt-6 font-mono-x text-[10px] tracking-[0.3em] text-[#8a8275]">KEY DELIVERABLES</div>
-                <ul className="mt-3 grid sm:grid-cols-2 gap-2">
-                  {(c.deliverables || []).map((d) => (
-                    <li key={d} className="flex gap-2 text-sm text-[#bdb6a5] leading-relaxed">
-                      <span className="text-[#c9a961]">—</span>
-                      {d}
+                <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275] mb-2">
+                  KEY DELIVERABLES
+                </div>
+                <ul className="space-y-2 mb-6 flex-1">
+                  {(camp.deliverables || []).map((del, dIdx) => (
+                    <li key={dIdx} className="text-[#bdb6a5] text-[13.5px] leading-relaxed flex gap-3">
+                      <span className="font-mono-x text-[10px] text-[#c9a961] pt-1">
+                        {String(dIdx + 1).padStart(2, "0")}
+                      </span>
+                      <span>{del}</span>
                     </li>
                   ))}
                 </ul>
-
-                <div className="mt-6 border-l-2 border-[#c9a961] pl-4">
-                  <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961]">STRATEGIC OUTCOME</div>
-                  <p className="mt-2 text-[#e9e3d6] text-sm leading-relaxed">{c.outcome}</p>
+                <div className="pt-5 border-t border-white/8">
+                  <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] mb-2">
+                    STRATEGIC OUTCOME
+                  </div>
+                  <p className="text-[#e9e3d6] text-[13.5px] leading-relaxed italic">
+                    {camp.outcome}
+                  </p>
                 </div>
-              </div>
-            </article>
-          ))}
+              </article>
+            );
+          })}
         </div>
 
-        {advantage.title && (
-          <div className="mt-10 border border-[#c9a961]/30 bg-[#0c0c0c] p-8 lg:p-12 grid lg:grid-cols-12 gap-8 reveal">
-            <div className="lg:col-span-7">
-              <h3 className="font-display text-3xl lg:text-4xl leading-tight text-[#f1ecdf] tracking-tight">
-                {advantage.title}
+        {advantage && (
+          <div className="mt-16 lg:mt-20 grid lg:grid-cols-12 gap-10 items-start reveal">
+            <div className="lg:col-span-5">
+              <div className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961] mb-4">
+                POSITIONING STATEMENT
+              </div>
+              <h3 className="font-display text-4xl lg:text-5xl text-[#f1ecdf] leading-[1.0] tracking-tight">
+                {advantage.title.split(" ").slice(0, 2).join(" ")}{" "}
+                <span className="italic font-light text-[#c9a961]">
+                  {advantage.title.split(" ").slice(2).join(" ")}
+                </span>
               </h3>
-              <p className="mt-4 text-[#bdb6a5] leading-relaxed">{advantage.body}</p>
             </div>
-            <div className="lg:col-span-5 flex flex-col justify-between gap-6">
-              <p className="font-display italic text-xl lg:text-2xl text-[#c9a961] leading-snug">{advantage.cta}</p>
-              <a
-                href="#contact"
-                className="group inline-flex items-center justify-between gap-4 border border-white/15 hover:border-[#c9a961] transition-colors px-6 py-5"
-              >
-                <span className="font-display text-lg text-[#f1ecdf] group-hover:text-[#c9a961]">Request support.</span>
-                <ArrowRight
-                  size={18}
-                  className="text-[#5a5446] group-hover:text-[#c9a961] group-hover:translate-x-1 transition-all"
-                />
-              </a>
+            <div className="lg:col-span-7">
+              <p className="text-[#bdb6a5] text-[16px] leading-relaxed mb-5">{advantage.body}</p>
+              <p className="text-[#c9a961] font-display text-lg leading-snug">{advantage.cta}</p>
             </div>
           </div>
         )}

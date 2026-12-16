@@ -1,0 +1,2729 @@
+{
+  "site": {
+    "brand": "Warrior’s Lens",
+    "owner": "Julio C. Hernandez",
+    "rank": "SSG",
+    "branch": "U.S. Army",
+    "role": "Combat Photographer & Public Affairs Specialist",
+    "tagline": "Mission-focused operational visual narratives.",
+    "location": "Fort Bliss, TX — 5th Armored Brigade",
+    "unitName": "5th Armored Brigade",
+    "city": "El Paso",
+    "state": "TX",
+    "telemetryStation": "FT BLISS, TX • STATION ON-LINE",
+    "telemetryLine": "SSG • 31B → 25M → 25V → 46V → 46S • 5TH ARMD BDE",
+    "heroBannerLeft": "FORT BLISS, TX — 5TH ARMD BDE.",
+    "heroBannerCenter": "PORTFOLIO — VOL. 01",
+    "heroBannerRight": "IN SERVICE SINCE 2013",
+    "email": "juliochernandez18@gmail.com",
+    "emailMil": "julio.c.hernandez45.mil@army.mil",
+    "contactEmail": "juliochernandez18@gmail.com",
+    "formspreeEndpoint": "",
+    "subscribeEndpoint": "",
+    "ogImage": "/warriorslens/assets/wix-archive/wix-4f77d2e9c6ac4c5c9bffb37e106d3ab3.jpg",
+    "portraitImage": "/warriorslens/assets/wix-archive/wix-026831cb883e4b079dfb509cf68bfd81.jpg",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/julio-hernandez-634229282",
+      "dvids": "https://www.dvidshub.net/portfolio/1685082/julio-hernandez"
+    }
+  },
+  "sections": {
+    "items": [
+      {
+        "id": "work",
+        "navLabel": "Work",
+        "eyebrow": "Selected Work",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "stories",
+        "navLabel": "Stories",
+        "eyebrow": "Field Stories",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "about",
+        "navLabel": "About",
+        "eyebrow": "About",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "capabilities",
+        "navLabel": "Capabilities",
+        "eyebrow": "Capabilities",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "volunteer",
+        "navLabel": "Volunteer",
+        "eyebrow": "Featured Project / Off-Duty",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "experience",
+        "navLabel": "Experience",
+        "eyebrow": "Deployment Record",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "map",
+        "navLabel": "Map",
+        "eyebrow": "Field Map / Operational Footprint",
+        "showInNav": false,
+        "hidden": false
+      },
+      {
+        "id": "coursework",
+        "navLabel": "Coursework",
+        "eyebrow": "Academic / IMC",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "insights",
+        "navLabel": "Insights",
+        "eyebrow": "Strategy · Applied Coursework",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "field-notes",
+        "navLabel": "Blog",
+        "eyebrow": "Blog · Long Form",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "press",
+        "navLabel": "Press",
+        "eyebrow": "Press",
+        "showInNav": true,
+        "hidden": false
+      },
+      {
+        "id": "contact",
+        "navLabel": "Contact",
+        "eyebrow": "Request Support",
+        "showInNav": true,
+        "hidden": false
+      }
+    ]
+  },
+  "hero": {
+    "kickerPrefix": "WARRIOR’S LENS",
+    "kickerSuffix": "COMBAT CAMERA",
+    "firstName": "JULIO",
+    "lastName": "HERNANDEZ.",
+    "lead": "Combat Camera & Public Affairs photographer — thirteen years in uniform, an Integrated Marketing Communications framework from WVU's accelerated BS+MS program, and a body of work covering Operation Inherent Resolve, CENTCOM operations, and coalition exercises.",
+    "image": "/warriorslens/assets/wix-archive/wix-4f77d2e9c6ac4c5c9bffb37e106d3ab3.jpg",
+    "frames": [
+      {
+        "id": "p26",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2302/7615807/1000x664_q95.jpg",
+        "title": "CJTF–OIR Troop Movement — Syria",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "focal": "22% 60%",
+        "hidden": false
+      },
+      {
+        "id": "p43",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2212/7576841/1000x664_q95.jpg",
+        "title": "Telemark Battalion — Smoke Grenade Rehearsal",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "focal": "18% 45%",
+        "hidden": false
+      },
+      {
+        "id": "p44",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7580217/1000x664_q95.jpg",
+        "title": "Alpha Co. — Observation Post, Al Asad",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "focal": "62% 50%",
+        "hidden": false
+      },
+      {
+        "id": "p45",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7588437/1000x664_q95.jpg",
+        "title": "Telemark Battalion — Key Leader Engagement",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "focal": "78% 50%",
+        "hidden": false
+      }
+    ],
+    "stats": [
+      {
+        "value": "13+",
+        "label": "Years In Service",
+        "hidden": false
+      },
+      {
+        "value": "2",
+        "label": "Deployments",
+        "hidden": false
+      },
+      {
+        "value": "Multi",
+        "label": "TDY Missions",
+        "hidden": false
+      },
+      {
+        "value": "483",
+        "label": "DVIDS Assets",
+        "hidden": false
+      }
+    ]
+  },
+  "marquee": {
+    "items": [
+      "U.S. ARMY",
+      "DEPT. OF DEFENSE",
+      "CJTF–OIR",
+      "NAVCENT",
+      "55TH COMCAM",
+      "5TH ARMORED BRIGADE",
+      "DVIDS",
+      "DINFOS",
+      "PUBLIC AFFAIRS"
+    ]
+  },
+  "about": {
+    "eyebrow": "About",
+    "heading": "From patrol leader to combat camera — telling the Army’s story.",
+    "body": [
+      "I am Staff Sgt. Julio C. Hernandez, U.S. Army. I enlisted in March 2013 as a Military Police Soldier, beginning my career at Fort Polk (now Fort Johnson), Louisiana, in roles from assistant gunner to senior patrol officer and team leader.",
+      "I served in Korea in 2016 as a patrol and radiotelephone operator, then at Fort Bliss, Texas, leading patrol teams. In 2018 I mobilized to the southern border in support of national defense operations — the experience that sharpened my eye for documentation in the field.",
+      "In 2020 I realigned with my real passion: visual storytelling. I attended the Mass Communications Foundations Course and the Graphic Design Course at DINFOS, then joined the 55th Signal Company (Combat Camera) at Fort Meade — today the 55th Public Affairs Company — as a squad leader and Visual Information Specialist.",
+      "I deployed to Iraq and Syria as Combat Camera Team Lead for CJTF–Operation Inherent Resolve, and served as Combat Camera Team Lead for Navy Central Command (NAVCENT) Public Affairs across joint and multinational operations.",
+      "I’m now back at Fort Bliss, Texas, with the 5th Armored Brigade — serving as a Public Affairs Specialist and bringing theater-level Combat Camera and NAVCENT Public Affairs experience to a brigade formation. I’m also completing my B.S. in Integrated Marketing Communications at West Virginia University."
+    ],
+    "highlights": [
+      "Public Affairs Specialist — 5th Armored Brigade",
+      "Combat Camera Team Lead — CJTF–OIR",
+      "Combat Camera Team Lead — NAVCENT PA",
+      "DINFOS — Mass Comm & Graphic Design"
+    ],
+    "portrait": "/warriorslens/assets/wix-archive/wix-026831cb883e4b079dfb509cf68bfd81.jpg",
+    "lineage": [
+      {
+        "code": "46S",
+        "label": "Public Affairs Mass Comm Specialist",
+        "years": "2024 — Now",
+        "current": true
+      },
+      {
+        "code": "46V",
+        "label": "Visual Information Specialist",
+        "years": "2021 — 2023",
+        "current": false
+      },
+      {
+        "code": "25V",
+        "label": "Combat Documentation / Production Specialist",
+        "years": "2020 — 2021",
+        "current": false
+      },
+      {
+        "code": "25M",
+        "label": "Multimedia Illustrator",
+        "years": "2020",
+        "current": false
+      },
+      {
+        "code": "31B",
+        "label": "Military Police",
+        "years": "2013 — 2019",
+        "current": false
+      }
+    ]
+  },
+  "work": {
+    "categories": [
+      "All",
+      "Combat Camera",
+      "Joint Ops",
+      "Maritime",
+      "Training",
+      "Portrait",
+      "Video",
+      "Graphic",
+      "News"
+    ],
+    "projects": [
+      {
+        "id": "p9",
+        "title": "USCGC Glen Harris — Day/Night Pyrotechnics",
+        "type": "image",
+        "category": "Maritime",
+        "location": "U.S. 5th Fleet AOR",
+        "year": "2024",
+        "dateLabel": "17 Jul 2024 • 5th Fleet",
+        "unit": "USCGC Glen Harris (WPC-1144)",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2407/8542442/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8542442",
+        "photoCredit": "Official U.S. Army photo",
+        "caption": "A Gunner’s Mate demonstrates a day/night flare during pyrotechnic training aboard the U.S. Coast Guard fast response cutter USCGC Glen Harris (WPC-1144), July 17, 2024. Glen Harris is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East region.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p11",
+        "title": "Egypt Assumes CTF‑154 Command",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Manama, Bahrain",
+        "year": "2024",
+        "dateLabel": "30 Jun 2024 • NSA Bahrain",
+        "unit": "Combined Maritime Forces • CTF 154",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2407/8513141/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8513141",
+        "photoCredit": "Official U.S. Army photo",
+        "caption": "Royal Jordanian Naval Force Capt. Ayman Salem Alnaimat, outgoing commander of Combined Task Force 154; Vice Adm. George Wikoff, commander of Combined Maritime Forces; and Egyptian Naval Force Commodore Haytham Khalil, incoming commander of CTF 154, salute during a change-of-command ceremony at CMF headquarters onboard Naval Support Activity Bahrain, June 30, 2024.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p3",
+        "title": "Casualty Vitals — Head Wound Scenario",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "10 Jun 2025 • JEMX–25",
+        "unit": "Carl R. Darnall Army Medical Center",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2506/9101672/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/9101672",
+        "photoCredit": "U.S. Army photo by Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Capt. Amelia Campbell, an Emergency Medicine provider with Charlie Company, Carl R. Darnall Army Medical Center, checks the vitals of a simulated casualty with a head wound during a training scenario at the Joint Emergency Medicine Exercise (JEMX-25), Fort Cavazos, Texas.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p7",
+        "title": "FASTCENT TCCC — Casualty Check",
+        "type": "image",
+        "category": "Training",
+        "location": "Manama, Bahrain",
+        "year": "2024",
+        "dateLabel": "24 Jul 2024 • NSA Bahrain",
+        "unit": "FASTCENT • USCG PATFORSWA",
+        "span": "col-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2407/8555578/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8555578",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "A Marine assigned to Fleet Anti-terrorism Security Team Company Central (FASTCENT) checks a simulated casualty during Tactical Combat Casualty Care training at the U.S. Coast Guard Patrol Forces Southwest Asia Maritime Engagement Team training facility, NSA Bahrain, July 24, 2024.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p10",
+        "title": "Trilateral Exercise — Iraq & Kuwait",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "U.S. 5th Fleet AOR",
+        "year": "2024",
+        "dateLabel": "17 Jul 2024 • 5th Fleet",
+        "unit": "USCGC Glen Harris • Iraq Navy",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2407/8542416/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8542416",
+        "photoCredit": "Official U.S. Army photo",
+        "caption": "A small boat attached to the U.S. Coast Guard fast response cutter USCGC Glen Harris (WPC-1144) assists in transferring Iraq Navy delegates during a trilateral exercise, July 17, 2024. Glen Harris is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p2",
+        "title": "JEMX–25 — Patrol Brief",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "11 Jun 2025 • JEMX–25",
+        "unit": "Naval Medical Center Portsmouth",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2506/9104995/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/9104995",
+        "photoCredit": "U.S. Army photo by Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Navy Lt. Cmdr. Daniel Weinberg, an Emergency Room Resident from Naval Medical Center Portsmouth, listens to a patrol brief before a foot patrol during the Joint Emergency Medicine Exercise (JEMX-25) at Fort Cavazos, Texas. JEMX-25 provides realistic, multi-service training crucial for enhancing combat medical readiness and improving joint interoperability for future operations.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p4",
+        "title": "TCCC — U.S. & UAE Hands-On",
+        "type": "image",
+        "category": "Training",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "09 Jun 2025 • JEMX–25 Day 2",
+        "unit": "U.S. Army • UAE Armed Forces",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2506/9098581/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/9098581",
+        "photoCredit": "U.S. Army photo by Staff Sgt. Julio Hernandez",
+        "caption": "U.S. and United Arab Emirates military medical professionals engage in hands-on Tactical Combat Casualty Care (TCCC) training during Day 2 of the Joint Emergency Medicine Exercise (JEMX-25) at Fort Cavazos, Texas. Realistic combat casualty care scenarios sharpen skills and teamwork to enhance joint interoperability.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p5",
+        "title": "In-Processing — Coalition Arrival",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "08 Jun 2025 • JEMX–25",
+        "unit": "Royal Netherlands Armed Forces",
+        "span": "row-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2506/9095523/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/9095523",
+        "photoCredit": "U.S. Army photo by Staff Sgt. Julio Hernandez",
+        "caption": "A participant from the Netherlands waits in line to begin in-processing for the Joint Emergency Medicine Exercise (JEMX-25) at Fort Cavazos, Texas. JEMX-25 is a multi-service training event held annually at Fort Cavazos, designed to enhance combat readiness and joint interoperability among medical personnel.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p6",
+        "title": "Water Survival — PATFORSWA",
+        "type": "image",
+        "category": "Maritime",
+        "location": "Manama, Bahrain",
+        "year": "2024",
+        "dateLabel": "31 Jul 2024 • NSA Bahrain",
+        "unit": "Patrol Forces Southwest Asia (USCG)",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2407/8560553/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8560553",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "A Coast Guardsman, assigned to Patrol Forces Southwest Asia, jumps into a pool during water survival training onboard Naval Support Activity Bahrain, July 31, 2024. PATFORSWA is the Coast Guard’s largest unit outside of the U.S., supporting Navy security cooperation, maritime security, and theater-security cooperation.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p8",
+        "title": "VBSS — Pakistan Navy",
+        "type": "image",
+        "category": "Maritime",
+        "location": "Manama, Bahrain",
+        "year": "2024",
+        "dateLabel": "23 Jul 2024 • NSA Bahrain",
+        "unit": "NAVCENT • PATFORSWA • Pakistan Navy",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2408/8562887/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8562887",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "Members of the Pakistan Navy participate in visit, board, search and seizure (VBSS) training held by U.S. Naval Forces Central Command’s Patrol Forces Southwest Asia Maritime Engagement Team onboard Naval Support Activity Bahrain, July 23, 2024. PATFORSWA is part of NAVCENT’s surface warfare community.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p12",
+        "title": "Compass Rose III — Coalition Class Photo",
+        "type": "image",
+        "category": "Maritime",
+        "location": "Manama, Bahrain",
+        "year": "2024",
+        "dateLabel": "13 Jun 2024 • NSA Bahrain",
+        "unit": "USCG • RJN • RSN • Saudi Royal Guard",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2406/8482806/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8482806",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "Members of the U.S. Coast Guard, Royal Jordanian Navy, Royal Saudi Navy, Saudi Arabian Royal Guard and U.S. Army pose for a photo after a week of training in support of Compass Rose III in Manama, Bahrain, June 13, 2024 — the third iteration of CMF-led maritime security enhancement training.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p13",
+        "title": "Inspired Union 24 — EOD Sonar Demo",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Karachi, Pakistan",
+        "year": "2024",
+        "dateLabel": "29 Apr 2024 • Karachi",
+        "unit": "NAVCENT • Task Force 52 • PN",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2405/8382302/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8382302",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "A U.S. Navy Explosive Ordnance Disposal Technician assigned to Task Force 52 shows Pakistan Navy service members a handheld sonar during U.S. Naval Forces Central Command’s bilateral training, Inspired Union 24, in Karachi, Pakistan, April 29, 2024.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p14",
+        "title": "ANZAC Day — NSA Bahrain",
+        "type": "image",
+        "category": "Maritime",
+        "location": "Manama, Bahrain",
+        "year": "2024",
+        "dateLabel": "25 Apr 2024 • NSA Bahrain",
+        "unit": "Combined Maritime Forces",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2404/8362019/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8362019",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "An Australian Army Corporal, assigned to Combined Maritime Forces, recites a prayer to begin the Australian and New Zealand Army Corps (ANZAC) ceremony onboard Naval Support Activity Bahrain in Manama, April 25, 2024.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v1",
+        "title": "JEMX 2025 — Forging Joint Medical Readiness",
+        "type": "video",
+        "category": "Video",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "12 Jun 2025 • JEMX–25",
+        "unit": "Carl R. Darnall Army Medical Center",
+        "span": "col-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2506/966690/DOD_111071765.0000051/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/966690",
+        "photoCredit": "U.S. Army video by Staff Sgt. Julio Hernandez",
+        "caption": "Video summary of JEMX-25: U.S., Royal Netherlands, and UAE medical professionals run combat casualty care, walking blood bank, and CASEVAC/MEDEVAC scenarios with UH-60 Black Hawk and M1133 MEV platforms at Fort Cavazos.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v2",
+        "title": "JEMX–25 — Dynamic Tactical Lanes",
+        "type": "video",
+        "category": "Video",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "09 Jun 2025 • JEMX–25",
+        "unit": "Carl R. Darnall Army Medical Center",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2506/966124/DOD_111061843.0000001/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/966124",
+        "photoCredit": "U.S. Army video by Staff Sgt. Julio Hernandez",
+        "caption": "Coverage of JEMX-25 dynamic tactical lanes — medics work realistic Tactical Combat Casualty Care problems at point of injury through evacuation.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v3",
+        "title": "JEMX–25 — Air Lift & In-Processing",
+        "type": "video",
+        "category": "Video",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "07 Jun 2025 • JEMX–25",
+        "unit": "Carl R. Darnall Army Medical Center",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2506/965927/DOD_111058611.0000021/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/965927",
+        "photoCredit": "U.S. Army video by Staff Sgt. Julio Hernandez",
+        "caption": "Opening phase of JEMX-25: in-processing and UH-60 Black Hawk air-lift operations at Fort Cavazos.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v4",
+        "title": "Inspired Union 2024 — Social Media Cut",
+        "type": "video",
+        "category": "Video",
+        "location": "Karachi, Pakistan",
+        "year": "2024",
+        "dateLabel": "08 May 2024 • Karachi",
+        "unit": "NAVCENT • U.S. 5th Fleet",
+        "span": "col-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2405/923523/DOD_110307920.0000001/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/923523",
+        "photoCredit": "U.S. Army video by Sgt. Julio Hernandez",
+        "caption": "Bilateral U.S.–Pakistan Navy maritime training: maritime interdiction, mine countermeasures, and harbor security — cut for mobile media at 1920x1080.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v5",
+        "title": "CJTF–OIR — Joint Dismounted Patrol",
+        "type": "video",
+        "category": "Combat Camera",
+        "location": "Syria",
+        "year": "2023",
+        "dateLabel": "03 Feb 2023 • CJTF–OIR",
+        "unit": "Combined Joint Task Force – OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2302/872441/DOD_109439510.0000019/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/872441",
+        "photoCredit": "U.S. Army video by Sgt. Julio Hernandez",
+        "caption": "U.S. Army Soldiers and Syrian Democratic Forces conduct a joint dismounted patrol in Syria — partnered ground operations under Operation Inherent Resolve.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v6",
+        "title": "Norwegian Medical Team — Task Force Viking",
+        "type": "video",
+        "category": "Video",
+        "location": "Al Asad Air Base, Iraq",
+        "year": "2023",
+        "dateLabel": "06 Mar 2023 • OIR",
+        "unit": "Task Force Viking • CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2303/875595/DOD_109495567.0000006/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/875595",
+        "photoCredit": "U.S. Army video by Sgt. Julio Hernandez",
+        "caption": "Norwegian medical team assigned to Task Force Viking conducts simulated casualty training at Al Asad Air Base — coalition readiness in support of Operation Inherent Resolve.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v7",
+        "title": "Task Force Reaper — Joint Artillery, Iraq 8th Army",
+        "type": "video",
+        "category": "Video",
+        "location": "Al Asad Air Base, Iraq",
+        "year": "2023",
+        "dateLabel": "27 Feb 2023 • OIR",
+        "unit": "CJTF–OIR • Iraq 8th Army",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2303/875348/DOD_109489992.0000020/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/875348",
+        "photoCredit": "U.S. Army video by Sgt. Julio Hernandez",
+        "caption": "Task Force Reaper and Iraqi 8th Army artillery soldiers conduct a joint training exercise at Al Asad Air Base — coalition interoperability and artillery instruction.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v8",
+        "title": "1–134 FA — M119 Howitzer Rehearsal",
+        "type": "video",
+        "category": "Combat Camera",
+        "location": "Al Asad Air Base, Iraq",
+        "year": "2022",
+        "dateLabel": "31 Dec 2022 • OIR",
+        "unit": "1-134 FA • 37th IBCT • OHARNG",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2301/870085/DOD_109396771.0000001/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/870085",
+        "photoCredit": "U.S. Army video by Sgt. Julio Hernandez",
+        "caption": "Bravo Battery, 1st Battalion, 134th Field Artillery Regiment conducts an M119 howitzer operational rehearsal at Al Asad Air Base — artillery crew proficiency on the line.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "v9",
+        "title": "Task Force Santiago — Schützenschnur",
+        "type": "video",
+        "category": "Combat Camera",
+        "location": "Baghdad, Iraq",
+        "year": "2022",
+        "dateLabel": "18 Sep 2022 • CJTF–OIR",
+        "unit": "Task Force Santiago • NATO Mission Iraq",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2209/858858/DOD_109242161.0000001/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/video/858858",
+        "photoCredit": "U.S. Army video by Sgt. Julio Hernandez",
+        "caption": "Task Force Santiago Soldiers and German contingent of NATO Mission Iraq conduct the Schützenschnur marksmanship event at Sully Memorial Range, Baghdad.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "g1",
+        "title": "Telemark Battalion — Task Force Viking",
+        "type": "graphic",
+        "category": "Graphic",
+        "location": "CJTF–OIR",
+        "year": "2023",
+        "dateLabel": "13 Jan 2023 • OIR",
+        "unit": "Norwegian Armed Forces • CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/graphics/2301/23720/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/graphic/23720",
+        "photoCredit": "U.S. Army graphic by Sgt. Julio Hernandez",
+        "caption": "Coalition unit graphic for the Norwegian Armed Forces Telemark Battalion under Task Force Viking, Combined Joint Task Force – Operation Inherent Resolve.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "g2",
+        "title": "1–134 FA — 37th IBCT, OHARNG",
+        "type": "graphic",
+        "category": "Graphic",
+        "location": "CJTF–OIR",
+        "year": "2023",
+        "dateLabel": "13 Jan 2023 • OIR",
+        "unit": "Ohio Army National Guard • CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/graphics/2301/23719/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/graphic/23719",
+        "photoCredit": "U.S. Army graphic by Sgt. Julio Hernandez",
+        "caption": "Unit identification graphic for 1st Battalion, 134th Field Artillery Regiment, 37th Infantry Brigade Combat Team — produced in support of OIR coverage.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "g3",
+        "title": "USCG Birthday — Commemorative",
+        "type": "graphic",
+        "category": "Graphic",
+        "location": "U.S. 5th Fleet",
+        "year": "2022",
+        "dateLabel": "04 Aug 2022 • 5th Fleet",
+        "unit": "NAVCENT • U.S. 5th Fleet",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/graphics/2208/21457/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/graphic/21457",
+        "photoCredit": "U.S. Army graphic by Sgt. Julio Hernandez",
+        "caption": "Commemorative graphic for the United States Coast Guard birthday — produced for U.S. Naval Forces Central Command / U.S. 5th Fleet.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "n1",
+        "title": "55th PA NCO Wins Operator-Maintainer of the Year",
+        "type": "news",
+        "category": "News",
+        "location": "Fort Meade, MD",
+        "year": "2026",
+        "dateLabel": "16 Mar 2026 • Fort Meade",
+        "unit": "55th Public Affairs Company",
+        "span": "col-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2603/9568417/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/news/560635",
+        "photoCredit": "Story by Staff Sgt. Julio Hernandez",
+        "caption": "Sgt. Sebastian Bunting earns the inaugural 2025 Operator-Maintainer of the Year recognition under the Maj. Gen. Keith L. Ware Communications Awards — setting the standard for visual information equipment operator-maintainers across the Army.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "n2",
+        "title": "JEMX 2025 — Allied Medical Teams Sharpen Skills",
+        "type": "news",
+        "category": "News",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "11 Jun 2025 • Fort Cavazos",
+        "unit": "Carl R. Darnall Army Medical Center",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2506/9101672/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/news/500384",
+        "photoCredit": "Story by Staff Sgt. Julio Hernandez",
+        "caption": "JEMX 2025 brings allied and joint medical teams together at Fort Cavazos to sharpen battlefield care skills. The story focuses on multinational combat medical readiness and interoperability.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p15",
+        "title": "Task Force Viking — Joint Patrol with SDF",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "24 Jan 2023 • CJTF–OIR",
+        "unit": "Task Force Viking • 37th IBCT",
+        "featured": true,
+        "span": "col-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7600779/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7600779",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "U.S. Army Capt. Sven Alm, commander of Alpha Company, 1st Battalion, 125th Infantry Regiment, 37th Infantry Brigade Combat Team, Combined Joint Task Force – Operation Inherent Resolve, shakes a Syrian child’s hand during a dismounted patrol in eastern Syria, January 24, 2023.",
+        "hidden": false
+      },
+      {
+        "id": "p16",
+        "title": "Norwegian Telemark Battalion — Patrol with Local Children",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad Air Base, Iraq",
+        "year": "2023",
+        "dateLabel": "12 Jan 2023 • CJTF–OIR",
+        "unit": "Telemark Battalion • Task Force Viking",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7588444/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7588444",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "Norwegian Soldiers from Telemark Battalion, Combined Joint Task Force – Operation Inherent Resolve, with local children during a patrol at Al Asad Air Base, Iraq, January 12, 2023.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p17",
+        "title": "CJTF–OIR Transfer of Authority — Baghdad",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Baghdad, Iraq",
+        "year": "2022",
+        "dateLabel": "08 Sep 2022 • CJTF–OIR",
+        "unit": "U.S. Central Command • CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2209/7409933/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7409933",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "U.S. Army Gen. Michael E. Kurilla, commander of U.S. Central Command, addresses attendees during a transfer of authority ceremony for Combined Joint Task Force – Operation Inherent Resolve, Baghdad, Iraq, September 8, 2022.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p18",
+        "title": "SSG Ollis Memorial CrossFit Challenge",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Baghdad, Iraq",
+        "year": "2022",
+        "dateLabel": "29 Aug 2022 • Union III FOB",
+        "unit": "2-22 IN • 1st BCT • 10th Mountain",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2209/7442884/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7442884",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "Soldiers assigned to 2nd Battalion, 22nd Infantry Regiment, 1st Brigade Combat Team, 10th Mountain Division, pose with a Polish soldier at the first Staff Sgt. Michael H. Ollis Memorial Workout of the Day, Union III FOB, Baghdad, Iraq, August 28, 2022. SSG Ollis was posthumously awarded the Distinguished Service Cross for shielding a Polish lieutenant from a suicide-vest blast.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p19",
+        "title": "Italian Unity Day — Al Asad Air Base",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Al Asad Air Base, Iraq",
+        "year": "2022",
+        "dateLabel": "04 Nov 2022 • CJTF–OIR",
+        "unit": "Italian Contingent • CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2211/7496865/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7496865",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "Italian Unity Day and Armed Forces Day ceremony at Al Asad Air Base, Iraq — coalition partners observe national tradition under Combined Joint Task Force – Operation Inherent Resolve.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p20",
+        "title": "OIR Medical Exercise — Norwegian Engineer Battalion",
+        "type": "image",
+        "category": "Training",
+        "location": "Al Asad Air Base, Iraq",
+        "year": "2023",
+        "dateLabel": "03 Mar 2023 • CJTF–OIR",
+        "unit": "Norwegian Engineer Battalion",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2303/7663110/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7663110",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "A Norwegian soldier assigned to the Norwegian Engineer Battalion, Task Force Viking, Combined Joint Task Force – Operation Inherent Resolve, treats a simulated casualty during a medical training exercise, Al Asad Air Base, Iraq, March 3, 2023.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p21",
+        "title": "Italian Contingent — Transfer of Authority",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Al Asad Air Base, Iraq",
+        "year": "2023",
+        "dateLabel": "22 Feb 2023 • CJTF–OIR",
+        "unit": "Italian Contingent • CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2302/7650969/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7650969",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "Italian Contingent transfer of authority ceremony at Al Asad Air Base, Iraq, February 22, 2023 — coalition unit handover under Combined Joint Task Force – Operation Inherent Resolve.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p22",
+        "title": "Compass Day III — Egyptian Navy",
+        "type": "image",
+        "category": "Maritime",
+        "location": "Manama, Bahrain",
+        "year": "2024",
+        "dateLabel": "10 Jun 2024 • NSA Bahrain",
+        "unit": "Combined Maritime Forces • Egyptian Navy",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2406/8480861/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8480861",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "Members of the Egyptian Navy participate in exercise Compass Rose III at Manama, Bahrain, June 10, 2024 — a Combined Maritime Forces – led training event focused on regional maritime security.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p23",
+        "title": "Task Force Viking — Syrian Village Visit",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "24 Jan 2023 • CJTF–OIR",
+        "unit": "Task Force Viking • 37th IBCT",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7600770/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7600770",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "U.S. Army Soldiers, assigned to Task Force Viking, 37th Infantry Brigade Combat Team, Combined Joint Task Force – Operation Inherent Resolve, walking during a dismounted patrol in eastern Syria, January 24, 2023.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p24",
+        "title": "M777 Howitzer Rehearsal — MSS Conoco",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "MSS Conoco, Syria",
+        "year": "2022",
+        "dateLabel": "04 Dec 2022 • DVIDS",
+        "unit": "TF Viking • 134th FAR",
+        "featured": true,
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2212/7538890/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7538890",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Soldiers, assigned to Charlie Battery, 1st Battalion, 134th Field Artillery Regiment, 37th Infantry Brigade Combat Team, Ohio Army National Guard, supporting Combined Joint Task Force - Operation Inherent Resolve, fire the first round of the day from an M777 Howitzer during an operational rehearsal exercise at Mission Support Site Conoco, Syria, Dec. 4, 2022.Coalition forces conducted an operational exercise using M777 Howitzer in Syria to validate weapons systems and maintain crew proficiency & readiness. These exercises ensure the Coalition’s continued capability to support our partner forces and protect our Coalition forces. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "hidden": false
+      },
+      {
+        "id": "p25",
+        "title": "Alpha Co. 125th IR — Live Fire",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "24 Dec 2022 • DVIDS",
+        "unit": "125th IR • 37th IBCT",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2212/7571678/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7571678",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Sgt. Nicholas Zebrowski, assigned to Alpha Company, 1st Battalion, 125th Infantry Regiment, 37th Infantry Brigade Combat Team, Task Force Reaper, Combined Joint Task Force - Operation Inherent Resolve, providing security for key leader engagements during a night patrol, Al Asad Air Base, Dec. 24, 2022. Patrols in the Amber zone maintain positive relationships with partner forces to advise, assist and enable them in the ongoing defeat of ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p26",
+        "title": "CJTF–OIR Troop Movement — Syria",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "03 Feb 2023 • DVIDS",
+        "unit": "CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2302/7615807/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7615807",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Staff Sgt. Tim Terry, Headquarters and Headquarters Company, 1st Battalion, 125th Infantry Regiment, 37th Infantry Brigade Combat Team, Combined Joint Task Force – Operation Inherent Resolve, walking during a dismounted patrol, Syria, Feb. 3, 2023. The 125th Infantry Regiment is a part of the U.S. Army National Guard based in Saginaw, Michigan. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p27",
+        "title": "JEMX-25 — Joint Combat Medical Care",
+        "type": "image",
+        "category": "Training",
+        "location": "Fort Cavazos, Texas",
+        "year": "2025",
+        "dateLabel": "11 Jun 2025 • DVIDS",
+        "unit": "JEMX-25 • Joint Forces",
+        "featured": true,
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2506/9104996/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/9104996",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "A soldier from the Royal Netherlands Army waits to step off on a simulated foot patrol for an operational medical support training lane on June 11, 2025, during the Joint Emergency Medicine Exercise (JEMX-25) at Fort Cavazos, Texas. This specific lane focuses on enhancing medical readiness in a simulated operational environment, fostering international collaboration. (U.S. Army photo by Staff Sgt. Julio Hernandez)",
+        "hidden": false
+      },
+      {
+        "id": "p28",
+        "title": "PATFORSWA — Pakistan Navy Bilateral",
+        "type": "image",
+        "category": "Maritime",
+        "location": "Manama, Bahrain",
+        "year": "2024",
+        "dateLabel": "22 Jul 2024 • DVIDS",
+        "unit": "NAVCENT • PATFORSWA",
+        "featured": true,
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2408/8562897/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8562897",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "240722-A-BW296-1079 MANAMA, Bahrain (July 22, 2024) Pakistan Navy members listen to classroom instruction from U.S. Naval Forces Central Command’s (NAVCENT) Patrol Forces Southwest Asia (PATFORSWA) Maritime Engagement Team during training onboard Naval Support Activity Bahrain, July 22. PATFORSWA is part of NAVCENT’s surface warfare forces and helps support maritime security and stability in the U.S. Central Command area of responsibility. (Official U.S. Army photo)",
+        "hidden": false
+      },
+      {
+        "id": "p29",
+        "title": "USCGC Glen Harris — Trilateral Exercise",
+        "type": "image",
+        "category": "Maritime",
+        "location": "Arabian Gulf",
+        "year": "2024",
+        "dateLabel": "17 Jul 2024 • DVIDS",
+        "unit": "USCGC Glen Harris (WPC-1144)",
+        "featured": true,
+        "span": "col-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2407/8542425/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8542425",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "240717-A-BW296-1249 U.S. 5TH FLEET AREA OF OPERATIONS (July 17, 2024) Members of the Iraq Navy prepare for drills aboard the U.S. Coast Guard fast response cutter USCGC Glen Harris (WPC-1144) during a trilateral exercise, July 17. Glen Harris is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East region. (Official U.S. Army photo)",
+        "hidden": false
+      },
+      {
+        "id": "p30",
+        "title": "Inspired Union 24 — Karachi",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Karachi, Pakistan",
+        "year": "2024",
+        "dateLabel": "29 Apr 2024 • DVIDS",
+        "unit": "NAVCENT • Pakistan Navy",
+        "featured": true,
+        "span": "col-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2405/8376245/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/8376245",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "240429-A-BW296-1019 KARACHI, Pakistan (April 29, 2024) A U.S Navy Explosive Ordinance Disposal Technician, assigned to Task Force 52, utilizes a handheld sonar during the U.S. Naval Forces Central Command’s bilateral training, Inspired Union 24, in Karachi, Pakistan, April 29. Inspired Union is a bilateral training exercise with the Pakistan Navy that focuses on maritime interdiction operations, mine countermeasures and harbor security in the Middle East region. (Official U.S. Army photo)",
+        "hidden": false
+      },
+      {
+        "id": "p31",
+        "title": "Italian Contingent — Transfer of Authority",
+        "type": "image",
+        "category": "Joint Ops",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "dateLabel": "22 Feb 2023 • DVIDS",
+        "unit": "Italian Contingent • CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2302/7650970/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7650970",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "An Italian solider and Spanish solider talking after a transfer of authority, Al Asad Air Base, Iraq, Feb. 22, 2023. The Combined Joint Task Force – Operation Inherent Resolve is the military component of a Global Coalition of 77 nations and 5 international organizations, who remain committed to the enduring defeat of ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p32",
+        "title": "Task Force Viking — Joint Patrol w/ SDF",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "24 Jan 2023 • DVIDS",
+        "unit": "TF Viking • 37th IBCT",
+        "featured": true,
+        "span": "col-span-2 row-span-2",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7600776/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7600776",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "A U.S. Army MaxxPro, assigned to Task Force Viking, 37th Infantry Brigade Combat Team, Combined Joint Task Force - Operation Inherent Resolve, passes a Soldier during a patrol, eastern Syria, Jan. 24, 2023. Joint patrols are conducted to share operational knowledge with our partner force to better advise, assist, and enable them in the ongoing efforts to defeat ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "hidden": false
+      },
+      {
+        "id": "p33",
+        "title": "Task Force Viking — SDF Patrol (II)",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "24 Jan 2023 • DVIDS",
+        "unit": "TF Viking • 37th IBCT",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7600783/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7600783",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army 1st Lt. Zac Thompson, assigned to Charlie Company, 1st Battalion, 118th infantry Regiment, 37th Infantry Brigade Combat Team, Combined Joint Task Force - Operation Inherent Resolve, points during a dismounted patrol, eastern Syria, Jan. 24, 2023. Joint patrols are conducted to share operational knowledge with our partner force to better advise, assist, and enable them in the ongoing efforts to defeat ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p34",
+        "title": "CJTF–OIR — Observation Equipment",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "dateLabel": "02 Jan 2023 • DVIDS",
+        "unit": "CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7580210/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7580210",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "Members of the Norwegian Telemark Battalion, Task Force Viking, Combined Joint Task Force - Operation Inherent Resolve, and members of Task Force Reaper, utilize observation equipment, Al Asad Air Base, Iraq, Jan. 2, 2023. Members of Combined Joint Task Force Operation Inherent Resolve work together to enhance each other’s operational efficiency to further advise, assist, and enable partner forces in the enduring defeat of ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p35",
+        "title": "Joint Rehearsal — 125th IR & Norwegians",
+        "type": "image",
+        "category": "Training",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "20 Dec 2022 • DVIDS",
+        "unit": "125th IR • Norwegian Forces",
+        "featured": true,
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2212/7570697/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7570697",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "Norwegian soldiers, assigned to Telemark Battalion, Task Force Viking, and U.S. Army Soldiers assigned to Alpha Company, 1st Battalion, 125th Infantry Regiment, 37th Infantry Brigade Combat Team, Task Force Reaper, Combined Joint Task Force - Operation Inherent Resolve, listen to results of tier combined training, Al Asad Air Base, Iraq, Dec. 20, 2022. Joint training events between Task Force Reaper and Task Force Viking help build readiness for joint operations during base defense. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "hidden": false
+      },
+      {
+        "id": "p36",
+        "title": "Task Force Viking — SDF Patrol (III)",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "24 Jan 2023 • DVIDS",
+        "unit": "TF Viking • 37th IBCT",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7600772/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7600772",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Sgt. Ethan Waldren, assigned to Headquarters and Headquarters Company, 1st Battalion, 125th Infantry Regiment, 37th Infantry Brigade Combat Team, Combined Joint Task Force - Operation Inherent Resolve, advances movement during a dismounted patrol, eastern Syria, Jan. 24, 2023. Conducting joint patrols allows partner forces to share operational knowledge to better advise, assist, and enable the ongoing efforts to defeat ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p37",
+        "title": "Task Force Viking — SDF Patrol (IV)",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "24 Jan 2023 • DVIDS",
+        "unit": "TF Viking • 37th IBCT",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7600784/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7600784",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Soldiers, assigned to Task Force Viking, Combined Joint Task Force - Operation Inherent Resolve, and Syrian Democratic Forces conduct a joint dismounted patrol, eastern Syria, Jan. 24, 2023. Joint patrols are conducted to share operational knowledge with our partner force to better advise, assist, and enable them in the ongoing efforts to defeat ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p38",
+        "title": "Task Force Viking — SDF Patrol (V)",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "24 Jan 2023 • DVIDS",
+        "unit": "TF Viking • 37th IBCT",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7600777/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7600777",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Sgt. Tanner Johnson, assigned to Charlie Company, 1st Battalion, 118th infantry Regiment, 37th Infantry Brigade Combat Team, Combined Joint Task Force - Operation Inherent Resolve, gives a high five to a Syrian child during a dismounted patrol, eastern Syria, Jan. 24, 2023. Joint patrols are conducted to share operational knowledge with our partner force to better advise, assist, and enable them in the ongoing efforts to defeat ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p39",
+        "title": "Task Force Viking — SDF Patrol (VI)",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Eastern Syria",
+        "year": "2023",
+        "dateLabel": "24 Jan 2023 • DVIDS",
+        "unit": "TF Viking • 37th IBCT",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7600778/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7600778",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "Members of Task Force Viking, Combined Joint Task Force - Operation Inherent Resolve, visit a Syrian village during a dismounted patrol, eastern Syria, Jan. 24, 2023. Joint patrols are conducted to share operational knowledge with our partner force to better advise, assist, and enable them in the ongoing efforts to defeat ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p40",
+        "title": "Alpha Co. — Night Patrol, Al Asad",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "dateLabel": "03 Jan 2023 • DVIDS",
+        "unit": "125th IR • 37th IBCT",
+        "featured": true,
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7580214/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7580214",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Soldiers, assigned to Alpha Company, 1st Battalion, 125th Infantry Regiment, 37th Infantry Brigade Combat Team, Task Force Reaper, Combined Joint Task Force - Operation Inherent Resolve, walk to an observation post, Al Asad Air Base, Jan. 3, 2023. Sharing operational responsibilities with partner forces multiplies the effectiveness of both forces and further ensures the enduring defeat of ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "hidden": false
+      },
+      {
+        "id": "p41",
+        "title": "CJTF–OIR — Operational Knowledge",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "dateLabel": "02 Jan 2023 • DVIDS",
+        "unit": "CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7580212/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7580212",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "Members of Norwegian Telemark Battalion, Task Force Viking, Combined Joint Task Force - Operation Inherent Resolve, members of Task Force Reaper, and U.S. Air Force Explosive Ordnance Disposal, discuss shared interest tactics to maintain a safe operational area, Jan. 2, 2023. Members of Combined Joint Task Force - Operation Inherent Resolve work together to enhance each other’s operational efficiency to further advise, assist, and enable partner forces in the enduring defeat of ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p42",
+        "title": "CJTF–OIR — Observation Equipment (II)",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "dateLabel": "02 Jan 2023 • DVIDS",
+        "unit": "CJTF–OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7580204/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7580204",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "1st Lt. Glenn Haines, a Field Directional Observer, assigned to 1st Battalion, 134th Field Artillery Regiment, 37th Infantry Brigade Combat Team, Ohio Army National Guard, alongside members of Norwegian Telemark Battalion, Task Force Viking, Combined Joint Task Force - Operation Inherent Resolve, utilize observation equipment to share a strong understanding of the operational area, Al Asad Air Base, Iraq, Jan. 2, 2023. Members of Combined Joint Task Force - Operation Inherent Resolve work together to enhance each other’s operational efficiency to further advise, assist, and enable partner forces in the enduring defeat of ISIS. (U.S. Army photo by Sgt. Julio Hernandez)",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p43",
+        "title": "Telemark Battalion — Smoke Grenade Rehearsal",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "29 Dec 2022 • DVIDS",
+        "unit": "Telemark Battalion • TF Viking",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2212/7576841/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7576841",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "A Norwegian Soldier assigned to Telemark Mechanized Infantry Battalion, Task Force Viking, Combined Joint Task Force - Operation Inherent Resolve, deploys a smoke grenade during an operational rehearsal exercise, at Al Asad Air Base, Iraq, Dec. 29, 2022.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p44",
+        "title": "Alpha Co. — Observation Post, Al Asad",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "dateLabel": "03 Jan 2023 • DVIDS",
+        "unit": "Alpha Co. 1‑125 IR • TF Reaper",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7580217/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7580217",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "U.S. Army Soldiers, assigned to Alpha Company, 1st Battalion, 125th Infantry Regiment, 37th Infantry Brigade Combat Team, Task Force Reaper, Combined Joint Task Force - Operation Inherent Resolve, at an observation post, Al Asad Air Base, Jan. 3, 2023.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p45",
+        "title": "Telemark Battalion — Key Leader Engagement",
+        "type": "image",
+        "category": "Combat Camera",
+        "location": "Al Asad AB, Iraq",
+        "year": "2023",
+        "dateLabel": "12 Jan 2023 • DVIDS",
+        "unit": "Telemark Battalion • CJTF‑OIR",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7588437/1000x664_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7588437",
+        "photoCredit": "U.S. Army photo by Sgt./Staff Sgt. Julio Hernandez",
+        "caption": "A Norwegian Soldier, assigned to Combined Joint Task Force - Operation Inherent Resolve, Telemark Battalion, dismounts during a key leader engagement, Al Asad Air Base, Iraq, Jan. 12, 2023.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p46",
+        "title": "Portrait — Spc. Wyatt & MWD Xando",
+        "type": "image",
+        "category": "Portrait",
+        "location": "Iraq",
+        "year": "2022",
+        "dateLabel": "29 Oct 2022 • CJTF‑OIR",
+        "unit": "50th Military Working Dog Detachment",
+        "span": "",
+        "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2302/7615826/1000w_q95.jpg",
+        "dvidsUrl": "https://www.dvidshub.net/image/7615826",
+        "photoCredit": "U.S. Army photo by Sgt. Julio Hernandez",
+        "caption": "U.S. Army Spc. Blake Wyatt and his military working dog, Xando, of the 50th Military Working Dog Detachment, supporting Combined Joint Task Force – Operation Inherent Resolve. The portrait pairs handler and partner against the muted desert palette — trust and readiness, made visible.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p47",
+        "title": "Frontline Portrait — SSG Sumner",
+        "type": "image",
+        "category": "Portrait",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "CJTF‑OIR • Frontline Portraits",
+        "unit": "Combined Joint Task Force – OIR",
+        "span": "",
+        "src": "/warriorslens/assets/wix-archive/wix-ce4301dfb21d46b1bd3c95758804d9a4.jpg",
+        "photoCredit": "Photo by Sgt. Julio Hernandez",
+        "caption": "Staff Sgt. Sumner, Task Force OIR, photographed in golden hour against the T‑walls of Al Asad Air Base. Part of the Frontline Portraits series — a personal project documenting the people behind the mission during deployment.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p48",
+        "title": "Frontline Portrait — SSG Burke",
+        "type": "image",
+        "category": "Portrait",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "CJTF‑OIR • Frontline Portraits",
+        "unit": "Combined Joint Task Force – OIR",
+        "span": "",
+        "src": "/warriorslens/assets/wix-archive/wix-23e4b7ee9eed49cf97b72affab0907a2.jpg",
+        "photoCredit": "Photo by Sgt. Julio Hernandez",
+        "caption": "Staff Sgt. Burke during deployment in Iraq. Frontline Portraits captures Soldiers between operations — a moment of stillness inside the rhythm of the mission.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p49",
+        "title": "Frontline Portrait — Capt. Pham",
+        "type": "image",
+        "category": "Portrait",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "CJTF‑OIR • Frontline Portraits",
+        "unit": "10th Mountain Division • CJTF‑OIR",
+        "span": "",
+        "src": "/warriorslens/assets/wix-archive/wix-80eab683be8442b7b4598a76800b239c.jpg",
+        "photoCredit": "Photo by Sgt. Julio Hernandez",
+        "caption": "Capt. Pham, 10th Mountain Division, photographed during deployment in support of CJTF‑OIR. Frontline Portraits is an editorial study of leadership and presence inside the deployed force.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p50",
+        "title": "Frontline Portrait — Pfc. Davis",
+        "type": "image",
+        "category": "Portrait",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "CJTF‑OIR • Frontline Portraits",
+        "unit": "Combined Joint Task Force – OIR",
+        "span": "",
+        "src": "/warriorslens/assets/wix-archive/wix-c3891fa22b2e4e0781d6a56fc91b55db.jpg",
+        "photoCredit": "Photo by Sgt. Julio Hernandez",
+        "caption": "Pfc. Davis at last light. A close, quiet frame from the Frontline Portraits series — made with available light at the end of a working day in Iraq.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p51",
+        "title": "Frontline Portrait — 1SG Evans",
+        "type": "image",
+        "category": "Portrait",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "CJTF‑OIR • Frontline Portraits",
+        "unit": "10th Mountain Division • CJTF‑OIR",
+        "span": "",
+        "src": "/warriorslens/assets/wix-archive/wix-b9005dc5bfec452da730003a50c21e6a.jpg",
+        "photoCredit": "Photo by Sgt. Julio Hernandez",
+        "caption": "First Sgt. Evans, 10th Mountain Division, framed against the desert horizon at Al Asad. Frontline Portraits centers the senior NCO experience — the spine of the deployed force.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p52",
+        "title": "Frontline Portrait — Capt. Peterson",
+        "type": "image",
+        "category": "Portrait",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "CJTF‑OIR • Frontline Portraits",
+        "unit": "Combined Joint Task Force – OIR",
+        "span": "",
+        "src": "/warriorslens/assets/wix-archive/wix-5ce6ab86ec3646c99834619127c355d7.jpg",
+        "photoCredit": "Photo by Sgt. Julio Hernandez",
+        "caption": "Capt. Peterson against the open Iraqi sky. Frontline Portraits is a personal project made between operational assignments — a record of the company kept on deployment.",
+        "featured": false,
+        "hidden": false
+      },
+      {
+        "id": "p53",
+        "title": "Frontline Portrait — 1Lt. Menendez",
+        "type": "image",
+        "category": "Portrait",
+        "location": "Al Asad AB, Iraq",
+        "year": "2022",
+        "dateLabel": "CJTF‑OIR • Frontline Portraits",
+        "unit": "3rd Infantry Division • CJTF‑OIR",
+        "span": "",
+        "src": "/warriorslens/assets/wix-archive/wix-fd2de538fc8f403c88973f67e7032916.jpg",
+        "photoCredit": "Photo by Sgt. Julio Hernandez",
+        "caption": "1Lt. Menendez, 3rd Infantry Division, photographed during deployment in support of CJTF‑OIR. Frontline Portraits closes the distance between rank and person — the smile that the patrol photo never shows.",
+        "featured": false,
+        "hidden": false
+      }
+    ]
+  },
+  "stories": {
+    "eyebrow": "Field Stories",
+    "kicker": "PORTFOLIO COLLECTIONS — WARRIOR’S LENS",
+    "title": "Seven collections, one mission set.",
+    "intro": "Editorial field stories — community work, deployed graphic design, infantry leadership portraiture, coalition training, and patrol life. Each collection opens to the full essay and gallery from the field.",
+    "stories": [
+      {
+        "slug": "leadership-in-focus",
+        "title": "Leadership in Focus: Capturing the Essence of The Platoon Sergeant",
+        "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/leadership-in-focus-capturing-the-essence-of-the-platoon-sergeant",
+        "lead": "/warriorslens/assets/wix-archive/wix-39b16ccf29a844f18c89bb068246b2ae.jpg",
+        "paragraphs": [
+          "Description:",
+          "Throughout my deployment, one figure stood out amidst the chaos and challenges: The Platoon Sergeant. His presence, demeanor, and overall gravitas inspired me to turn my lens towards him, showcasing his effortless decision-making and the gravity of his leadership role within the platoon.",
+          "Working alongside the platoon leader, The Platoon Sergeant exhibited a remarkable blend of compassion and firmness, guiding the team through each mission with unwavering dedication. He often joked that I was his personal photographer, but in truth, his actions and leadership naturally drew my camera's focus.",
+          "Whether making critical decisions or offering support to his team, The Platoon Sergeant's impact was undeniable. Through this project, I aim to highlight his invaluable contributions and honor his leadership, capturing the essence of a man who exemplifies the heart and soul of military leadership."
+        ],
+        "images": [
+          "/warriorslens/assets/wix-archive/wix-3b337e76afdc4c70b10aa3d69aa0b10d.jpg",
+          "/warriorslens/assets/wix-archive/wix-a6b827b7fe604a89829034b809f7df59.jpg",
+          "/warriorslens/assets/wix-archive/wix-2f8cce5bc5d8444e98134f088d7d872d.jpg",
+          "/warriorslens/assets/wix-archive/wix-0e58740152a84b848dcceeb298d0b25c.jpg",
+          "/warriorslens/assets/wix-archive/wix-0da5ee5a6cc040e6b7968604e7206f17.jpg",
+          "/warriorslens/assets/wix-archive/wix-c3cf87e52313497799fe71558fe559a8.jpg",
+          "/warriorslens/assets/wix-archive/wix-495c24fa216947469c4199308f554125.jpg",
+          "/warriorslens/assets/wix-archive/wix-1a6f986718f1460cae43bad37df904e4.jpg",
+          "/warriorslens/assets/wix-archive/wix-b3993c0035a946b2a3249e4b03a53e87.jpg",
+          "/warriorslens/assets/wix-archive/wix-2d6f9ee43dcb492d99fc421d96d4d7a7.jpg",
+          "/warriorslens/assets/wix-archive/wix-40fa4d6efa5d491f9a146a2c65df8b78.jpg",
+          "/warriorslens/assets/wix-archive/wix-e3850b3ff46045bda5fb835bf1b4eba1.jpg"
+        ],
+        "hidden": false
+      },
+      {
+        "slug": "deployed-designs",
+        "title": "Deployed Designs: A Portfolio Showcase of Graphic Artistry and Unit Logos",
+        "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/deployed-designs-a-portfolio-showcase-of-graphic-artistry-and-unit-logos",
+        "lead": "/warriorslens/assets/wix-archive/wix-8c6b20dc22814a63a5f9b42ab454f143.jpg",
+        "paragraphs": [
+          "Amidst the challenges of deployment, my passion for graphic design became a source of solace and creativity. From makeshift workstations in the field to late-night sessions in the barracks, I poured my energy into crafting designs that reflected the unique experiences and emotions of military life.",
+          "One of the most enjoyable aspects of my time was creating logos for the various units I had the privilege to work with. From small platoon camaraderie logos to full regimental emblems for patches to be proudly worn, each design was infused with the spirit and identity of the unit it represented.",
+          "This portfolio project is a testament to the power of creativity in unexpected places. Each design is a snapshot of moments captured during deployment, blending elements of camaraderie, resilience, and patriotism. From morale-boosting posters to digital illustrations celebrating unit pride, these works encapsulate the spirit of service and sacrifice.",
+          "Through this collection, I invite you to journey with me through the visual landscapes of deployment, where art becomes a means of expression and connection amidst the rigors of military life. Explore these designs and discover the stories they tell, each one a tribute to the indomitable human spirit and the enduring bonds forged in the crucible of deployment."
+        ],
+        "images": [
+          "/warriorslens/assets/wix-archive/wix-6d700f9a25e54202aed564649324335a.jpg",
+          "/warriorslens/assets/wix-archive/wix-08ca443802584644a11309f39cb55f2b.jpg",
+          "/warriorslens/assets/wix-archive/wix-478ab8708d814b8587b06bea483803ef.jpg",
+          "/warriorslens/assets/wix-archive/wix-24ff3cd9263841c1a1d5e7cfe99d3c6a.jpg",
+          "/warriorslens/assets/wix-archive/wix-471ed3592b7e44d6a8409bb22deb6a5a.jpg",
+          "/warriorslens/assets/wix-archive/wix-ec94386fb56c4f74adf1047bb014c927.jpg",
+          "/warriorslens/assets/wix-archive/wix-4067352c62fb413895627bae317dbdea.png",
+          "/warriorslens/assets/wix-archive/wix-c1454fd81f76401fb170bf9f790866b8.png",
+          "/warriorslens/assets/wix-archive/wix-87c5940a77d54006a8a48ea8ae176e88.jpg",
+          "/warriorslens/assets/wix-archive/wix-3413648e57ab4e05963081c4aef41184.png"
+        ],
+        "hidden": false
+      },
+      {
+        "slug": "frontline-portraits",
+        "title": "Frontline Portraits",
+        "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/frontline-portraits",
+        "lead": "/warriorslens/assets/wix-archive/wix-23e4b7ee9eed49cf97b72affab0907a2.jpg",
+        "paragraphs": [
+          "Frontline Portraits is a recent project that aims to showcase the raw and emotional side of military deployments, offering a unique perspective on the lives of soldiers in the field through captivating and moving photography. Deployments can be tough, pushing soldiers to their limits both physically and emotionally. However, amidst the challenges, there's a special opportunity to capture something profound through photography. Each portrait taken during deployment represents a moment of respite from the demands of duty, revealing a glimpse of the individuals behind the uniforms. It's an exhilarating experience to witness soldiers briefly stepping away from their roles, allowing their humanity to shine through. These images aren't just snapshots; they're snapshots of camaraderie, strength, and the shared experience of serving together. I firmly believe that every person has empathy and compassion within them, even in the toughest environments. Despite the need to prioritize safety and follow strict protocols, these portraits remind us of our ability to connect and understand one another. Through my camera lens, I aim to capture not only the physical appearance of my comrades but also the essence of who they are. These photos are a tribute to their sacrifices and a celebration of their humanity, fostering a sense of unity that transcends the challenges of deployment. In essence, these collections of portraits are windows into the shared experiences, emotions, and bonds formed during deployment. They're a reminder of the resilience, courage, and compassion that define us as individuals and as part of a larger community."
+        ],
+        "images": [
+          "/warriorslens/assets/wix-archive/wix-ce4301dfb21d46b1bd3c95758804d9a4.jpg",
+          "/warriorslens/assets/wix-archive/wix-80eab683be8442b7b4598a76800b239c.jpg",
+          "/warriorslens/assets/wix-archive/wix-c3891fa22b2e4e0781d6a56fc91b55db.jpg",
+          "/warriorslens/assets/wix-archive/wix-b9005dc5bfec452da730003a50c21e6a.jpg",
+          "/warriorslens/assets/wix-archive/wix-5ce6ab86ec3646c99834619127c355d7.jpg",
+          "/warriorslens/assets/wix-archive/wix-fd2de538fc8f403c88973f67e7032916.jpg",
+          "/warriorslens/assets/wix-archive/wix-7d67b2d1025b4d3e8f1d7e732b4fd731.jpg",
+          "/warriorslens/assets/wix-archive/wix-918d546fe03a4bef8ea81493978e5161.jpg",
+          "/warriorslens/assets/wix-archive/wix-b99c34d54ebd483382a7eaa269f26f29.jpg",
+          "/warriorslens/assets/wix-archive/wix-37abae55fcf84f9993d02f2a6cf5b59e.jpg",
+          "/warriorslens/assets/wix-archive/wix-c7e9d96c9c064065b9aa4d4da82a1975.jpg",
+          "/warriorslens/assets/wix-archive/wix-19d3cd4ddfa848398f86118620545913.jpg",
+          "/warriorslens/assets/wix-archive/wix-9da15c6e254c40c590cfc143da618822.jpg",
+          "/warriorslens/assets/wix-archive/wix-993bdf0a9ac14cb48f6e135fbbf5543a.jpg",
+          "/warriorslens/assets/wix-archive/wix-310a777f93654ec5a91290a72ea1d917.jpg",
+          "/warriorslens/assets/wix-archive/wix-a047ac4f0dd34c2a8867f0487d0ec5bb.jpg",
+          "/warriorslens/assets/wix-archive/wix-b22e2bd724914a7492fbcd35d221568d.jpg",
+          "/warriorslens/assets/wix-archive/wix-19e4e45cf61844388b3c2ea2fd0d38ff.jpg",
+          "/warriorslens/assets/wix-archive/wix-1f1d219b45954945b5760603afa03e10.jpg",
+          "/warriorslens/assets/wix-archive/wix-e2872135f8494aaa8ed61ad1d8dcd39b.jpg",
+          "/warriorslens/assets/wix-archive/wix-d5c2ec94dd80475baa065162d6c02a84.jpg",
+          "/warriorslens/assets/wix-archive/wix-7d2fd129f7cb42eea499c9a1b23c2b62.jpg",
+          "/warriorslens/assets/wix-archive/wix-aafe495ebcce4328b7dcde2497ce4ebe.jpg",
+          "/warriorslens/assets/wix-archive/wix-c48b0fe7abe04ad6b9e577f79582f70a.jpg",
+          "/warriorslens/assets/wix-archive/wix-08c32a5042f046f6a178703c723a0b46.jpg",
+          "/warriorslens/assets/wix-archive/wix-be06d8c122da4c3c8224ec16d5c9f236.jpg",
+          "/warriorslens/assets/wix-archive/wix-57718cee405843518ec4cc2b47717579.jpg"
+        ],
+        "hidden": false
+      },
+      {
+        "slug": "norwegian-combat",
+        "title": "Norwegian Combat",
+        "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/norwegian-combat",
+        "lead": "/warriorslens/assets/wix-archive/wix-fff002ede9ec4f1289aad8ae83712771.jpg",
+        "paragraphs": [
+          "Norway has been a committed member of the coalition forces in Iraq, contributing to efforts aimed at stabilizing the region and countering threats posed by terrorist organizations such as ISIS. The Norwegian contribution includes military support, humanitarian assistance, and capacity-building initiatives. Norwegian troops have been involved in training Iraqi security forces, providing advisory support, and participating in multinational operations to combat terrorism and promote peace and security in Iraq. Additionally, Norway has provided financial aid and humanitarian assistance to support the Iraqi people and facilitate reconstruction efforts in areas affected by conflict. Norway's commitment to the coalition underscores its dedication to global security and its willingness to contribute to international efforts to address shared challenges in the Middle East."
+        ],
+        "images": [
+          "/warriorslens/assets/wix-archive/wix-e461b954fe7141fba84a2771a3ab6141.jpg",
+          "/warriorslens/assets/wix-archive/wix-207d1a12b8644d70955c3dc4a2fd08ae.jpg",
+          "/warriorslens/assets/wix-archive/wix-6364f3c2cff64c6aa7357307a8ccc4e5.jpg",
+          "/warriorslens/assets/wix-archive/wix-13ab17ead4e940a0867fe7369ef87842.jpg",
+          "/warriorslens/assets/wix-archive/wix-6138fa122c2d46e8bf736558dde87e3b.jpg",
+          "/warriorslens/assets/wix-archive/wix-d4d1c503de0148819ec3778d9b34dcf9.jpg",
+          "/warriorslens/assets/wix-archive/wix-30c714cb2a104178ae1ab308d1433a67.jpg",
+          "/warriorslens/assets/wix-archive/wix-0ada990784bf4a15871ed5f61ae92aeb.jpg",
+          "/warriorslens/assets/wix-archive/wix-76c600086ace4e758b2e012da8e4394c.jpg",
+          "/warriorslens/assets/wix-archive/wix-48b75d5427b0455aa5f189caf1f2c150.jpg",
+          "/warriorslens/assets/wix-archive/wix-318107dc061d4e6b8317e2a4c4ff74af.jpg",
+          "/warriorslens/assets/wix-archive/wix-b870692093574ed08a8e2a1a6f56dead.jpg",
+          "/warriorslens/assets/wix-archive/wix-b96b615a26144e52a38c0b47518cb195.jpg",
+          "/warriorslens/assets/wix-archive/wix-7f6d5af436554f15953774fcc8d8de07.jpg",
+          "/warriorslens/assets/wix-archive/wix-2e9e322592d14006b8010566dcbf868d.jpg",
+          "/warriorslens/assets/wix-archive/wix-11e63cc5ab3d4e1aa057ce914ffeff5a.jpg",
+          "/warriorslens/assets/wix-archive/wix-fbc9563bde8448c7ae7e5f33238bf075.jpg",
+          "/warriorslens/assets/wix-archive/wix-62e11663dbe041e8a4d011b691e51cfa.jpg",
+          "/warriorslens/assets/wix-archive/wix-2e46097a4e24422393ff085fe0e31e4a.jpg",
+          "/warriorslens/assets/wix-archive/wix-c46b9059767a4c1a927612754cdfba2c.jpg",
+          "/warriorslens/assets/wix-archive/wix-e4aeba8eff634c4f98eeae20ebe08e24.jpg",
+          "/warriorslens/assets/wix-archive/wix-1b8b8ddb230c428aa7e7907ff767f57b.jpg",
+          "/warriorslens/assets/wix-archive/wix-537dd1a575014a7b90b4ec1092588729.jpg"
+        ],
+        "hidden": false
+      },
+      {
+        "slug": "combined-training",
+        "title": "Combined Training",
+        "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/combined-training",
+        "lead": "/warriorslens/assets/wix-archive/wix-9357d09500764b699c5f1ec7668aaf0a.jpg",
+        "paragraphs": [
+          "The combined training between Norwegian and US soldiers offers numerous benefits, fostering collaboration, interoperability, and mutual understanding between the two military forces. Through joint exercises, soldiers from both nations have the opportunity to exchange tactics, techniques, and best practices, enhancing their overall readiness and effectiveness in multinational operations. Additionally, training alongside Norwegian counterparts exposes US soldiers to different terrain, climates, and operational environments, broadening their skillset and adaptability. This cross-cultural interaction promotes camaraderie, builds trust, and strengthens the strategic partnership between Norway and the United States, ultimately contributing to increased security and stability in the region."
+        ],
+        "images": [
+          "/warriorslens/assets/wix-archive/wix-04302fd0abcb4a368b6fa1537ffdd9bf.jpg",
+          "/warriorslens/assets/wix-archive/wix-5b354e9226fa4edba84c83c1cc055e1a.jpg",
+          "/warriorslens/assets/wix-archive/wix-0b8e7180ba37431b8386759396bf5df8.jpg",
+          "/warriorslens/assets/wix-archive/wix-fd81b9e9ccc14f8eb59784ab9140fc47.jpg",
+          "/warriorslens/assets/wix-archive/wix-1577ed02692e452d80518fe301b3504c.jpg",
+          "/warriorslens/assets/wix-archive/wix-830f154c46084dfbb7c0a5bc220a8d58.jpg",
+          "/warriorslens/assets/wix-archive/wix-22ab5487c7914028bb13e73691248002.jpg",
+          "/warriorslens/assets/wix-archive/wix-164e0a7766ec47fabb8ea08b25a52dcc.jpg",
+          "/warriorslens/assets/wix-archive/wix-ab00a52ec8984fc8aef397ac7799807e.jpg",
+          "/warriorslens/assets/wix-archive/wix-ce30f86e06ff4552b2dfe55a4aea71b9.jpg",
+          "/warriorslens/assets/wix-archive/wix-e048dcbdeb0a471dbb6bfd3256e080ea.jpg",
+          "/warriorslens/assets/wix-archive/wix-305ec2dca3744b2fa4d7c30c45b65916.jpg"
+        ],
+        "hidden": false
+      },
+      {
+        "slug": "observation-post",
+        "title": "Observation Post",
+        "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/observation-post",
+        "lead": "/warriorslens/assets/wix-archive/wix-49e67506e7eb4e4ca44fa90cdbc2fe23.jpg",
+        "paragraphs": [
+          "Observation posts serve as critical vantage points for military units, providing continuous surveillance and early warning capabilities. Soldiers stationed at these positions maintain constant vigilance, monitoring enemy movements and terrain features to support tactical decision-making.",
+          "The strategic placement of observation posts allows units to maintain situational awareness across their area of operations. From these elevated positions, soldiers can identify potential threats, track patterns of life, and relay real-time intelligence to command elements.",
+          "Operating an observation post requires discipline, patience, and keen observational skills. Soldiers must remain alert for extended periods, documenting activity and maintaining communication with their unit while remaining concealed from enemy detection.",
+          "The photographs in this series capture the intensity and isolation of observation post duty, showing soldiers scanning the horizon through optics and maintaining their positions despite harsh environmental conditions.",
+          "These images highlight the critical role that observation posts play in force protection and mission success, documenting the dedication of the soldiers who serve in these demanding assignments."
+        ],
+        "images": [
+          "/warriorslens/assets/wix-archive/wix-1cd81b565264426c960342574c7e7d9b.jpg",
+          "/warriorslens/assets/wix-archive/wix-a9d1f41ed7084a319927356d4feaab69.jpg",
+          "/warriorslens/assets/wix-archive/wix-addc9901e77b46d4a790741871960905.jpg",
+          "/warriorslens/assets/wix-archive/wix-1a5524640c1446d5adc5c2890b6d79a5.jpg",
+          "/warriorslens/assets/wix-archive/wix-ddb4d9c6377f45ff84eed35f1adc39e6.jpg"
+        ],
+        "hidden": false
+      },
+      {
+        "slug": "on-patrol",
+        "title": "On Patrol",
+        "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/project-title-6",
+        "lead": "/warriorslens/assets/wix-archive/wix-a559c233d3014acdb71f2a34e25b0100.jpg",
+        "paragraphs": [
+          "Army foot patrols play a crucial role in military operations, providing a versatile and effective means of reconnaissance, surveillance, and engagement. These patrols are typically conducted by small teams of soldiers on foot, allowing for stealthy movement and access to terrain inaccessible by vehicles.",
+          "One of the primary objectives of foot patrols is to gather intelligence about enemy movements, activities, and terrain features. Soldiers on foot have the advantage of being able to observe their surroundings closely, detect signs of enemy presence, and gather valuable information to inform tactical decision-making.",
+          "Foot patrols also serve as a deterrent to enemy forces, demonstrating a visible military presence and maintaining security in areas of operation. By conducting regular patrols, soldiers can establish control over their assigned area, disrupt enemy operations, and prevent hostile actions.",
+          "In addition to reconnaissance and security tasks, foot patrols may also engage in a range of other activities, including humanitarian assistance, civil-military cooperation, and liaison with local populations. Soldiers on foot have the opportunity to interact directly with civilians, gather information about the local environment, and build positive relationships with communities.",
+          "However, foot patrols can also pose significant challenges and risks to soldiers, including exposure to enemy fire, improvised explosive devices (IEDs), and harsh environmental conditions. Proper planning, training, and risk assessment are essential to mitigate these risks and ensure the safety and effectiveness of foot patrols.",
+          "Overall, army foot patrols are a critical component of military operations, providing soldiers with the flexibility, mobility, and situational awareness needed to achieve mission objectives and maintain security in dynamic and unpredictable environments."
+        ],
+        "images": [
+          "/warriorslens/assets/wix-archive/wix-6090aae761ab43338faee85787f8803e.jpg",
+          "/warriorslens/assets/wix-archive/wix-7191da6da9a5481b978431f6bf4f137a.jpg"
+        ],
+        "hidden": false
+      },
+      {
+        "slug": "chargers-2021-season-opener",
+        "title": "LA Chargers 2021: Game Day Through My Lens",
+        "url": "",
+        "lead": "/warriorslens/assets/chargers-2021/DSC_0414.jpg",
+        "paragraphs": [
+          "September 2021 — FedExField, Landover, Maryland. I photographed the Chargers season opener against Washington, documenting the atmosphere, fan energy, and key moments from the game.",
+          "This gallery captures the pace and emotion of NFL game day while keeping the same visual tone and storytelling style used throughout the rest of the portfolio."
+        ],
+        "images": [
+          "/warriorslens/assets/chargers-2021/DSC_0414.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0415.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0430.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0443.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0486.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0498.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0613.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0697.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0712.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0729.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0746.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0756.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0769.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0805.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0848.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0964.jpg",
+          "/warriorslens/assets/chargers-2021/DSC_0998.jpg"
+        ],
+        "hidden": true
+      }
+    ]
+  },
+  "capabilities": {
+    "items": [
+      {
+        "code": "01",
+        "title": "Combat Camera",
+        "desc": "Documenting kinetic and contingency operations across austere environments — imagery that supports commander’s intent and the historical record.",
+        "items": [
+          "Operational documentation",
+          "Aerial / rotary platforms",
+          "Low-light & night ops",
+          "Embedded coverage"
+        ],
+        "hidden": false
+      },
+      {
+        "code": "02",
+        "title": "Public Affairs",
+        "desc": "Strategic visual storytelling aligned with theater-level themes and messages — from coalition coverage to media engagements.",
+        "items": [
+          "Theater messaging",
+          "Press / engagement support",
+          "Joint & multinational PA",
+          "Crisis communications"
+        ],
+        "hidden": false
+      },
+      {
+        "code": "03",
+        "title": "Multimedia & IMC",
+        "desc": "Integrated Marketing Communications applied to military storytelling — cohesive campaigns across photo, video, and graphic deliverables.",
+        "items": [
+          "Video production",
+          "Motion graphics",
+          "Print & digital design",
+          "Campaign strategy"
+        ],
+        "hidden": false
+      },
+      {
+        "code": "04",
+        "title": "Portraiture",
+        "desc": "Editorial-grade portraits of Soldiers, leaders, and units — capturing readiness, resilience, and the human dimension of military service.",
+        "items": [
+          "Command portraits",
+          "Unit identity",
+          "Editorial features",
+          "Recruitment imagery"
+        ],
+        "hidden": false
+      }
+    ]
+  },
+  "volunteer": {
+    "eyebrow": "Featured Project / Off-Duty",
+    "title": "Creating Smiles",
+    "subtitle": "A Project for Pershing Hill Elementary",
+    "heading": "Lens for the <em>community.</em>",
+    "meta": [
+      {
+        "k": "PROJECT TYPE",
+        "v": "Volunteer / School Interior Rebeautification"
+      },
+      {
+        "k": "DATE",
+        "v": "Aug — Sep 2025"
+      },
+      {
+        "k": "LOCATION",
+        "v": "Fort George G. Meade, MD"
+      },
+      {
+        "k": "ROLE",
+        "v": "Parent Volunteer Photographer"
+      }
+    ],
+    "body": [
+      "As a dedicated parent volunteer, I support Pershing Hill Elementary by documenting major school ceremonies and events. This was a special initiative to bring fresh, vibrant visuals to the school’s interior — working directly with the principal over two days to photograph and edit images that replaced outdated posters and rebeautified the school’s halls.",
+      "All children featured were photographed with the explicit consent of their parents. The goal was to capture genuine smiles and cement those happy memories into the very halls they walk every day."
+    ],
+    "stats": [
+      {
+        "value": "2",
+        "label": "Days On Site"
+      },
+      {
+        "value": "84",
+        "label": "Frames Curated"
+      },
+      {
+        "value": "1",
+        "label": "Principal Brief"
+      },
+      {
+        "value": "0",
+        "label": "Cost To School"
+      }
+    ],
+    "hero": "/warriorslens/assets/wix-archive/wix-466cca52283749759aef07007936b0bd.jpg",
+    "images": [
+      "/warriorslens/assets/pershing/F64A1072.jpg",
+      "/warriorslens/assets/pershing/F64A1079.jpg",
+      "/warriorslens/assets/pershing/F64A1080.jpg",
+      "/warriorslens/assets/pershing/F64A1101.jpg",
+      "/warriorslens/assets/pershing/F64A1104.jpg",
+      "/warriorslens/assets/pershing/F64A1113.jpg",
+      "/warriorslens/assets/pershing/F64A1117.jpg",
+      "/warriorslens/assets/pershing/F64A1133.jpg",
+      "/warriorslens/assets/pershing/F64A1139.jpg",
+      "/warriorslens/assets/pershing/F64A1141.jpg",
+      "/warriorslens/assets/pershing/F64A1146.jpg",
+      "/warriorslens/assets/pershing/F64A1160.jpg",
+      "/warriorslens/assets/pershing/F64A1180.jpg",
+      "/warriorslens/assets/pershing/F64A1185.jpg",
+      "/warriorslens/assets/pershing/F64A1189.jpg",
+      "/warriorslens/assets/pershing/F64A1190.jpg",
+      "/warriorslens/assets/pershing/F64A1207.jpg",
+      "/warriorslens/assets/pershing/F64A1214.jpg",
+      "/warriorslens/assets/pershing/F64A1220.jpg",
+      "/warriorslens/assets/pershing/F64A1225.jpg",
+      "/warriorslens/assets/pershing/F64A1226.jpg",
+      "/warriorslens/assets/pershing/F64A1230.jpg",
+      "/warriorslens/assets/pershing/F64A1471_1.jpg",
+      "/warriorslens/assets/pershing/F64A1472_1.jpg",
+      "/warriorslens/assets/pershing/F64A1473_1.jpg",
+      "/warriorslens/assets/pershing/F64A1474_1.jpg",
+      "/warriorslens/assets/pershing/F64A1476_1.jpg",
+      "/warriorslens/assets/pershing/F64A1478_1.jpg",
+      "/warriorslens/assets/pershing/F64A1479_1.jpg",
+      "/warriorslens/assets/pershing/F64A1482_1.jpg",
+      "/warriorslens/assets/pershing/F64A1483_1.jpg",
+      "/warriorslens/assets/pershing/F64A1485.jpg",
+      "/warriorslens/assets/pershing/F64A1491_2.jpg",
+      "/warriorslens/assets/pershing/F64A2303.jpg",
+      "/warriorslens/assets/wix-archive/wix-b241861028274ac193775a9481a9f544.jpg",
+      "/warriorslens/assets/wix-archive/wix-9dd5671d4a7b49bcb1244d060f74b429.jpg",
+      "/warriorslens/assets/wix-archive/wix-7c196c6008554e6e858469099607a7e6.jpg",
+      "/warriorslens/assets/wix-archive/wix-61a8216861af4b83914ff27fbb392b83.jpg",
+      "/warriorslens/assets/wix-archive/wix-c7342bfe404f488a9a5269235e59c4de.jpg",
+      "/warriorslens/assets/wix-archive/wix-622deb46f2b2428287c4583ebf7ab10d.jpg",
+      "/warriorslens/assets/wix-archive/wix-d94b1b9fcdec4e30a41d0c10063011b3.jpg",
+      "/warriorslens/assets/wix-archive/wix-4849984c6173427fbb5215e74a2b66b1.jpg",
+      "/warriorslens/assets/wix-archive/wix-376d5ce174d24f379c189700af1727ca.jpg",
+      "/warriorslens/assets/wix-archive/wix-ad178b1ac4c543cc93130d66a63f1675.jpg",
+      "/warriorslens/assets/wix-archive/wix-ac75c99264f2414e84ee4dc1bbe22b0b.jpg",
+      "/warriorslens/assets/wix-archive/wix-977e00c8b64644c5a4d450ca8c0ebd07.jpg",
+      "/warriorslens/assets/wix-archive/wix-73319456d3354dc19bd0df786daa4999.jpg",
+      "/warriorslens/assets/wix-archive/wix-1be49e346d6c4527907a1ecc73668a4f.jpg",
+      "/warriorslens/assets/wix-archive/wix-3cddd0b4244d4abc8a2db5dcab85e815.jpg",
+      "/warriorslens/assets/wix-archive/wix-5703b046a9ec42afb564cff57fb53c98.jpg",
+      "/warriorslens/assets/wix-archive/wix-20f29d6ba61340a384d5ce5c20bcce64.jpg",
+      "/warriorslens/assets/wix-archive/wix-a4f973beba5d49368bf1c9d4f367efba.jpg",
+      "/warriorslens/assets/wix-archive/wix-9ece6a7988ec44c9a86c613c7704c9fa.jpg",
+      "/warriorslens/assets/wix-archive/wix-9f74d03373f34cf9a3e7caa026704345.jpg",
+      "/warriorslens/assets/wix-archive/wix-3c210efb0a424187be9e9503ac627df5.jpg",
+      "/warriorslens/assets/wix-archive/wix-cc4fb09591e7420b9e3681f17697b35e.jpg",
+      "/warriorslens/assets/wix-archive/wix-e8082ee61c3245c09bb9ad515a68ef0c.jpg",
+      "/warriorslens/assets/wix-archive/wix-331f336e6ac54289af68dd5823d18dc1.jpg",
+      "/warriorslens/assets/wix-archive/wix-924fd905b18c44da95424f49d7232ba9.jpg",
+      "/warriorslens/assets/wix-archive/wix-0d7ccaf5a49e4e26b01ea7beb8a4a0f8.jpg",
+      "/warriorslens/assets/wix-archive/wix-748616eccd2547a8abb7670c339d8934.jpg",
+      "/warriorslens/assets/wix-archive/wix-7283ea068ea346cda8e096624ff3d2f8.jpg",
+      "/warriorslens/assets/wix-archive/wix-de1fa1c55ad5487abf9936730c5b758c.jpg",
+      "/warriorslens/assets/wix-archive/wix-81dc5b2b96c44185b44228706bfb2aba.jpg",
+      "/warriorslens/assets/wix-archive/wix-51e169ce0e1b4c21abc2d70e4791be73.jpg",
+      "/warriorslens/assets/wix-archive/wix-3d2ec7c9a489485fae5ffd351d7e352c.jpg",
+      "/warriorslens/assets/wix-archive/wix-64c7924c685947a1b3b65db5f6c4436a.jpg",
+      "/warriorslens/assets/wix-archive/wix-353093303ca8455699c91e8ac293f605.jpg",
+      "/warriorslens/assets/wix-archive/wix-7d9f807e842444e9aa54ffaca3ee7d15.jpg",
+      "/warriorslens/assets/wix-archive/wix-be86cbf3850245fc9615148b1213ff02.jpg",
+      "/warriorslens/assets/wix-archive/wix-ca961d14baef40c28e31515a276955d8.jpg",
+      "/warriorslens/assets/wix-archive/wix-191168b98edf46ab884a8b7f1ac9b6ff.jpg",
+      "/warriorslens/assets/wix-archive/wix-e5199c9287cf40a19bd4e669965c2b03.jpg",
+      "/warriorslens/assets/wix-archive/wix-fbfd5e67bbd14f20bbe3f8fdc87b981a.jpg",
+      "/warriorslens/assets/wix-archive/wix-e0d0eb6ed0ae480da64e090374952ce6.jpg",
+      "/warriorslens/assets/wix-archive/wix-838b6eaeb36e4e7fb67f6f6bca2beea9.jpg",
+      "/warriorslens/assets/wix-archive/wix-9900b1a571304b4c8d7d2d507008e30f.jpg",
+      "/warriorslens/assets/wix-archive/wix-abc89d7a661243fe82c8e7452e0897c5.jpg",
+      "/warriorslens/assets/wix-archive/wix-7e726ea06ab8493c90d4609803295152.jpg",
+      "/warriorslens/assets/wix-archive/wix-e9986eeb0e5f4efeb4e5904d7143ab98.jpg",
+      "/warriorslens/assets/wix-archive/wix-a02116b5f19347dc84cceb345eb1f921.jpg",
+      "/warriorslens/assets/wix-archive/wix-e18f268c519346329f13403ab3621b94.jpg",
+      "/warriorslens/assets/wix-archive/wix-af4edf02d4c64b95a63a95ed5743a2fb.jpg",
+      "/warriorslens/assets/wix-archive/wix-466cca52283749759aef07007936b0bd.jpg"
+    ],
+    "quote": "The same eye that documents a coalition mission belongs in the hallway of an elementary school.",
+    "quoteAttribution": "SSG J. C. HERNANDEZ",
+    "hidden": false
+  },
+  "experience": {
+    "entries": [
+      {
+        "year": "2026 — Present",
+        "role": "Public Affairs Specialist (46S)",
+        "org": "5th Armored Brigade",
+        "location": "Fort Bliss, TX",
+        "body": "Back at Fort Bliss with the 5th Armored Brigade, supporting brigade public affairs — command communication, unit features, command portraits, and training documentation across the formation.",
+        "hidden": false
+      },
+      {
+        "year": "2024 — 2025",
+        "role": "Combat Camera Team Lead, NAVCENT PA",
+        "org": "Navy Central Command — Public Affairs",
+        "location": "Bahrain / 5th Fleet AOR",
+        "body": "Led joint Combat Camera support across Army, Navy, and Air Force PA elements. Documented multinational maritime operations, exercises, and command-level engagements throughout the Combined Maritime Forces AOR.",
+        "hidden": false
+      },
+      {
+        "year": "2022 — 2023",
+        "role": "Combat Camera Team Lead, CJTF–OIR",
+        "org": "Combined Joint Task Force — Operation Inherent Resolve",
+        "location": "Iraq / Syria",
+        "body": "Led Combat Camera teams in support of theater-level Public Affairs themes and messages. Planned and executed visual documentation aligned with operational objectives and coalition messaging.",
+        "hidden": false
+      },
+      {
+        "year": "2021 — 2022",
+        "role": "Squad Leader / Visual Information Specialist",
+        "org": "55th Signal Company (Combat Camera), Fort Meade",
+        "location": "Fort Meade, MD",
+        "body": "Led a Combat Camera squad and served as company Webmaster — redesigned the AFPIMS site, streamlined mission support, and supported JPMRC 1–22 in Honolulu, Hawaii. Graduated the Advanced Leadership Course as a fully qualified VI Specialist.",
+        "hidden": false
+      },
+      {
+        "year": "2020",
+        "role": "Realignment — DINFOS",
+        "org": "Defense Information School",
+        "location": "Fort Meade, MD",
+        "body": "Completed the Mass Communications Foundations Course and the Graphic Design Course — transitioning from law enforcement to visual communications and strategic messaging.",
+        "hidden": false
+      },
+      {
+        "year": "2018",
+        "role": "MP Mobilization — Southern Border",
+        "org": "U.S. Army Military Police",
+        "location": "U.S. Southern Border",
+        "body": "Mobilized in support of national defense operations along the southern border. Augmented patrol and force-protection missions — the assignment that sharpened my eye for documentation under pressure.",
+        "hidden": false
+      },
+      {
+        "year": "2017 — 2019",
+        "role": "Patrol Team Leader / Supervisor (31B)",
+        "org": "U.S. Army — Fort Bliss",
+        "location": "El Paso, TX",
+        "body": "Led patrol teams and served as patrol supervisor. Conducted multiple TDY missions supporting law-enforcement and force-protection operations across CONUS.",
+        "hidden": false
+      },
+      {
+        "year": "2016",
+        "role": "Patrol & RTO Operator (31B)",
+        "org": "U.S. Army — Korea",
+        "location": "Republic of Korea",
+        "body": "Served as patrol and radiotelephone operator on the peninsula. Foundational tour in joint security operations and tactical reporting.",
+        "hidden": false
+      },
+      {
+        "year": "2013 — 2016",
+        "role": "Military Police Soldier (31B)",
+        "org": "U.S. Army — Fort Polk (now Fort Johnson)",
+        "location": "Louisiana",
+        "body": "Enlisted March 2013. Served from assistant gunner to senior patrol officer and team leader — the discipline that still shapes how I work in the field today.",
+        "hidden": false
+      }
+    ]
+  },
+  "map": {
+    "eyebrow": "Field Map / Operational Footprint",
+    "title": "Where the work was made.",
+    "intro": "Thirteen years of service across 10 duty stations, deployments, and exercises — from initial Military Police assignments at Fort Polk to coalition documentation in Iraq, Syria, Bahrain, and Pakistan, and current Public Affairs support at Fort Bliss. Click a pin to see the operation, role, and a sample of the imagery produced there.",
+    "waypoints": [
+      {
+        "key": "bliss",
+        "label": "Fort Bliss, TX",
+        "lat": 31.81,
+        "lon": -106.42,
+        "ops": "5th Armored Brigade — Public Affairs",
+        "role": "Public Affairs Specialist (46S)",
+        "years": "2026 — Present (also 2017–2019)",
+        "current": true,
+        "hidden": false
+      },
+      {
+        "key": "cavazos",
+        "label": "Fort Cavazos, TX",
+        "lat": 31.13,
+        "lon": -97.78,
+        "ops": "JEMX‑25 — Joint Emergency Medicine Exercise",
+        "role": "Combat Camera TDY",
+        "years": "2025",
+        "current": false,
+        "hidden": false
+      },
+      {
+        "key": "bahrain",
+        "label": "Manama / Bahrain",
+        "lat": 26.22,
+        "lon": 50.58,
+        "ops": "PATFORSWA — USCGC Glen Harris",
+        "role": "Coalition Maritime Documentation",
+        "years": "2024",
+        "current": false,
+        "hidden": false
+      },
+      {
+        "key": "pakistan",
+        "label": "Karachi / Pakistan",
+        "lat": 24.86,
+        "lon": 67.01,
+        "ops": "Inspired Union",
+        "role": "Bilateral Exercise Photography",
+        "years": "2024",
+        "current": false,
+        "hidden": false
+      },
+      {
+        "key": "meade",
+        "label": "Fort Meade, MD",
+        "lat": 39.1,
+        "lon": -76.74,
+        "ops": "55th Public Affairs Company",
+        "role": "Squad Leader / Combat Camera",
+        "years": "2020 — 2025",
+        "current": false,
+        "hidden": false
+      },
+      {
+        "key": "iraq",
+        "label": "Al Asad / Iraq",
+        "lat": 33.78,
+        "lon": 42.44,
+        "ops": "Operation Inherent Resolve",
+        "role": "Combat Camera Team Lead",
+        "years": "2022 — 2023",
+        "current": false,
+        "hidden": false
+      },
+      {
+        "key": "syria",
+        "label": "Eastern Syria",
+        "lat": 35,
+        "lon": 40.5,
+        "ops": "CJTF–OIR / Task Force Viking",
+        "role": "Combat Camera Team Lead",
+        "years": "2022 — 2023",
+        "current": false,
+        "hidden": false
+      },
+      {
+        "key": "border",
+        "label": "Southern Border",
+        "lat": 32.5,
+        "lon": -114,
+        "ops": "Operation Faithful Patriot",
+        "role": "Border Security",
+        "years": "2018",
+        "current": false,
+        "hidden": false
+      },
+      {
+        "key": "korea",
+        "label": "South Korea",
+        "lat": 37.55,
+        "lon": 126.99,
+        "ops": "Military Police rotation",
+        "role": "Military Police (31B)",
+        "years": "2015 — 2016",
+        "current": false,
+        "hidden": false
+      },
+      {
+        "key": "polk",
+        "label": "Fort Polk / Johnson, LA",
+        "lat": 31.05,
+        "lon": -93.21,
+        "ops": "Initial assignment",
+        "role": "Military Police (31B)",
+        "years": "2013 — 2015",
+        "current": false,
+        "hidden": false
+      }
+    ]
+  },
+  "coursework": {
+    "eyebrow": "Academic / WVU IMC",
+    "title": "Accelerated BS+MS Coursework",
+    "subtitle": "Strategy, branded content, and applied social media.",
+    "body": "Selected work from my accelerated B.S.+M.S. (4+1) in Integrated Marketing Communications at West Virginia University — currently completing the undergraduate phase, with shared 400-level courses already feeding the graduate track. The portfolio spans social media strategy, branded content & narrative, applied social media, and AR/VR — with case studies grounded in real organizations and IPs (55th Public Affairs Company, Randy’s Army Navy, Escape from Tarkov, Rainbow Six Siege, Salesforce x MrBeast, IKEA Place).",
+    "courses": [
+      {
+        "code": "JRL 432",
+        "title": "Social Media Strategy",
+        "instructor": "Jeri Knowlton"
+      },
+      {
+        "code": "JRL 433",
+        "title": "Social Media Application & Journalism",
+        "instructor": "Kelly Greathouse"
+      },
+      {
+        "code": "MDIA 438",
+        "title": "Branded Content & Narrative",
+        "instructor": "Michael DeLong"
+      },
+      {
+        "code": "MDIA 348",
+        "title": "Branded Content (Foundational)",
+        "instructor": "Michael DeLong"
+      }
+    ],
+    "filters": [
+      "All",
+      "Strategy",
+      "Branded Content",
+      "Social Media",
+      "AR / VR",
+      "Extra Credit"
+    ],
+    "items": [
+      {
+        "id": "jrl432-u12",
+        "tag": "Strategy",
+        "course": "JRL 432",
+        "unit": "Unit 12",
+        "title": "55th Public Affairs Company — Social Strategy",
+        "summary": "Six-month integrated social plan for the 55th PAC during its rebrand from a Combat Camera signal unit to a public-affairs mission set. SWOT, audience laddering, OPSEC review, and a content cadence built around real Combat Camera assets.",
+        "file": "/warriorslens/files/JRL432_Unit12_55thPAC-SocialStrategy.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "jrl432-u8",
+        "tag": "Strategy",
+        "course": "JRL 432",
+        "unit": "Unit 8",
+        "title": "Randy’s Army Navy — Social Audit",
+        "summary": "Audit and growth strategy for a veteran-owned military surplus shop near Fort Meade. Channel mix recommendations, content pillars, and a 90-day calendar focused on the military / first-responder community.",
+        "file": "/warriorslens/files/JRL432_Unit8_RandysArmyNavy-SocialAudit.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "jrl432-ec",
+        "tag": "Extra Credit",
+        "course": "JRL 432",
+        "unit": "Extra Credit",
+        "title": "AI Tools for Social Media Managers",
+        "summary": "Critical look at how generative AI — ChatGPT, image models, and analytics copilots — are reshaping the day-to-day of social media practitioners, with guardrails for ethics and disclosure.",
+        "file": "/warriorslens/files/JRL432_ExtraCredit_AI-SocialMedia.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "jrl433-u7",
+        "tag": "Social Media",
+        "course": "JRL 433",
+        "unit": "Unit 7",
+        "title": "Live Sports & Second-Screen Behavior",
+        "summary": "Analysis of mobile / second-screen engagement during live sports and recommendations for sports brands building real-time social activations alongside the broadcast.",
+        "file": "/warriorslens/files/JRL433_Unit7_LiveSports-SecondScreen.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "jrl433-u9",
+        "tag": "Social Media",
+        "course": "JRL 433",
+        "unit": "Unit 9",
+        "title": "User-Generated Content for Hardware Brands",
+        "summary": "How gaming peripheral and PC hardware companies (Razer, Logitech, NZXT) can systematize creator UGC and citizen reporting into editorial pipelines without losing brand voice.",
+        "file": "/warriorslens/files/JRL433_Unit9_UGC-Hardware.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "jrl433-u11",
+        "tag": "Social Media",
+        "course": "JRL 433",
+        "unit": "Unit 11",
+        "title": "Rainbow Six Siege — Esports Community",
+        "summary": "Case study of Ubisoft’s Rainbow Six Siege esports ecosystem: operator-based meta, community programs, and how editorial / livestream content reinforces a deeply invested player base.",
+        "file": "/warriorslens/files/JRL433_Unit11_RainbowSix-Esports.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "mdia438-u8",
+        "tag": "Branded Content",
+        "course": "MDIA 438",
+        "unit": "Unit 8",
+        "title": "Escape from Tarkov — Promotion Plan",
+        "summary": "Owned, earned, and paid promotion targeting hardcore FPS / extraction-shooter players ages 18–34 in NA & EU. Channel-by-channel narrative around Tarkov’s high-stakes loop.",
+        "file": "/warriorslens/files/MDIA438_Unit8_EscapeFromTarkov-Promotion.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "mdia438-u10",
+        "tag": "Branded Content",
+        "course": "MDIA 438",
+        "unit": "Unit 10",
+        "title": "Tarkov — Launch Trailer Breakdown",
+        "summary": "Shot-by-shot read of the Escape from Tarkov v1.0 storyline launch trailer as a marketing artifact — cinematic conventions, audience targeting, and how it sets up post-launch CRM.",
+        "file": "/warriorslens/files/MDIA438_Unit10_Tarkov-LaunchTrailer.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "mdia438-u12",
+        "tag": "Branded Content",
+        "course": "MDIA 438",
+        "unit": "Unit 12",
+        "title": "Tarkov — Six-Month Campaign Deck",
+        "summary": "Full presentation deck (PPTX) defining success metrics and measurement tools for a six-month owned, paid, and earned media plan around Escape from Tarkov.",
+        "file": "/warriorslens/files/MDIA438_Unit12_Tarkov-CampaignDeck.pptx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "mdia348-ec",
+        "tag": "Extra Credit",
+        "course": "MDIA 348",
+        "unit": "Extra Credit",
+        "title": "Salesforce x MrBeast — Super Bowl LX",
+        "summary": "Analysis of “The Vault” — Salesforce’s Super Bowl LX collaboration with MrBeast — as a model of branded content that uses live broadcast as a launchpad for an owned media flywheel.",
+        "file": "/warriorslens/files/MDIA348_ExtraCredit_Salesforce-MrBeast.docx",
+        "year": "2026",
+        "hidden": false
+      },
+      {
+        "id": "u9-arvr",
+        "tag": "AR / VR",
+        "course": "JRL 433",
+        "unit": "Unit 9 (AR/VR)",
+        "title": "AR / VR in Brand Experience — IKEA Place",
+        "summary": "How AR (IKEA Place) and VR are reshaping retail and consumer marketing — trade-offs between novelty, utility, and conversion lift.",
+        "file": "/warriorslens/files/Unit9_AR-VR-IKEA.docx",
+        "year": "2026",
+        "hidden": false
+      }
+    ]
+  },
+  "insights": {
+    "eyebrow": "IMC Strategy & Campaigns",
+    "title": "Audience research, brand positioning, deployed.",
+    "kicker": "WVU — Integrated Marketing Communications",
+    "intro": "Three applied IMC campaigns from coursework in WVU’s accelerated B.S.+M.S. program — translating audience research, brand positioning, and visual storytelling into deployable strategy, plus a featured field essay on what military photography actually does for the public record.",
+    "campaigns": [
+      {
+        "code": "01",
+        "course": "JRL 433 — Integrated Marketing Communications",
+        "title": "Escape from Tarkov — IMC Launch Strategy",
+        "objective": "Develop a full-scale IMC launch strategy for Escape from Tarkov targeting the hardcore tactical shooter segment — military veterans, hardcore gamers (18–34), and tactical-sim enthusiasts.",
+        "pillars": [
+          "Realism.",
+          "Tension.",
+          "Mastery."
+        ],
+        "deliverables": [
+          "Market research & competitive analysis vs. Call of Duty and Arma III",
+          "Brand positioning as the authentic tactical experience",
+          "Multi-channel architecture across Twitch, YouTube, Reddit, Meta, Google",
+          "Unified IMC message map applied to every touchpoint",
+          "$500K hypothetical media plan with channel-level ROI projections"
+        ],
+        "outcome": "Demonstrates the ability to translate complex audience insights into a cohesive brand narrative that drives both community engagement and conversion.",
+        "hidden": false
+      },
+      {
+        "code": "02",
+        "course": "JRL 432 — Marketing Research & Consumer Behavior",
+        "title": "Consumer Profile & Audience Segmentation",
+        "objective": "Build a comprehensive consumer profile and segmentation framework to identify high-value target markets for strategic communication planning.",
+        "pillars": [
+          "Research.",
+          "Segment.",
+          "Activate."
+        ],
+        "deliverables": [
+          "Primary research design — surveys and interview protocols",
+          "VALS-based psychographic & behavioral profiling",
+          "Three fully realized consumer personas",
+          "Consumer journey maps and segmentation matrices",
+          "Cross-platform media behavior analysis informing channel selection"
+        ],
+        "outcome": "Demonstrates expertise in transforming raw market intelligence into actionable audience insights that drive targeted, resonant communication.",
+        "hidden": false
+      },
+      {
+        "code": "03",
+        "course": "MDIA 438 — Media Strategy & Production",
+        "title": "Media Strategy & Visual Storytelling Production",
+        "objective": "Develop and execute a comprehensive media production strategy integrating visual storytelling with strategic communication objectives for military and public-affairs audiences.",
+        "pillars": [
+          "Plan.",
+          "Produce.",
+          "Distribute."
+        ],
+        "deliverables": [
+          "Pre-production packages — shot lists, storyboards, schedules",
+          "Scripted, shot, and edited video assignments",
+          "Public Affairs doctrine applied to civilian media strategy",
+          "Platform-specific cuts — YouTube, Reels, broadcast",
+          "Content calendar & distribution framework end-to-end"
+        ],
+        "outcome": "Bridges field-tested visual documentation — OIR, NAVCENT, and JEMX coverage — with academic media strategy. Military experience is a strategic advantage, not a backstory.",
+        "hidden": false
+      }
+    ],
+    "advantage": {
+      "title": "The Warrior Communicator Advantage",
+      "body": "SSG Julio C. Hernandez is not a photographer who learned marketing. He is a non-commissioned officer with 13 years of service — seven of them as a Military Police Soldier (Fort Polk, Korea, Fort Bliss) before reclassifying in 2021 as a Multimedia Illustrator merged into the Combat Documentation field. From that point on he led Combat Camera coverage downrange in Iraq and Syria for CJTF–Operation Inherent Resolve, then served as Lead COMCAM for Navy Central Command in Bahrain. Every campaign in this portfolio reflects a core truth: the most powerful brand stories are built on authentic experience, disciplined research, and mission-focused execution. These are skills the Army didn’t teach from a textbook — they were earned downrange.",
+      "cta": "Available for freelance contracts, consulting engagements, and full-time strategic communications roles."
+    }
+  },
+  "journal": {
+    "posts": [
+      {
+        "slug": "trading-steel-for-carbon-mirrorless-transition",
+        "title": "Trading Steel for Carbon: Jumping From the 5D Mark III to Mirrorless",
+        "date": "2026-04-29",
+        "category": "Gear Review",
+        "dek": "A combat camera / PA specialist talks through retiring a Canon 5D Mark III, flirting with a GH5 II, and eyeing a modern full-frame workhorse.",
+        "image": "/warriorslens/uploads/5d-mark-iv-after-a-really-muddy-cave-trip-and-after-v0-u5tp2qa5tafa1.jpg",
+        "caption": "",
+        "references": [
+          {
+            "text": "Adorama — Sell Your Used Gear",
+            "url": "https://www.adorama.com/sell-your-used-gear"
+          },
+          {
+            "text": "Adorama — Trade Used Cameras, Lenses, Video Equipment & Get Cash",
+            "url": "https://www.adorama.com/g/sell-your-used-gear-abs"
+          },
+          {
+            "text": "Adorama — Buying & Selling Used",
+            "url": "https://www.adorama.com/help/usedMarketplace"
+          },
+          {
+            "text": "Amateur Photographer — The Best Full Frame Mirrorless Cameras in 2026",
+            "url": "https://amateurphotographer.com/buying-advice/best-full-frame-mirrorless-cameras/"
+          },
+          {
+            "text": "Photography Life — The Best Mirrorless Cameras of 2026",
+            "url": "https://photographylife.com/best-mirrorless-camera"
+          }
+        ],
+        "body": "For years, my workhorse was a Canon 5D Mark III with a rotating cast of lenses and a few weird vintage primes that somehow kept ending up in my bag. It covered volunteer work, unit events, and a lot of life in between without complaining.\n\nBut mirrorless is no longer a fad. It is the new baseline for hybrid shooters, and even a stubborn camera nerd and combat camera / PA specialist has to adapt. This post kicks off a series on Warriors Lens about what it really looks like to move from an old DSLR legend into the modern mirrorless world.\n\nThe 5D Mark III still earns its respect. It delivers clean files, that classic full-frame look, and a rugged body that takes field conditions in stride. Paired with a 58 mm vintage Japanese prime—soft wide open, wild character, and beautiful bokeh—it turned routine coverage into a chance to be more intentional and artistic.\n\nWhere it struggles is exactly where today’s missions are headed: hybrid work. The autofocus and codecs feel dated for modern video, and the workflow lags behind what newer mirrorless bodies offer for fast PA turnaround and DVIDS-ready content. That is what pushed me to experiment with a very different path: Micro Four Thirds and the Panasonic GH5 II.\n\nOn paper, the GH5 II is almost the opposite of the 5D Mark III. The sensor is smaller, depth of field is not as shallow, but the stabilization, video tools, and all-day carry weight are built for real-world hybrid shooters. In the field, it gives me lighter gear, better handheld footage, and more modern video features without feeling fragile.\n\nAt the same time, full-frame still calls my name. Cameras like the Canon R6 II, Nikon Z6 III, and Panasonic S5 II keep popping up as capable, weather-sealed hybrids with strong low-light performance and fast autofocus. They look like true successors to what the 5D Mark III did for stills, while finally taking video seriously.\n\nRight now, I am in the middle of that decision space. Do I fully embrace Micro Four Thirds for practicality and stabilization, or trade my 5D Mark III kit through Adorama and jump into a modern full-frame mirrorless system with one solid 24–105-style zoom? This series will document that process honestly—what I gain, what I lose, and what actually matters in the field.\n\nIf you are another camera nerd, a military shooter, or someone stuck between your old DSLR and the mirrorless world, I want these posts to feel like a realistic, boots-on-the-ground review. No sponsored unboxings, just real gear decisions from someone who has to live with the consequences on mission and at home.",
+        "published": true
+      },
+      {
+        "slug": "beyond-the-frontlines",
+        "title": "Beyond the Frontlines: A Photographer’s Mission to Capture Military Life",
+        "date": "2025-09-15",
+        "category": "Field Essay",
+        "dek": "What military photography actually does for the public record — told from seven years on patrol and three deployments behind the lens.",
+        "image": "/warriorslens/assets/wix-archive/wix-a6b827b7fe604a89829034b809f7df59.jpg",
+        "caption": "Figure 1. Staff Sergeant Timmy Fair — U.S. Army, Operation Inherent Resolve, Al Asad Air Base, Iraq, 2022.",
+        "body": "My journey into military photography didn’t start with a camera in hand — it began after seven years as a military police officer. I was all over the place: Louisiana, South Korea, Fort Bliss. I loved the structured life, but I always felt a pull to be more creative. So in 2021 I reclassified as a multimedia illustrator.\n\nAfter training, my new job merged with combat documentation specialists. I had a handle on photography from school, but most of what I learned came from hands-on training. During that time I took a photo that showed me the real purpose of the work. I needed a test shot, and Staff Sergeant Timmy Fair from the Michigan National Guard let me take it. In that moment I realized he was more than a uniform — he had a story.\n\nMy camera was naturally drawn to him because I was always by his side, in a vehicle or out on foot patrol. The moment that stands out most was a night on the outskirts of Al Asad Airbase. Tensions were rising because Iraqi service members thought our vehicles had knocked out the power to their post. In the pitch black, with just a few red and green lights on our soldiers, I had to lean on my low-light skills. SSG Fair held out a hand — a calm, deliberate gesture that stopped the commotion. He had a translator explain we hadn’t cut their power, then handed over a case of energy drinks as a show of good faith. We eventually traced the issue to corroded wires. His presence — calm, stern, deliberate — still resonates with me.\n\nA single photo can do a lot. It helps civilians understand what military life actually looks like. Our work bridges the gap between service members and the public, putting a face to the people who serve. The role has a long history — from bulky Crimean and Civil War cameras shaping early public perception of conflict to today’s Public Affairs imagery providing a truthful, accurate, and timely account of operations.\n\nThe perks outweigh the challenges. After seven years as an MP my closest brush with deployment was a 2018 border surge. Within a few years as a combat documentation specialist I deployed to Iraq and Syria, then to Bahrain. The downsides — dated equipment, edit constraints — are minor next to the mission and the travel.\n\nWant to see more of the stories military photographers tell? Visit DVIDS or connect with me on LinkedIn.",
+        "references": [
+          {
+            "text": "Di Trolio, R. (2025). A Visual Instrument for Military Public Affairs. Digital Commons@Lindenwood University.",
+            "url": "https://digitalcommons.lindenwood.edu/cgi/viewcontent.cgi?article=2379&context=theses"
+          },
+          {
+            "text": "History is Now Magazine. (2023, October 20). War Photography Through the Ages.",
+            "url": "http://www.historyisnowmagazine.com/blog/2023/10/20/war-photography-through-the-ages"
+          },
+          {
+            "text": "U.S. Naval Institute. (1944). Combat Photography. Proceedings, 70(10), 500.",
+            "url": "https://www.usni.org/magazines/proceedings/1944/october/combat-photography"
+          }
+        ],
+        "published": true
+      }
+    ]
+  },
+  "press": {
+    "eyebrow": "Press",
+    "title": "Imagery in circulation.",
+    "subtitle": "A running record of legitimate publications, policy outlets, official DoD newsrooms, and international press that have used my DVIDS-released photography to illustrate their reporting. Stock and stolen-image resellers (iStock, Getty, Alamy, etc.) are intentionally excluded.",
+    "items": [
+      {
+        "title": "CRDAMC Wraps Up Joint Emergency Medicine Exercise",
+        "publication": "Carl R. Darnall Army Medical Center",
+        "date": "2025-06",
+        "summary": "Official article on JEMX-25 exercise — uses Hernandez medical training photos.",
+        "url": "https://darnall.tricare.mil/News-Gallery/Articles/Article/4220131/crdamc-wraps-up-joint-emergency-medicine-exercise-testing-austere-environment-s",
+        "hidden": false
+      },
+      {
+        "title": "Pentagon Announces Syria Force Consolidation Under Operation Inherent Resolve",
+        "publication": "Homeland Security Today",
+        "date": "2025-04-18",
+        "summary": "The Pentagon announced the consolidation of U.S. forces in Syria under Combined Joint Task Force – Operation Inherent Resolve to select locations, reducing the footprint to less than a thousand U.S. forces in the coming months following ISIS's 2019 territorial defeat.",
+        "url": "https://www.hstoday.us/subject-matter-areas/counterterrorism/pentagon-announces-syria-force-consolidation-under-operation-inherent-resolve/",
+        "hidden": false
+      },
+      {
+        "title": "What to Expect in the Next Iteration of MREs",
+        "publication": "Joint Base San Antonio",
+        "date": "2025",
+        "summary": "Feature on next-gen MREs using Hernandez photo of rucksack with rations.",
+        "url": "https://www.jbsa.mil/News/News/Article/4314106/what-to-expect-in-the-next-iteration-of-mres/",
+        "hidden": false
+      },
+      {
+        "title": "US, Gulf nations officials discuss regional threats and counter capabilities",
+        "publication": "IR-IA News",
+        "date": "2024-02-13",
+        "summary": "A U.S. delegation participated in U.S.-Gulf Cooperation Council (GCC) Working Group meetings in Saudi Arabia from February 13 to 16, led by the U.S. Defense Department on air and missile defense and maritime security, discussing threats from Iran including UAV proliferation, maritime aggression, cooperation with Russia, and ways to enhance regional defense integration.",
+        "url": "https://www.ir-ia.com/news/us-gulf-nations-officials-discuss-regional-threats-and-counter-capabilities/",
+        "hidden": false
+      },
+      {
+        "title": "Troops in Iraq, Syria had close calls with militia attacks",
+        "publication": "Military Times",
+        "date": "2024-03-07",
+        "summary": "U.S. Central Command's Army Gen. Erik Kurilla testified to the Senate Armed Services Committee that several of the 173 attacks by Iran-backed militias on U.S. troops in Iraq, Syria, and Jordan from October 17 to February 5 were close calls that could have injured or killed service members if not for fortunate mishaps like drones hitting other objects or getting caught in netting, despite most attacks causing no casualties except for three troops killed and nearly 200 injured in a January 28 drone attack on Tower 22 in Jordan.",
+        "url": "https://www.militarytimes.com/news/your-military/2024/03/07/troops-in-iraq-syria-had-close-calls-with-militia-attacks/",
+        "hidden": false
+      },
+      {
+        "title": "Iranian-Backed Militants, Aided by Syria, Bombarding US Forces",
+        "publication": "Stars and Stripes",
+        "date": "2024-11-26",
+        "summary": "Stripes print edition feature on Iranian proxy attacks — Hernandez photo of Soldiers credited.",
+        "url": "https://epub.stripes.com/docs/GSS_GSS_261124/GSS_GSS_261124.pdf",
+        "hidden": false
+      },
+      {
+        "title": "PATFORSWA Change-of-Command Ceremony",
+        "publication": "U.S. Coast Guard News",
+        "date": "2024-06-18",
+        "summary": "USCG official news record using Hernandez's Bahrain change-of-command photo.",
+        "url": "https://www.news.uscg.mil/Doing-Business/Photos/igphoto/2003491130/",
+        "hidden": false
+      },
+      {
+        "title": "Inspired Union 24",
+        "publication": "U.S. Navy",
+        "date": "2024-04-29",
+        "summary": "Official U.S. Navy photo gallery record — Hernandez's Inspired Union 24 image.",
+        "url": "https://www.navy.mil/Resources/Photo-Gallery/igphoto/2003455849/",
+        "hidden": false
+      },
+      {
+        "title": "World War 3 Idaho Invades Syria",
+        "publication": "Blind Bat News",
+        "date": "2023-02-09",
+        "summary": "The article claims that on 26JAN2023 the Idaho-based Snake River Brigade's M2A2 Bradley from Charlie Company-2nd Battalion-116th Cavalry Brigade Combat Team, Idaho National Guard, escorted U.S./NATO units inside Syria under the guise of supporting the Syrian Democratic Forces (SDF) as part of Operation Inherent Resolve, which involved at least 108 U.S.-led operations in 2022, with Michigan's 1st Battalion-125th Infantry Regiment-37th Infantry Brigade Combat Team conducting weapons qualifications and other NATO members like Norway’s Telemark Mechanized Infantry Battalion under Task Force Viking operating in Syria's eastern oil/gas fields.",
+        "url": "https://www.blindbatnews.com/2023/02/world-war-3-idaho-invades-syria/104659",
+        "hidden": false
+      },
+      {
+        "title": "Telemark Mechanized Infantry Battalion Smoke Grenade Training",
+        "publication": "CJTF-OIR (Operation Inherent Resolve)",
+        "date": "2023",
+        "summary": "Video segment of Norwegian Telemark Soldiers training with Task Force Viking — credited to Julio Hernandez.",
+        "url": "https://www.inherentresolve.mil/NEWSROOM/Video/?videoid=870084",
+        "hidden": false
+      },
+      {
+        "title": "Norwegian Engineer Battalion Training",
+        "publication": "CJTF-OIR (Operation Inherent Resolve)",
+        "date": "2023",
+        "summary": "Video of Norwegian engineers training under CJTF-OIR — Hernandez credit.",
+        "url": "https://www.inherentresolve.mil/NEWSROOM/Video/?videoid=875594",
+        "hidden": false
+      },
+      {
+        "title": "CENTCOM: Rockets Strike US Mission Support Site Conoco in Syria",
+        "publication": "Coffee or Die",
+        "date": "2023-01-04",
+        "summary": "US forces and Kurdish-led partners are investigating a 107mm rocket attack on Mission Support Site Conoco in northeastern Syria on Jan. 4, 2023, which caused no casualties or damage, amid declining to confirm counter-fire responses.",
+        "url": "https://coffeeordie.com/base-mission-support-site-conoco/",
+        "hidden": false
+      },
+      {
+        "title": "CENTCOM: US, Partners, Beating \"Degraded\" Islamic State Group",
+        "publication": "Coffee or Die",
+        "date": "2023-01",
+        "summary": "Feature on CENTCOM's annual ISIS report — uses Hernandez patrol photo.",
+        "url": "https://www.coffeeordie.com/article/centcom-islamic-state",
+        "hidden": false
+      },
+      {
+        "title": "قائد التحالف الدولي ضد داعش: \"تراجع هجمات التنظيم في العراق وسوريا\"",
+        "publication": "Euronews Arabic",
+        "date": "2023-04-24",
+        "summary": "أفاد التحالف الدولي بتراجع هجمات تنظيم الدولة الإسلامية في العراق وسوريا بنسبة 68% في العراق و55% في سوريا خلال الأشهر الأولى من 2023 مقارنة بالعام السابق، مع تفاصيل عن نشاط التنظيم المتبقي وجهود مكافحته.",
+        "url": "https://arabic.euronews.com/2023/04/24/international-coalition-decrease-is-attacks-iraq-syria-terrorism",
+        "hidden": false
+      },
+      {
+        "title": "ISIS Senior Leader Killed and Four U.S. Servicemembers Wounded in Helicopter Raid",
+        "publication": "Homeland Security Today",
+        "date": "2023-02",
+        "summary": "News article on partnered U.S./SDF helicopter raid in northeastern Syria — uses Hernandez photo.",
+        "url": "https://www.hstoday.us/subject-matter-areas/counterterrorism/isis-senior-leader-killed-and-four-u-s-servicemembers-wounded-in-helicopter-raid-in-northeastern-syria/",
+        "hidden": false
+      },
+      {
+        "title": "Известия: U.S. military operations in Syria",
+        "publication": "Izvestia",
+        "date": "2023",
+        "summary": "Russian news coverage of U.S. military presence in Syria.",
+        "url": "https://iz.ru/export/google/amp/1594567",
+        "hidden": false
+      },
+      {
+        "title": "Out of the Desert: ISIS's Strategy for a Long War",
+        "publication": "Middle East Institute",
+        "date": "2023",
+        "summary": "Policy analysis on ISIS strategy — uses Hernandez CENTCOM imagery.",
+        "url": "https://mei.edu/publication/out-desert-isiss-strategy-long-war/",
+        "hidden": false
+      },
+      {
+        "title": "Rebuilding Raqqa: Understanding the Toll of Syria's Civil War",
+        "publication": "Middle East Institute",
+        "date": "2023",
+        "summary": "MEI video analysis on Raqqa reconstruction — uses Hernandez photo via CENTCOM.",
+        "url": "https://mei.edu/video/rebuilding-raqqa-understanding-toll-syrias-civil-war/",
+        "hidden": false
+      },
+      {
+        "title": "OAF Nation: 31 March 2023 Briefing",
+        "publication": "OAF Nation",
+        "date": "2023-03-31",
+        "summary": "Defense news briefing covering recent events in CENTCOM AOR.",
+        "url": "https://www.oafnation.com/news/31mar23tbi?format=amp",
+        "hidden": false
+      },
+      {
+        "title": "Buckeye Guard, Vol. 41 No. 1",
+        "publication": "Ohio National Guard",
+        "date": "2023",
+        "summary": "Official Ohio National Guard magazine featuring 37th IBCT deployment coverage.",
+        "url": "https://www.ong.ohio.gov/buckeye-guard/bg-vol41-no1/index.html",
+        "hidden": false
+      },
+      {
+        "title": "CENTCOM says US troops weren’t injured during drone attack in Iraq, reversing earlier statement",
+        "publication": "Stars and Stripes",
+        "date": "2023-04-13",
+        "summary": "U.S. Central Command clarified that no American troops suffered traumatic brain injuries in a drone attack on a convoy in Sulaymaniyah, Iraq, attributing earlier reports of injuries to a misunderstanding, with the drone missing the convoy by slightly more than 100 yards.",
+        "url": "https://www.stripes.com/theaters/middle_east/2023-04-13/iraq-isis-turkey-kurdistan-9789824.html",
+        "hidden": false
+      },
+      {
+        "title": "Military experts aren’t buying militant group’s claims in fatal attack at US base in Syria",
+        "publication": "Stars and Stripes",
+        "date": "2023-03-31",
+        "summary": "Military experts doubt the claims of responsibility by the little-known Islamic militia Liwa al-Ghaliboun for a deadly drone attack on a U.S. base in Syria on March 23 that killed an American contractor and wounded others, suspecting Iran and its IRGC as the true perpetrators using the group as a front.",
+        "url": "https://www.stripes.com/theaters/middle_east/2023-03-31/syria-attack-iran-9659971.html",
+        "hidden": false
+      },
+      {
+        "title": "Uptick in Russian fighter jets flying over US troops in Syria, air chief says",
+        "publication": "Stars and Stripes",
+        "date": "2023-03-08",
+        "summary": "U.S. troops in Syria are experiencing an uptick in Russian fighter jets flying over their positions without warning, according to Lt. Gen. Alexus Grynkewich, commander of Air Forces Central.",
+        "url": "https://www.stripes.com/theaters/middle_east/2023-03-08/syria-russia-isis-9422408.html",
+        "hidden": false
+      },
+      {
+        "title": "Quake aid is political pawn as powers clash over Syria access",
+        "publication": "Stars and Stripes",
+        "date": "2023-02-11",
+        "summary": "Aid deliveries to tens of thousands of Syrians affected by the earthquake are being hampered by political wrangling between rival powers including the U.S., Europe, Russia, Turkey, and the Syrian government over sanctions and access to rebel-held areas.",
+        "url": "https://www.stripes.com/theaters/middle_east/2023-02-11/quake-aid-political-pawn-powers-clash-syria-access-9110017.html",
+        "hidden": false
+      },
+      {
+        "title": "Military Photo of the Day: U.S. Army Conducts a Joint Dismounted Patrol in Syria",
+        "publication": "Stream.org",
+        "date": "2023-01",
+        "summary": "Featured photo of Task Force Viking joint dismounted patrol in Syria.",
+        "url": "https://stream.org/military-photo-of-the-day-us-army-conducts-a-joint-dismounted-patrol-in-syria/",
+        "hidden": false
+      },
+      {
+        "title": "Service & Sacrifice: Under Attack",
+        "publication": "Stream.org",
+        "date": "2023",
+        "summary": "Editorial coverage of U.S. troops under attack in Syria and Iraq.",
+        "url": "https://stream.org/service-sacrifice-under-attack/",
+        "hidden": false
+      },
+      {
+        "title": "Service & Sacrifice: Escalating Attacks",
+        "publication": "Stream.org",
+        "date": "2023",
+        "summary": "Editorial coverage of escalating attacks on U.S. positions.",
+        "url": "https://stream.org/service-sacrifice-escalating-attacks/",
+        "hidden": false
+      },
+      {
+        "title": "POTD: H&K with Combined Joint Task Force in Al Asad Air Base, Iraq",
+        "publication": "The Firearm Blog",
+        "date": "2023-03-09",
+        "summary": "Al Asad Air Base. More Norwegian Soldiers assigned to Telemark Battalion, Task Force Viking. Several Heckler & Koch rifles.",
+        "url": "https://www.thefirearmblog.com/blog/2023/03/09/potd-hk-al-asad-air-base-iraq/?utm_source=rss&utm_medium=rss&utm_campaign=rss",
+        "hidden": false
+      },
+      {
+        "title": "Combined Joint Task Force - Operation Inherent Resolve troops conduct a joint patrol",
+        "publication": "U.S. Central Command",
+        "date": "2023-02-03",
+        "summary": "U.S. Army Spc. Alex Martin and 1st Lt. Zac Thompson, assigned to Bravo Company, 1st Battalion, 118th Infantry Regiment, 37th Infantry Brigade Combat Team, Combined Joint Task Force - Operation Inherent Resolve, pause for accountability during a patrol in Syria on Feb. 3, 2023.",
+        "url": "https://www.centcom.mil/MEDIA/IMAGERY/igphoto/2003158052/",
+        "hidden": false
+      },
+      {
+        "title": "CJTF",
+        "publication": "U.S. Central Command",
+        "date": "2023-01",
+        "summary": "Official CENTCOM imagery record of joint patrol — Hernandez photo.",
+        "url": "https://www.centcom.mil/MEDIA/IMAGERY/igphoto/2003158051/",
+        "hidden": false
+      },
+      {
+        "title": "US bombs Syria in defense of its illegal occupation",
+        "publication": "World Socialist Web Site",
+        "date": "2023-03-25",
+        "summary": "The article reports on US Air Force strikes in Syria's Deir Ezzor province ordered by President Joe Biden in retaliation for a drone attack on a US facility near Hasakah that killed one contractor and wounded six personnel, while criticizing the strikes as defending an illegal US occupation amid broader geopolitical tensions.",
+        "url": "https://www.wsws.org/en/articles/2023/03/25/mfbz-m25.html",
+        "hidden": false
+      },
+      {
+        "title": "Coalition Welcomes New Command Team",
+        "publication": "CJTF-OIR (Operation Inherent Resolve)",
+        "date": "2022-09-10",
+        "summary": "Official news release on the CJTF-OIR command transfer ceremony in Baghdad — features Hernandez photo of Gen. Kurilla.",
+        "url": "https://www.inherentresolve.mil/NEWSROOM/SOJTF-Releases/Article/3154425/coalition-welcomes-new-command-team/",
+        "hidden": false
+      },
+      {
+        "title": "CENTCOM: US, Partners, Beating ‘Degraded’ Islamic State Group",
+        "publication": "Coffee or Die",
+        "date": "2022-12-29",
+        "summary": "US Central Command released its 2022 final report claiming to have degraded the Islamic State group in Iraq and Syria through 313 operations that killed 466 operatives and detained 215 others with partners, though experts question the effectiveness of these quantitative metrics.",
+        "url": "https://coffeeordie.com/centcom-islamic-state/",
+        "hidden": false
+      },
+      {
+        "title": "US-Iran Tensions in Syria: Timeline",
+        "publication": "Iran Primer",
+        "date": "2022-08-26",
+        "summary": "The article provides a detailed timeline of incidents involving US-led coalition forces and Iran-backed militias in Syria from 2017 to 2023.",
+        "url": "https://iranprimer.usip.org/blog/2022/aug/26/us-iran-tensions-syria-timeline",
+        "hidden": false
+      },
+      {
+        "title": "Более 50 человек погибли при атаке боевиков в сирийской провинции Хомс",
+        "publication": "RIA FAN",
+        "date": "2022",
+        "summary": "Russian news coverage of militant attack in Homs province, Syria.",
+        "url": "https://riafan.ru/amp/23900992-bolee_50_chelovek_pogibli_pri_atake_boevikov_v_siriiskoi_provintsii_homs",
+        "hidden": false
+      },
+      {
+        "title": "The Pic of the Day: Task Force Viking Conducts Operational Rehearsals",
+        "publication": "SOFREP",
+        "date": "2022-12-29",
+        "summary": "A Norwegian Soldier assigned to Telemark Mechanized Infantry Battalion, Task Force Viking, Combined Joint Task Force – Operation Inherent Resolve, deploys a smoke grenade during an operational rehearsal exercise at Al Asad Air Base, Iraq, on Dec. 29, 2022, to improve mission readiness and unit proficiency in advising, assisting, and enabling partner forces against ISIS.",
+        "url": "https://sofrep.com/news/the-pic-of-the-day-task-force-viking-conducts-operational-rehearsals/",
+        "hidden": false
+      },
+      {
+        "title": "US says it killed nearly 700 Islamic State suspects this year",
+        "publication": "Stars and Stripes",
+        "date": "2022-12-30",
+        "summary": "American military personnel, together with local forces in Iraq and Syria, killed nearly 700 suspected members of the Islamic State in 2022, officials said Thursday, highlighting an aggressive counterterrorism campaign that quietly endures five years after a U.S.-led coalition destroyed the militant group's caliphate.",
+        "url": "https://www.stripes.com/theaters/middle_east/2022-12-30/700-islamic-state-suspects-killed-8587582.html",
+        "hidden": false
+      },
+      {
+        "title": "Service & Sacrifice: Full Ground Operations",
+        "publication": "Stream.org",
+        "date": "2022",
+        "summary": "Editorial feature on coalition full ground operations.",
+        "url": "https://stream.org/service-sacrifice-full-ground-operations/",
+        "hidden": false
+      },
+      {
+        "title": "Service & Sacrifice: Military Spotlight",
+        "publication": "Stream.org",
+        "date": "2022",
+        "summary": "Editorial spotlight on coalition forces in Iraq and Syria.",
+        "url": "https://stream.org/service-sacrifice-military-spotlight/",
+        "hidden": false
+      },
+      {
+        "title": "Record US military budget prepares for “future conflict with China”",
+        "publication": "World Socialist Web Site",
+        "date": "2022-12-10",
+        "summary": "The US House of Representatives passed a nearly $858 billion military budget, $45 billion above Biden's request and 8% higher than last year, primarily targeting preparations for conflict with China including arming Taiwan with $10 billion over 10 years, while ending competitive contracting and repealing the COVID-19 vaccine mandate for military personnel.",
+        "url": "https://www.wsws.org/en/articles/2022/12/10/earp-d10.html",
+        "hidden": false
+      },
+      {
+        "title": "A look at the US military mission in Syria and its dangers",
+        "publication": "Air Force Times",
+        "date": "",
+        "summary": "The article examines the ongoing U.S. military presence in Syria since 2015, focused on countering the Islamic State group and Iranian-backed militias, amid a recent Iranian drone strike that killed one U.S. contractor and wounded others, prompting U.S. retaliatory airstrikes.",
+        "url": "https://www.airforcetimes.com/news/your-military/2023/03/26/a-look-at-the-us-military-mission-in-syria-and-its-dangers/",
+        "hidden": false
+      },
+      {
+        "title": "More attacks on US positions in Syria following Biden's response to killing of contractor",
+        "publication": "All Arab News",
+        "date": "",
+        "summary": "Two U.S. military bases in eastern Syria were targeted in an apparent retaliatory attack following U.S. airstrikes ordered by President Biden in response to the killing of a U.S. contractor by an Iranian drone, with CENTCOM reporting no injuries or damage to U.S. or coalition forces.",
+        "url": "https://allarab.news/more-attacks-on-us-positions-in-syria-following-us-response-to-killing-of-contractor/",
+        "hidden": false
+      },
+      {
+        "title": "Washington’s security strategy in Iraq was deep-frozen. This week might bring an overdue thaw.",
+        "publication": "Breaking Defense",
+        "date": "",
+        "summary": "The article argues that the US should reassess its ongoing funding and strategy for Iraqi security forces under Operation Inherent Resolve (OIR) now that ISIS is diminished, especially ahead of this week's Joint Security Cooperation Dialogue (JSCD) in Washington with Iraq’s Defense Minister Thabet Muhammad al-Abbasi and other leaders.",
+        "url": "https://breakingdefense.com/2023/08/washingtons-security-strategy-in-iraq-was-deep-frozen-this-week-might-bring-an-overdue-thaw/?amp=1",
+        "hidden": false
+      },
+      {
+        "title": "US, Partners Find Success In Mission To Defeat Islamic State",
+        "publication": "Eurasia Review",
+        "date": "",
+        "summary": "U.S. Central Command conducted 313 operations in Iraq and Syria last year as part of the mission to defeat ISIS, with over 95% in partnership with Iraqi Security Forces or Syrian Democratic Forces, resulting in nearly 700 ISIS fighters killed and 374 detained, with no U.S. service member deaths.",
+        "url": "https://www.eurasiareview.com/13012023-us-partners-find-success-in-mission-to-defeat-islamic-state/",
+        "hidden": false
+      },
+      {
+        "title": "Defending America",
+        "publication": "National Review",
+        "date": "",
+        "summary": "The men and women of the United States armed forces serve their country every day around the world, with images from deployments and training exercises over the past week captured by photographers serving in the Army, Navy, Air Force, Marine Corps, and Coast Guard.",
+        "url": "https://www.nationalreview.com/photos/defending-america-january-9-2023/",
+        "hidden": false
+      },
+      {
+        "title": "U.S. and partners kill ISIS leader in Syria raid, 4 soldiers, dog wounded",
+        "publication": "Newsweek",
+        "date": "",
+        "summary": "U.S. forces and Syrian Democratic Forces conducted a helicopter raid in northeastern Syria that killed ISIS senior leader Hamza al-Homsi but wounded four U.S. servicemembers and one working dog.",
+        "url": "https://www.newsweek.com/us-partners-kill-isis-leader-syria-raid-4-soldiers-dog-wounded-1782110?amp=1",
+        "hidden": false
+      },
+      {
+        "title": "4 NJ Lawmakers Vote Against Record-High US Military Spending Bill",
+        "publication": "Patch",
+        "date": "",
+        "summary": "Four New Jersey lawmakers—Democrats Frank Pallone, Donald Payne Jr., and Bonnie Watson Coleman, and Republican Jeff Van Drew—voted against the $858 billion National Defense Authorization Act (NDAA) for fiscal year 2023, which passed the U.S. House 350-80 and authorizes record-high military spending including funds for new weapons, a 4.6% troop pay increase, aid to Ukraine and Taiwan, and rollback of the COVID-19 vaccine mandate.",
+        "url": "https://patch.com/new-jersey/newarknj/4-nj-lawmakers-vote-against-record-high-us-military-spending-bill",
+        "hidden": false
+      },
+      {
+        "title": "20 years after invading Iraq, US troops are still holding things together there",
+        "publication": "Task & Purpose",
+        "date": "",
+        "summary": "The article discusses the ongoing U.S. military presence in Iraq nearly 20 years after the 2003 invasion, highlighting partnered operations with Iraqi Security Forces against ISIS, progress in ISF capabilities, and statements from CENTCOM commanders on continued support.",
+        "url": "https://taskandpurpose.com/news/us-troops-iraq-war-anniversary/?amp",
+        "hidden": false
+      },
+      {
+        "title": "Armed Russian ground attack aircraft are increasingly buzzing US troops in Syria",
+        "publication": "Task & Purpose",
+        "date": "",
+        "summary": "The head of U.S. Central Command, Gen. Michael ‘Eric’ Kurilla, testified that the Russian military has increased unsafe and unprofessional behavior in Syria, particularly buzzing U.S. bases with armed ground attack aircraft since about March 1.",
+        "url": "https://taskandpurpose.com/news/russian-air-force-buzzing-us-troops-syria/?amp",
+        "hidden": false
+      },
+      {
+        "title": "Opinion: Confidence in the military erodes as culture wars rage",
+        "publication": "Task & Purpose",
+        "date": "",
+        "summary": "The article discusses the erosion of public confidence in the US military due to politicization from both the political left and right, exemplified by criticisms of General Mark Milley and factors like 'woke' practices, with data from the Ronald Reagan Institute study showing confidence dropping from 70% five years ago to 48% currently.",
+        "url": "https://taskandpurpose.com/opinion/military-confidence-culture-wars/?amp",
+        "hidden": false
+      },
+      {
+        "title": "US Military Provides January Recap on Counter-ISIS Operations in Iraq and Syria",
+        "publication": "The Atlas News",
+        "date": "",
+        "summary": "",
+        "url": "https://theatlasnews.co/conflict/2023/02/04/us-military-provides-january-recap-on-counter-isis-operations-in-iraq-and-syria/",
+        "hidden": false
+      },
+      {
+        "title": "U.S. Troop Drawdown In Syria Officially Announced By Pentagon",
+        "publication": "The War Zone",
+        "date": "",
+        "summary": "The Pentagon announced plans to consolidate military bases in Syria and reduce U.S. troop numbers to fewer than 1,000 personnel in the upcoming months due to success in combating ISIS.",
+        "url": "https://www.twz.com/news-features/u-s-troop-drawdown-in-syria-officially-announced-by-pentagon",
+        "hidden": false
+      },
+      {
+        "title": "Another U.S. Troop Injured After Follow-On Iranian-Backed Militia Attacks",
+        "publication": "The War Zone",
+        "date": "",
+        "summary": "Iranian-backed militias in Syria carried out two attacks on U.S. forces about 45 minutes apart on Friday, with the first involving multiple rockets at Mission Support Center Site Conoco that injured one U.S. service member in stable condition, and the second involving three one-way drones at Green Village where two were shot down and one damaged a building with no injuries.",
+        "url": "https://www.thedrive.com/the-war-zone/another-u-s-troop-injured-after-follow-on-iranian-backed-militia-attacks",
+        "hidden": false
+      },
+      {
+        "title": "Kataib Hezbollah's Role in the August 15 al-Tanf Attack",
+        "publication": "Washington Institute",
+        "date": "",
+        "summary": "The article details Kataib Hezbollah's role in launching two Iranian-provided KAS-04 explosive drones from Iraq's Babil province, specifically the Jurf al-Sakhar complex, against the U.S. base at al-Tanf, Syria, on August 15.",
+        "url": "https://www.washingtoninstitute.org/policy-analysis/kataib-hezbollahs-role-august-15-al-tanf-attack",
+        "hidden": false
+      },
+      {
+        "title": "EKTAKTO: Εντός της εβδομάδας φεύγει αίτημα για τα 300 Bradley M2A2 ODS-SA!",
+        "publication": "Πτήση Διάστημα",
+        "date": "",
+        "summary": "Η Ελλάδα ετοιμάζεται να αποστείλει εντός της εβδομάδας Letter of Request (LOR) προς τις ΗΠΑ για την απόκτηση 300 διαθέσιμων Bradley M2A2 ODS-SA, μετά από επιτυχή διαπραγματεύσεις του ΑΓΕΕΘΑ, καλύπτοντας πιεστική ανάγκη για ΤΟΜΑ του Ελληνικού Στρατού.",
+        "url": "https://www.ptisidiastima.com/ektakto-%CE%B5%CE%BD%CF%84%CF%8C%CF%82-%CF%84%CE%B7%CF%82-%CE%B2%CE%B4%CE%BF%CE%BC%CE%AC%CE%B4%CE%B1%CF%82-%CF%86%CE%B5%CF%8D%CE%B3%CE%B5%CE%B9-lor-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B1-300-bradley-m2a2-od/",
+        "hidden": false
+      }
+    ]
+  }
+}

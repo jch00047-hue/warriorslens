@@ -1,21 +1,68 @@
 {
-  "image": "https://static.wixstatic.com/media/9f2b42_4f77d2e9c6ac4c5c9bffb37e106d3ab3~mv2.jpg/v1/fill/w_1905,h_900,fp_0.50_0.50,q_90,enc_avif,quality_auto/hero.jpg",
+  "kickerPrefix": "WARRIOR’S LENS",
+  "kickerSuffix": "COMBAT CAMERA",
+  "firstName": "JULIO",
+  "lastName": "HERNANDEZ.",
+  "lead": "Combat Camera & Public Affairs photographer — thirteen years in uniform, an Integrated Marketing Communications framework from WVU's accelerated BS+MS program, and a body of work covering Operation Inherent Resolve, CENTCOM operations, and coalition exercises.",
+  "image": "/warriorslens/assets/wix-archive/wix-4f77d2e9c6ac4c5c9bffb37e106d3ab3.jpg",
+  "frames": [
+    {
+      "id": "p26",
+      "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2302/7615807/1000x664_q95.jpg",
+      "title": "CJTF–OIR Troop Movement — Syria",
+      "location": "Eastern Syria",
+      "year": "2023",
+      "focal": "22% 60%",
+      "hidden": false
+    },
+    {
+      "id": "p43",
+      "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2212/7576841/1000x664_q95.jpg",
+      "title": "Telemark Battalion — Smoke Grenade Rehearsal",
+      "location": "Al Asad AB, Iraq",
+      "year": "2022",
+      "focal": "18% 45%",
+      "hidden": false
+    },
+    {
+      "id": "p44",
+      "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7580217/1000x664_q95.jpg",
+      "title": "Alpha Co. — Observation Post, Al Asad",
+      "location": "Al Asad AB, Iraq",
+      "year": "2023",
+      "focal": "62% 50%",
+      "hidden": false
+    },
+    {
+      "id": "p45",
+      "src": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2301/7588437/1000x664_q95.jpg",
+      "title": "Telemark Battalion — Key Leader Engagement",
+      "location": "Al Asad AB, Iraq",
+      "year": "2023",
+      "focal": "78% 50%",
+      "hidden": false
+    }
+  ],
   "stats": [
     {
       "value": "13+",
-      "label": "Years In Service"
+      "label": "Years In Service",
+      "hidden": false
     },
     {
       "value": "2",
-      "label": "Deployments"
+      "label": "Deployments",
+      "hidden": false
     },
     {
       "value": "Multi",
-      "label": "TDY Missions"
+      "label": "TDY Missions",
+      "hidden": false
     },
     {
-      "value": "456",
-      "label": "DVIDS Assets"
+      "value": "483",
+      "label": "DVIDS Assets",
+      "hidden": false
     }
   ]
 }

@@ -14,5 +14,37 @@
     "Combat Camera Team Lead — NAVCENT PA",
     "DINFOS — Mass Comm & Graphic Design"
   ],
-  "portrait": "https://static.wixstatic.com/media/9f2b42_026831cb883e4b079dfb509cf68bfd81~mv2.jpg/v1/fill/w_900,h_1200,al_c,q_90,enc_avif,quality_auto/portrait.jpg"
+  "portrait": "/warriorslens/assets/wix-archive/wix-026831cb883e4b079dfb509cf68bfd81.jpg",
+  "lineage": [
+    {
+      "code": "46S",
+      "label": "Public Affairs Mass Comm Specialist",
+      "years": "2024 — Now",
+      "current": true
+    },
+    {
+      "code": "46V",
+      "label": "Visual Information Specialist",
+      "years": "2021 — 2023",
+      "current": false
+    },
+    {
+      "code": "25V",
+      "label": "Combat Documentation / Production Specialist",
+      "years": "2020 — 2021",
+      "current": false
+    },
+    {
+      "code": "25M",
+      "label": "Multimedia Illustrator",
+      "years": "2020",
+      "current": false
+    },
+    {
+      "code": "31B",
+      "label": "Military Police",
+      "years": "2013 — 2019",
+      "current": false
+    }
+  ]
 }

@@ -1,14 +1,14 @@
 {
   "eyebrow": "IMC Strategy & Campaigns",
-  "title": "Campaigns built on evidence.",
+  "title": "Audience research, brand positioning, deployed.",
   "kicker": "WVU — Integrated Marketing Communications",
-  "intro": "Three applied IMC campaigns from coursework in WVU's accelerated B.S.+M.S. program—translating audience research, brand positioning, and visual storytelling into deployable strategy, plus a featured field essay on what military photography actually does for the public record.",
+  "intro": "Three applied IMC campaigns from coursework in WVU’s accelerated B.S.+M.S. program — translating audience research, brand positioning, and visual storytelling into deployable strategy, plus a featured field essay on what military photography actually does for the public record.",
   "campaigns": [
     {
       "code": "01",
       "course": "JRL 433 — Integrated Marketing Communications",
       "title": "Escape from Tarkov — IMC Launch Strategy",
-      "objective": "Develop a full-scale IMC launch strategy for Escape from Tarkov targeting the hardcore tactical shooter segment—military veterans, hardcore gamers (18–34), and tactical-sim enthusiasts.",
+      "objective": "Develop a full-scale IMC launch strategy for Escape from Tarkov targeting the hardcore tactical shooter segment — military veterans, hardcore gamers (18–34), and tactical-sim enthusiasts.",
       "pillars": [
         "Realism.",
         "Tension.",
@@ -21,7 +21,8 @@
         "Unified IMC message map applied to every touchpoint",
         "$500K hypothetical media plan with channel-level ROI projections"
       ],
-      "outcome": "Demonstrates the ability to translate complex audience insights into a cohesive brand narrative that drives both community engagement and conversion."
+      "outcome": "Demonstrates the ability to translate complex audience insights into a cohesive brand narrative that drives both community engagement and conversion.",
+      "hidden": false
     },
     {
       "code": "02",
@@ -40,7 +41,8 @@
         "Consumer journey maps and segmentation matrices",
         "Cross-platform media behavior analysis informing channel selection"
       ],
-      "outcome": "Demonstrates expertise in transforming raw market intelligence into actionable audience insights that drive targeted, resonant communication."
+      "outcome": "Demonstrates expertise in transforming raw market intelligence into actionable audience insights that drive targeted, resonant communication.",
+      "hidden": false
     },
     {
       "code": "03",
@@ -59,12 +61,13 @@
         "Platform-specific cuts — YouTube, Reels, broadcast",
         "Content calendar & distribution framework end-to-end"
       ],
-      "outcome": "Bridges field-tested visual documentation—OIR, NAVCENT, and JEMX coverage—with academic media strategy. Military experience is a strategic advantage, not a backstory."
+      "outcome": "Bridges field-tested visual documentation — OIR, NAVCENT, and JEMX coverage — with academic media strategy. Military experience is a strategic advantage, not a backstory.",
+      "hidden": false
     }
   ],
   "advantage": {
     "title": "The Warrior Communicator Advantage",
-    "body": "SSG Julio C. Hernandez is not a photographer who learned marketing. He is a non-commissioned officer with 13 years of service—seven of them as a Military Police Soldier before reclassifying into Combat Documentation and Public Affairs. Every campaign in this portfolio reflects a core truth: the most powerful brand stories are built on authentic experience, disciplined research, and mission-focused execution.",
+    "body": "SSG Julio C. Hernandez is not a photographer who learned marketing. He is a non-commissioned officer with 13 years of service — seven of them as a Military Police Soldier (Fort Polk, Korea, Fort Bliss) before reclassifying in 2021 as a Multimedia Illustrator merged into the Combat Documentation field. From that point on he led Combat Camera coverage downrange in Iraq and Syria for CJTF–Operation Inherent Resolve, then served as Lead COMCAM for Navy Central Command in Bahrain. Every campaign in this portfolio reflects a core truth: the most powerful brand stories are built on authentic experience, disciplined research, and mission-focused execution. These are skills the Army didn’t teach from a textbook — they were earned downrange.",
     "cta": "Available for freelance contracts, consulting engagements, and full-time strategic communications roles."
   }
 }

@@ -1,34 +1,39 @@
-// src/data/content.js
+// Unified content loader and path normalization helpers.
 //
-// Content layer for Warrior's Lens.
-//
-// Every word and image on the site lives in `public/content/*.json`, which is
-// what the editor in `/admin` writes to. `src/data/mock.js` stays as the
-// bundled fallback so the site still renders its original copy and imagery if
-// a content file is missing or the fetch fails.
-//
-// The public folder is served under a sub-path on GitHub Pages, so any image
-// path is normalized through `media()` to keep working in dev and in the build.
+// Single source of truth: `public/content/*.json` (edited via `/admin/` or
+// directly in Git). `scripts/sync-content.mjs` compiles `src/data/generated.json`
+// before `start` and `build`, eliminating runtime 404s and keeping fallback
+// data 100% synchronized.
 
-import * as MOCK from "./mock";
+import generated from "./generated.json";
 
 export const PUBLIC_ROOT = (process.env.PUBLIC_URL || "").replace(/\/+$/, "");
 
 /**
- * Resolve a content image path. Accepts absolute URLs (Wix / DVIDS), paths
- * relative to the public folder (`pershing/F64A1072.jpg`), paths written by the
- * CMS (`/warriorslens/uploads/new.jpg`) and fully-prefixed public URLs.
+ * Resolve any content media or document path cleanly across dev (`localhost:3000`)
+ * and production (`/warriorslens/`).
  */
 export const media = (src) => {
   if (!src) return "";
   const value = String(src).trim();
   if (/^(https?:|data:|blob:)/i.test(value)) return value;
-  const withoutBase = value.replace(/^\/?warriorslens\/?/i, "");
-  const relative = withoutBase.replace(/^\/+/, "");
+  let relative = value.replace(/^\/?warriorslens\/?/i, "").replace(/^\/+/, "");
+  if (relative.startsWith("pershing/")) relative = `assets/${relative}`;
+  if (relative.startsWith("chargers-2021/")) relative = `assets/${relative}`;
   return `${PUBLIC_ROOT}/${relative}`;
 };
 
-/** Split a blog body into paragraphs on blank lines. */
+/** Build responsive WebP srcset for consolidated local Pershing & Archive images. */
+export const webpSrcSet = (src) => {
+  if (!src || /^(https?:|data:|blob:)/i.test(src)) return null;
+  const resolved = media(src);
+  if (!/\/assets\/(pershing|wix-archive)\//.test(resolved)) return null;
+  if (!/\.(jpe?g|png)$/i.test(resolved)) return null;
+  const base = resolved.replace(/\.(jpe?g|png)$/i, "");
+  return `${base}-320.webp 320w, ${base}-640.webp 640w, ${base}-1024.webp 1024w, ${base}-1600.webp 1600w`;
+};
+
+/** Split a blog post body into paragraphs on blank lines. */
 export const paragraphsOf = (post) => {
   if (!post) return [];
   if (Array.isArray(post.paragraphs) && post.paragraphs.length) {
@@ -42,34 +47,20 @@ export const paragraphsOf = (post) => {
 
 export const CONTENT_FILES = [
   "site",
+  "sections",
   "hero",
+  "marquee",
   "about",
   "work",
+  "stories",
   "capabilities",
-  "experience",
   "volunteer",
-  "chargers",
-  "journal",
-  "press",
-  "insights",
+  "experience",
+  "map",
   "coursework",
-  "marquee"
+  "insights",
+  "journal",
+  "press"
 ];
 
-/** The site as it shipped, used until (or unless) the JSON loads. */
-export const DEFAULT_CONTENT = {
-  site: MOCK.SITE,
-  nav: MOCK.NAV,
-  hero: { image: MOCK.HERO_IMAGE, stats: MOCK.HERO_STATS },
-  about: { ...MOCK.ABOUT, portrait: MOCK.PORTRAIT_IMAGE },
-  work: { categories: MOCK.CATEGORIES, projects: MOCK.PROJECTS },
-  capabilities: { items: MOCK.CAPABILITIES },
-  experience: { entries: MOCK.EXPERIENCE },
-  volunteer: MOCK.VOLUNTEER,
-  chargers: MOCK.CHARGERS,
-  journal: { posts: MOCK.POSTS },
-  press: MOCK.PRESS,
-  insights: MOCK.IMC_SECTION,
-  coursework: MOCK.COURSEWORK,
-  marquee: { items: MOCK.CLIENT_LOGOS }
-};
+export const DEFAULT_CONTENT = generated;

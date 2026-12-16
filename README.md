@@ -1,79 +1,62 @@
 # Warrior’s Lens — SSG Julio C. Hernandez
 
-Portfolio site for SSG Julio C. Hernandez (U.S. Army Combat Photographer & Public Affairs Specialist, currently serving with the **5th Armored Brigade at Fort Bliss, Texas**).
+Portfolio site for **SSG Julio C. Hernandez** (U.S. Army Combat Camera & Public Affairs Specialist, currently assigned to the **5th Armored Brigade at Fort Bliss, Texas**).
 
-React (Create React App) front end — no server, no database. Deployed to GitHub Pages by the workflow in `.github/workflows/deploy.yml`.
+Built with React, Tailwind CSS, and Sveltia CMS (Git-backed, zero database/server), deployed to GitHub Pages via `.github/workflows/deploy.yml`.
 
 - **Live site:** https://jch00047-hue.github.io/warriorslens/
-- **Editor:** https://jch00047-hue.github.io/warriorslens/admin/
+- **CMS Editor:** https://jch00047-hue.github.io/warriorslens/admin/
 
-## Editing the site (no code required)
+---
 
-1. Open **/admin/** on the live site.
-2. Click **Sign In with Token** and paste a GitHub personal access token (classic token with `repo` scope, or a fine-grained token with **Contents: Read and write** on this repository). The token is stored in your browser only.
-3. Pick a collection in the left rail — Identity & contact, Hero, About, Selected work, Capabilities, Service history, Volunteer project, Chargers 2021, **Field notes (blog)**, Press, IMC campaigns, Coursework, Scrolling credits.
-4. Edit, upload images, and press **Save**. The CMS commits to `main`; GitHub Actions rebuilds and republishes in about a minute.
+## Managing & Updating Content (No Code Required)
 
-### Adding photos
+Open `/admin/` on the live site and sign in with a GitHub Personal Access Token (`repo` scope or fine-grained `Contents: Read and write`).
 
-- **Gallery frames:** *Selected work* → Frames → add a frame, pick its image, filter, location, year, and tile size (normal / wide / tall / wide + tall).
-- **Blog covers / project galleries:** any image field accepts an upload. Uploads are stored in `public/uploads/`.
-- Site copy, timeline, and contact details are all plain text fields — nothing is hardcoded in components anymore.
+### Common Tasks
+- **Update homestation / unit / telemetry / contact:** Open **1 · Identity & homestation** (`public/content/site.json`). Updating `location`, `unitName`, `city`, `state`, `telemetryStation`, `telemetryLine`, or `heroBannerLeft` updates the header telemetry bar, hero, contact block, footer, and build-time SEO / JSON-LD automatically. Also toggle `current: true` on your active duty station under **10 · Field map** and add your assignment under **9 · Service history**.
+- **Add or take down content without deleting it:** Nearly every collection (`hero`, `work`, `stories`, `capabilities`, `volunteer`, `experience`, `map`, `coursework`, `insights`, `press`) has a `hidden` toggle (`published` for blog posts in **13 · Field notes**). Unchecking/toggling takes items down cleanly on the next build while keeping them archived in JSON.
+- **Show, hide, or reorder sections:** Open **2 · Sections & navigation** (`public/content/sections.json`) to toggle entire sections on/off, reorder them, or rename nav labels — section numbers (`01`–`11`) recalculate automatically.
+- **Upload imagery:** Uploaded images are stored in `public/uploads/` and normalized automatically by `media()` across local dev and `/warriorslens/`.
 
-### Adding a blog post
+---
 
-*Field notes (blog)* → Posts → add an entry:
+## Repository Structure
 
-| Field | Notes |
-| --- | --- |
-| Slug | URL-safe, unique (used by `/posts/<slug>.html` links) |
-| Headline, Date, Category, Dek | Date is `YYYY-MM-DD` |
-| Cover image, caption | Optional |
-| Body | One big text box — leave a **blank line** between paragraphs |
-| References | Optional list of links shown at the end of the essay |
-
-Posts appear in the Field Notes section between Service history and Contact.
-
-## How content works
-
+```text
+.github/workflows/deploy.yml   # CI/CD: validates content + assets, builds ./build, deploys to Pages
+public/
+  admin/                       # Sveltia CMS (index.html + config.yml)
+  assets/                      # Self-hosted portfolio imagery (pershing/, wix-archive/, chargers-2021/, wl-logo.svg)
+  content/                     # Single source of truth: 15 modular JSON files
+  files/                       # Downloadable coursework documents (.docx / .pptx)
+  uploads/                     # CMS image uploads
+  index.html                   # HTML shell with auto-synced SEO/JSON-LD block
+scripts/
+  sync-content.mjs             # Validates content/*.json & local asset paths, builds src/data/generated.json, syncs SEO & RSS/JSON feeds
+src/
+  components/
+    common/                    # Shared CollapsibleSection, LightboxModal, ResponsivePicture
+    ...                        # Modular section components wired to ContentProvider
+  data/
+    content.js                 # Media & paragraph helpers
+    ContentProvider.jsx        # Context provider + section registry & visibility filtering
+    generated.json             # Auto-generated build-time fallback from public/content/*.json
 ```
-public/content/*.json   ← single source of truth (what the editor writes)
-src/data/content.js     ← loads those files, normalizes image paths
-src/data/ContentProvider.jsx ← React context, fetched at runtime
-src/data/mock.js        ← bundled fallback copy, used if a file is missing
-```
 
-The site renders instantly from the bundled fallback, then swaps in `public/content/*.json` when it loads. If a content file is missing or a field is blank, the fallback fills it in, so the layout never breaks.
+---
 
-Image paths are normalized by `media()`, so all of these work: `pershing/F64A1072.jpg`, `/warriorslens/uploads/new.jpg`, and absolute `https://` URLs (Wix / DVIDS).
-
-## Local preview
+## Local Development & Verification
 
 ```bash
-npm ci
-npm start          # http://localhost:3000
+npm install
+npm start          # Runs sync-content.mjs then starts http://localhost:3000
 ```
 
 Production build:
 
 ```bash
-npm run build      # outputs ./build
+npm run build      # Runs sync-content.mjs (validates assets + JSON) then outputs ./build
 ```
 
-## Repo layout
-
-- `src/` — React app. Sections: Hero, About, Selected work, Capabilities, Volunteer, Chargers, Service history, Press, Coursework, IMC campaigns, **Field Notes**, Contact, Footer.
-- `public/content/` — editable content (JSON).
-- `public/admin/` — the CMS (Sveltia). `config.yml` defines every collection.
-- `public/uploads/`, `public/pershing/`, `public/chargers-2021/` — imagery.
-- `admin/` — mirror of `public/admin/` so `/admin/` also resolves when Pages serves the branch root.
-- `warriorslens-export/`, `posts/` — legacy Wix/export artifacts, not used by the build.
-
-## Notes
-
-- GitHub Pages must serve the **GitHub Actions** artifact for CMS edits to appear automatically. If Pages is set to *Deploy from a branch*, switch it to **GitHub Actions**, or the build in `./build` has to be committed by hand.
-- Token auth needs no OAuth app or server. To add the full sign-in-with-GitHub flow later, deploy `sveltia-cms-auth` on Cloudflare Workers and add `base_url:` under `backend:`.
-
----
-
-DVIDS imagery is U.S. Government public-domain. Site copyright © Julio C. Hernandez.
+> **GitHub Pages setting:** Make sure **Settings → Pages → Source** is set to **GitHub Actions** so every push or CMS save to `main` builds `./build` cleanly instead of serving static root files.

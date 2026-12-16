@@ -1,0 +1,117 @@
+{
+  "eyebrow": "Field Map / Operational Footprint",
+  "title": "Where the work was made.",
+  "intro": "Thirteen years of service across 10 duty stations, deployments, and exercises — from initial Military Police assignments at Fort Polk to coalition documentation in Iraq, Syria, Bahrain, and Pakistan, and current Public Affairs support at Fort Bliss. Click a pin to see the operation, role, and a sample of the imagery produced there.",
+  "waypoints": [
+    {
+      "key": "bliss",
+      "label": "Fort Bliss, TX",
+      "lat": 31.81,
+      "lon": -106.42,
+      "ops": "5th Armored Brigade — Public Affairs",
+      "role": "Public Affairs Specialist (46S)",
+      "years": "2026 — Present (also 2017–2019)",
+      "current": true,
+      "hidden": false
+    },
+    {
+      "key": "cavazos",
+      "label": "Fort Cavazos, TX",
+      "lat": 31.13,
+      "lon": -97.78,
+      "ops": "JEMX‑25 — Joint Emergency Medicine Exercise",
+      "role": "Combat Camera TDY",
+      "years": "2025",
+      "current": false,
+      "hidden": false
+    },
+    {
+      "key": "bahrain",
+      "label": "Manama / Bahrain",
+      "lat": 26.22,
+      "lon": 50.58,
+      "ops": "PATFORSWA — USCGC Glen Harris",
+      "role": "Coalition Maritime Documentation",
+      "years": "2024",
+      "current": false,
+      "hidden": false
+    },
+    {
+      "key": "pakistan",
+      "label": "Karachi / Pakistan",
+      "lat": 24.86,
+      "lon": 67.01,
+      "ops": "Inspired Union",
+      "role": "Bilateral Exercise Photography",
+      "years": "2024",
+      "current": false,
+      "hidden": false
+    },
+    {
+      "key": "meade",
+      "label": "Fort Meade, MD",
+      "lat": 39.1,
+      "lon": -76.74,
+      "ops": "55th Public Affairs Company",
+      "role": "Squad Leader / Combat Camera",
+      "years": "2020 — 2025",
+      "current": false,
+      "hidden": false
+    },
+    {
+      "key": "iraq",
+      "label": "Al Asad / Iraq",
+      "lat": 33.78,
+      "lon": 42.44,
+      "ops": "Operation Inherent Resolve",
+      "role": "Combat Camera Team Lead",
+      "years": "2022 — 2023",
+      "current": false,
+      "hidden": false
+    },
+    {
+      "key": "syria",
+      "label": "Eastern Syria",
+      "lat": 35,
+      "lon": 40.5,
+      "ops": "CJTF–OIR / Task Force Viking",
+      "role": "Combat Camera Team Lead",
+      "years": "2022 — 2023",
+      "current": false,
+      "hidden": false
+    },
+    {
+      "key": "border",
+      "label": "Southern Border",
+      "lat": 32.5,
+      "lon": -114,
+      "ops": "Operation Faithful Patriot",
+      "role": "Border Security",
+      "years": "2018",
+      "current": false,
+      "hidden": false
+    },
+    {
+      "key": "korea",
+      "label": "South Korea",
+      "lat": 37.55,
+      "lon": 126.99,
+      "ops": "Military Police rotation",
+      "role": "Military Police (31B)",
+      "years": "2015 — 2016",
+      "current": false,
+      "hidden": false
+    },
+    {
+      "key": "polk",
+      "label": "Fort Polk / Johnson, LA",
+      "lat": 31.05,
+      "lon": -93.21,
+      "ops": "Initial assignment",
+      "role": "Military Police (31B)",
+      "years": "2013 — 2015",
+      "current": false,
+      "hidden": false
+    }
+  ]
+}

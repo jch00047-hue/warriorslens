@@ -1,41 +1,6 @@
 const path = require("path");
-require("dotenv").config();
 
-const isDevServer = process.env.NODE_ENV !== "production";
-
-const config = {
-  enableHealthCheck: process.env.ENABLE_HEALTH_CHECK === "true",
-};
-
-let WebpackHealthPlugin;
-let setupHealthEndpoints;
-let healthPluginInstance;
-
-if (config.enableHealthCheck) {
-  WebpackHealthPlugin = require("./plugins/health-check/webpack-health-plugin");
-  setupHealthEndpoints = require("./plugins/health-check/health-endpoints");
-  healthPluginInstance = new WebpackHealthPlugin();
-}
-
-function removeForkTsChecker(obj) {
-  if (!obj) return obj;
-
-  if (Array.isArray(obj.plugins)) {
-    obj.plugins = obj.plugins.filter(
-      (plugin) => plugin?.constructor?.name !== "ForkTsCheckerWebpackPlugin"
-    );
-  }
-
-  if (obj.optimization && Array.isArray(obj.optimization.minimizer)) {
-    obj.optimization.minimizer = obj.optimization.minimizer.filter(
-      (plugin) => plugin?.constructor?.name !== "ForkTsCheckerWebpackPlugin"
-    );
-  }
-
-  return obj;
-}
-
-let webpackConfig = {
+module.exports = {
   eslint: {
     configure: {
       extends: ["plugin:react-hooks/recommended"],
@@ -50,10 +15,6 @@ let webpackConfig = {
       "@": path.resolve(__dirname, "src"),
     },
     configure: (webpackConfig) => {
-      if (process.env.NODE_ENV === "production") {
-        webpackConfig = removeForkTsChecker(webpackConfig);
-      }
-
       webpackConfig.watchOptions = {
         ...webpackConfig.watchOptions,
         ignored: [
@@ -62,53 +23,9 @@ let webpackConfig = {
           "**/build/**",
           "**/dist/**",
           "**/coverage/**",
-          "**/public/**",
         ],
       };
-
-      if (config.enableHealthCheck && healthPluginInstance) {
-        webpackConfig.plugins.push(healthPluginInstance);
-      }
-
       return webpackConfig;
     },
   },
 };
-
-webpackConfig.devServer = (devServerConfig) => {
-  if (config.enableHealthCheck && setupHealthEndpoints && healthPluginInstance) {
-    const originalSetupMiddlewares = devServerConfig.setupMiddlewares;
-
-    devServerConfig.setupMiddlewares = (middlewares, devServer) => {
-      if (originalSetupMiddlewares) {
-        middlewares = originalSetupMiddlewares(middlewares, devServer);
-      }
-
-      setupHealthEndpoints(devServer, healthPluginInstance);
-
-      return middlewares;
-    };
-  }
-
-  return devServerConfig;
-};
-
-if (isDevServer) {
-  try {
-    const { withVisualEdits } = require("@emergentbase/visual-edits/craco");
-    webpackConfig = withVisualEdits(webpackConfig);
-  } catch (err) {
-    if (
-      err.code === "MODULE_NOT_FOUND" &&
-      err.message.includes("@emergentbase/visual-edits/craco")
-    ) {
-      console.warn(
-        "[visual-edits] @emergentbase/visual-edits not installed — visual editing disabled."
-      );
-    } else {
-      throw err;
-    }
-  }
-}
-
-module.exports = webpackConfig;

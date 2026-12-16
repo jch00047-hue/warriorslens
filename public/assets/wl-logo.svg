@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#0a0a0a"/>
+  <rect x="3" y="3" width="58" height="58" fill="none" stroke="#c9a961" stroke-width="2"/>
+  <rect x="8" y="8" width="48" height="48" fill="none" stroke="#c9a961" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="32" y="40" font-family="Oswald, Inter, sans-serif" font-size="24" font-weight="700" letter-spacing="2" text-anchor="middle" fill="#c9a961">WL</text>
+</svg>

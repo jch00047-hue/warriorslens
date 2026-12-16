@@ -9,7 +9,8 @@
         "Aerial / rotary platforms",
         "Low-light & night ops",
         "Embedded coverage"
-      ]
+      ],
+      "hidden": false
     },
     {
       "code": "02",
@@ -20,7 +21,8 @@
         "Press / engagement support",
         "Joint & multinational PA",
         "Crisis communications"
-      ]
+      ],
+      "hidden": false
     },
     {
       "code": "03",
@@ -31,7 +33,8 @@
         "Motion graphics",
         "Print & digital design",
         "Campaign strategy"
-      ]
+      ],
+      "hidden": false
     },
     {
       "code": "04",
@@ -42,7 +45,8 @@
         "Unit identity",
         "Editorial features",
         "Recruitment imagery"
-      ]
+      ],
+      "hidden": false
     }
   ]
 }

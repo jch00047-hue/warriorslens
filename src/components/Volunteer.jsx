@@ -1,200 +1,132 @@
-import React, { useState } from "react";
+import React, { useMemo, useState } from "react";
+import { HeartHandshake } from "lucide-react";
 import { useContent } from "../data/ContentProvider";
-import { media } from "../data/content";
-import { HeartHandshake, X, ChevronLeft, ChevronRight } from "lucide-react";
+import CollapsibleSection from "./common/CollapsibleSection";
+import ResponsivePicture from "./common/ResponsivePicture";
+import LightboxModal from "./common/LightboxModal";
 
 const Volunteer = () => {
-  const { volunteer: VOLUNTEER } = useContent();
-  const [open, setOpen] = useState(null);
-  const total = VOLUNTEER.images.length + 1;
-  const next = () => setOpen((i) => (i + 1) % total);
-  const prev = () => setOpen((i) => (i - 1 + total) % total);
+  const { volunteer, sectionMeta } = useContent();
+  const num = sectionMeta?.volunteer?.number || "05";
+  const [openIdx, setOpenIdx] = useState(null);
+
+  const allFrames = useMemo(() => {
+    const list = [];
+    if (volunteer.hero) {
+      list.push({
+        src: volunteer.hero,
+        title: `${volunteer.title || "Creating Smiles"} — Project Cover`,
+        location: "Pershing Hill Elementary"
+      });
+    }
+    (volunteer.images || []).forEach((src, i) => {
+      list.push({
+        src,
+        title: `${volunteer.title || "Creating Smiles"} — Frame ${i + 2}`,
+        location: "Pershing Hill Elementary"
+      });
+    });
+    return list;
+  }, [volunteer.hero, volunteer.images, volunteer.title]);
+
+  if (volunteer?.hidden || !allFrames.length) return null;
+
+  const coverButton = (
+    <button
+      type="button"
+      onClick={() => setOpenIdx(0)}
+      className="block w-full cine-card relative overflow-hidden bg-[#141414] aspect-[21/8] mb-3 group"
+    >
+      <ResponsivePicture
+        src={volunteer.hero}
+        alt="Creating Smiles — principal-led volunteer rebeautification at Pershing Hill Elementary"
+        sizes="(max-width: 1024px) 100vw, 1500px"
+        className="absolute inset-0 w-full h-full object-cover cine-img"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent" />
+      <div className="absolute bottom-0 inset-x-0 p-4 lg:p-6 flex items-end justify-between">
+        <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961]">
+          FRAME 01 · PROJECT COVER
+        </div>
+        <span className="hidden md:inline-flex font-mono-x text-[9px] tracking-[0.2em] text-[#bdb6a5] border border-white/15 group-hover:border-[#c9a961] group-hover:text-[#c9a961] px-3 h-7 items-center">
+          VIEW GALLERY
+        </span>
+      </div>
+    </button>
+  );
 
   return (
-    <section id="volunteer" className="relative py-24 lg:py-32 bg-[#0a0a0a]">
-      <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
-        {/* Eyebrow + heading */}
-        <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
-          <div className="lg:col-span-7">
-            <div className="flex items-center gap-4 mb-5">
-              <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">
-                04 / {VOLUNTEER.eyebrow.toUpperCase()}
-              </span>
-              <span className="h-px flex-1 bg-white/10" />
-            </div>
-            <div className="font-display text-[#c9a961] text-lg tracking-[0.18em] mb-3">
-              {VOLUNTEER.title.toUpperCase()}
-            </div>
-            <h2 className="font-display text-5xl lg:text-7xl leading-[0.92] tracking-tight text-[#f1ecdf]">
-              {VOLUNTEER.subtitle.split(" ").slice(0, 3).join(" ")}{" "}
-              <span className="italic font-light text-[#c9a961]">
-                {VOLUNTEER.subtitle.split(" ").slice(3).join(" ")}
-              </span>
-            </h2>
-          </div>
-          <div className="lg:col-span-5 lg:pt-6">
-            <div className="inline-flex items-center gap-2 px-3 h-7 border border-[#c9a961]/40 text-[#c9a961] font-mono-x text-[10px] tracking-[0.25em] mb-4">
-              <HeartHandshake size={12} /> PRO BONO &#8226; PARENT VOLUNTEER
-            </div>
-            <div className="space-y-4 text-[#bdb6a5] leading-relaxed text-[15px]">
-              {VOLUNTEER.body.map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-            </div>
+    <CollapsibleSection
+      targetId="volunteer"
+      eyebrow={`${num} / ${volunteer.eyebrow || "Featured Project / Off-Duty"}`}
+      title={`${volunteer.title || "Creating Smiles"} — Pershing Hill Elementary`}
+      subtitle={volunteer.body?.[0]}
+      meta={`${allFrames.length} frames`}
+      preview={coverButton}
+    >
+      <div className="max-w-[1500px] mx-auto px-6 lg:px-10 pb-16 lg:pb-20">
+        <div className="flex items-center gap-3 mb-6 reveal">
+          <div className="inline-flex items-center gap-2 px-2.5 h-6 border border-[#c9a961]/40 text-[#c9a961] font-mono-x text-[9px] tracking-[0.25em]">
+            <HeartHandshake size={11} /> PRO BONO · PARENT VOLUNTEER
           </div>
         </div>
 
-        {/* Project meta strip */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 border-y border-white/10 mb-10 reveal">
-          {VOLUNTEER.meta.map((m, i) => (
-            <div
-              key={m.k}
-              className={`py-6 px-5 ${i !== 0 ? "lg:border-l" : ""} ${
-                i % 2 === 1 ? "border-l" : ""
-              } border-white/10`}
-            >
-              <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">
-                {m.k}
-              </div>
-              <div className="font-display text-base lg:text-lg text-[#f1ecdf] mt-2 leading-snug">
-                {m.v}
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Hero image of project */}
-        <button
-          onClick={() => setOpen(0)}
-          className="block w-full cine-card relative overflow-hidden bg-[#141414] aspect-[21/9] reveal mb-4 lg:mb-5 group"
-        >
-          <img
-            src={media(VOLUNTEER.hero)}
-            alt="Creating Smiles \u2014 Pursuing Hill Elementary"
-            className="absolute inset-0 w-full h-full object-cover cine-img"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent" />
-          <div className="absolute bottom-0 inset-x-0 p-6 lg:p-10 flex items-end justify-between">
-            <div>
-              <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961]">
-                FRAME 01 &#8226; PROJECT COVER
-              </div>
-              <h3 className="mt-2 font-display text-2xl lg:text-4xl text-[#f1ecdf]">
-                Creating Smiles
-              </h3>
-            </div>
-            <span className="hidden md:inline-flex font-mono-x text-[10px] tracking-[0.25em] text-[#bdb6a5] border border-white/15 group-hover:border-[#c9a961] group-hover:text-[#c9a961] px-3 h-8 items-center">
-              VIEW GALLERY
+        <div className="flex flex-wrap gap-x-6 gap-y-2 py-3 border-y border-white/10 mb-6 reveal font-mono-x text-[10px] tracking-[0.2em] text-[#8a8275]">
+          {(volunteer.meta || []).map((m) => (
+            <span key={m.k}>
+              <span className="text-[#c9a961] mr-2">{m.k}</span>
+              <span className="text-[#e9e3d6]">{m.v}</span>
             </span>
-          </div>
-        </button>
+          ))}
+          <span className="ml-auto text-[#c9a961]">{allFrames.length} FRAMES</span>
+        </div>
 
-        {/* Asymmetric mosaic of real photographs */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 auto-rows-[180px] sm:auto-rows-[220px] lg:auto-rows-[240px] gap-3 lg:gap-4 reveal">
-          {VOLUNTEER.images.map((src, i) => {
-            const span =
-              i === 0
-                ? "col-span-2 row-span-2"
-                : i === 5
-                ? "col-span-2"
-                : i === 9
-                ? "row-span-2"
-                : i === 12
-                ? "col-span-2"
-                : "";
+        <div className="reveal">{coverButton}</div>
+
+        <div className="grid grid-cols-3 lg:grid-cols-5 auto-rows-[140px] sm:auto-rows-[170px] lg:auto-rows-[180px] gap-2 lg:gap-3 reveal">
+          {(volunteer.images || []).map((src, i) => {
+            const span = i === 0 ? "col-span-2 row-span-2" : i === 7 ? "row-span-2" : "";
             return (
               <button
                 key={src}
-                onClick={() => setOpen(i + 1)}
+                type="button"
+                onClick={() => setOpenIdx(i + 1)}
                 className={`cine-card relative overflow-hidden bg-[#141414] ${span}`}
               >
-                <img
-                  src={media(src)}
-                  alt={`Pursuing Hill ${i + 2}`}
-                  loading="lazy"
+                <ResponsivePicture
+                  src={src}
+                  alt={`Volunteer photography frame ${i + 2} — Pershing Hill Elementary rebeautification`}
+                  sizes="(max-width: 640px) 33vw, (max-width: 1024px) 33vw, 20vw"
                   className="absolute inset-0 w-full h-full object-cover cine-img"
                 />
                 <div className="absolute inset-0 ring-1 ring-inset ring-white/0 hover:ring-[#c9a961]/60 transition-colors" />
-                <div className="absolute top-3 left-3 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] mix-blend-difference">
-                  {String(i + 2).padStart(2, "0")}
-                </div>
               </button>
             );
           })}
         </div>
 
-        {/* Pull quote */}
-        <div className="mt-14 grid lg:grid-cols-12 gap-10 items-center reveal">
-          <blockquote className="lg:col-span-9 font-display text-2xl lg:text-3xl leading-snug text-[#e9e3d6]">
-            <span className="text-[#c9a961]">&ldquo;</span>The same eye that documents a coalition mission belongs in the hallway of an elementary school. The goal was to capture genuine smiles and cement those happy memories into the very halls they walk every day.<span className="text-[#c9a961]">&rdquo;</span>
-            <div className="mt-4 font-mono-x text-[11px] tracking-[0.25em] text-[#8a8275]">
-              &mdash; SSG J. C. HERNANDEZ
-            </div>
-          </blockquote>
-          <a
-            href="#contact"
-            className="lg:col-span-3 group inline-flex items-center justify-between gap-4 border border-white/15 hover:border-[#c9a961] transition-colors px-6 py-5"
-          >
-            <div>
-              <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">
-                COMMUNITY PROJECTS
-              </div>
-              <div className="font-display text-lg text-[#f1ecdf] group-hover:text-[#c9a961]">
-                Invite the lens.
-              </div>
-            </div>
-          </a>
-        </div>
+        {volunteer.quote && (
+          <p className="mt-8 max-w-3xl font-display text-base lg:text-lg leading-snug text-[#bdb6a5] italic reveal">
+            <span className="text-[#c9a961]">“</span>
+            {volunteer.quote}
+            <span className="text-[#c9a961]">”</span>
+            {volunteer.quoteAttribution && (
+              <span className="ml-3 not-italic font-mono-x text-[10px] tracking-[0.2em] text-[#8a8275]">
+                — {volunteer.quoteAttribution}
+              </span>
+            )}
+          </p>
+        )}
       </div>
 
-      {/* Lightbox */}
-      {open !== null && (
-        <div
-          className="fixed inset-0 z-[80] bg-[#0a0a0a]/95 backdrop-blur-sm flex items-center justify-center p-4"
-          onClick={() => setOpen(null)}
-        >
-          <button
-            className="absolute top-5 right-5 w-11 h-11 grid place-items-center border border-white/20 text-[#e9e3d6] hover:text-[#c9a961] hover:border-[#c9a961]"
-            onClick={(e) => {
-              e.stopPropagation();
-              setOpen(null);
-            }}
-            aria-label="close"
-          >
-            <X size={18} />
-          </button>
-          <button
-            className="absolute left-5 top-1/2 -translate-y-1/2 w-11 h-11 grid place-items-center border border-white/20 text-[#e9e3d6] hover:text-[#c9a961] hover:border-[#c9a961]"
-            onClick={(e) => {
-              e.stopPropagation();
-              prev();
-            }}
-            aria-label="prev"
-          >
-            <ChevronLeft size={20} />
-          </button>
-          <button
-            className="absolute right-5 top-1/2 -translate-y-1/2 w-11 h-11 grid place-items-center border border-white/20 text-[#e9e3d6] hover:text-[#c9a961] hover:border-[#c9a961]"
-            onClick={(e) => {
-              e.stopPropagation();
-              next();
-            }}
-            aria-label="next"
-          >
-            <ChevronRight size={20} />
-          </button>
-          <img
-            src={media(open === 0 ? VOLUNTEER.hero : VOLUNTEER.images[open - 1])}
-            alt={`Frame ${open + 1}`}
-            className="max-h-[85vh] max-w-[85vw] object-contain"
-            onClick={(e) => e.stopPropagation()}
-          />
-          <div className="absolute bottom-6 left-0 right-0 text-center font-mono-x text-[11px] tracking-[0.25em] text-[#bdb6a5]">
-            FRAME {String(open + 1).padStart(2, "0")} / {total} &#8226; PURSUING HILL ELEMENTARY
-          </div>
-        </div>
-      )}
-    </section>
+      <LightboxModal
+        items={allFrames}
+        index={openIdx}
+        onClose={() => setOpenIdx(null)}
+        onIndexChange={setOpenIdx}
+        footerNote="PERSHING HILL ELEMENTARY"
+      />
+    </CollapsibleSection>
   );
 };
 

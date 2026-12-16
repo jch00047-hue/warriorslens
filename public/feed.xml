@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Warrior’s Lens — Field Notes</title>
+    <link>https://jch00047-hue.github.io/warriorslens/</link>
+    <description>Mission-focused operational visual narratives.</description>
+    <language>en-us</language>
+    <item>
+      <title>Trading Steel for Carbon: Jumping From the 5D Mark III to Mirrorless</title>
+      <link>https://jch00047-hue.github.io/warriorslens/#field-notes</link>
+      <guid isPermaLink="false">trading-steel-for-carbon-mirrorless-transition</guid>
+      <pubDate>Wed, 29 Apr 2026 00:00:00 GMT</pubDate>
+      <description>A combat camera / PA specialist talks through retiring a Canon 5D Mark III, flirting with a GH5 II, and eyeing a modern full-frame workhorse.</description>
+    </item>
+    <item>
+      <title>Beyond the Frontlines: A Photographer’s Mission to Capture Military Life</title>
+      <link>https://jch00047-hue.github.io/warriorslens/#field-notes</link>
+      <guid isPermaLink="false">beyond-the-frontlines</guid>
+      <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+      <description>What military photography actually does for the public record — told from seven years on patrol and three deployments behind the lens.</description>
+    </item>
+  </channel>
+</rss>

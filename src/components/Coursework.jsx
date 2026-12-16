@@ -1,110 +1,132 @@
 import React, { useMemo, useState } from "react";
-import { Download } from "lucide-react";
+import { Download, FileText, GraduationCap, Presentation } from "lucide-react";
 import { useContent } from "../data/ContentProvider";
 import { media } from "../data/content";
 
-const extensionOf = (file) => {
-  const ext = String(file || "").split(".").pop();
-  return ext && ext !== file ? ext.toUpperCase() : "FILE";
-};
+const fileExt = (file) => (file ? file.split(".").pop().toUpperCase() : "DOC");
 
 const Coursework = () => {
-  const { coursework } = useContent();
-  const [active, setActive] = useState("All");
+  const { coursework, sectionMeta } = useContent();
+  const num = sectionMeta?.coursework?.number || "07";
+  const [filter, setFilter] = useState("All");
 
-  const filters = coursework.filters || ["All"];
-  const items = useMemo(() => coursework.items || [], [coursework.items]);
-
-  const visible = useMemo(
-    () => (active === "All" ? items : items.filter((it) => it.tag === active)),
-    [active, items]
-  );
-
-  if (!items.length) return null;
-
-  const words = String(coursework.title || "Accelerated BS+MS Coursework").split(" ");
-  const tail = words.pop();
-  const head = words.join(" ");
+  const items = useMemo(() => {
+    const all = coursework?.items || [];
+    return filter === "All" ? all : all.filter((item) => item.tag === filter);
+  }, [filter, coursework?.items]);
 
   return (
-    <section id="coursework" className="py-24 lg:py-32 bg-[#0c0c0c] border-y border-white/5">
+    <section id="coursework" className="relative py-24 lg:py-32 bg-[#0e0e0e]">
       <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
-        <div className="grid lg:grid-cols-12 gap-10 mb-10 reveal">
-          <div className="lg:col-span-5">
+        <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
+          <div className="lg:col-span-7">
             <div className="flex items-center gap-4 mb-5">
               <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">
-                07 / {String(coursework.eyebrow || "Academic").toUpperCase()}
+                {num} / {String(coursework?.eyebrow || "Academic / WVU IMC").toUpperCase()}
               </span>
+              <span className="h-px flex-1 bg-white/10" />
             </div>
-            <h2 className="font-display text-5xl lg:text-6xl leading-[0.95] text-[#f1ecdf] tracking-tight">
-              {head} <span className="italic font-light text-[#c9a961]">{tail}</span>
+            <div className="font-display text-[#c9a961] text-lg tracking-[0.18em] mb-3">
+              {String(coursework?.title || "ACCELERATED BS+MS COURSEWORK").toUpperCase()}
+            </div>
+            <h2 className="font-display text-5xl lg:text-7xl leading-[0.92] tracking-tight text-[#f1ecdf]">
+              Strategy, branded content,{" "}
+              <span className="italic font-light text-[#c9a961]">applied.</span>
             </h2>
-            {coursework.subtitle && (
-              <p className="mt-5 font-display text-[#c9a961] text-lg tracking-[0.06em]">{coursework.subtitle}</p>
-            )}
           </div>
-          <p className="lg:col-span-6 lg:col-start-7 text-[#bdb6a5] leading-relaxed text-[15px]">
-            {coursework.body}
-          </p>
+          <div className="lg:col-span-5 lg:pt-6">
+            <div className="inline-flex items-center gap-2 px-3 h-7 border border-[#c9a961]/40 text-[#c9a961] font-mono-x text-[10px] tracking-[0.25em] mb-4">
+              <GraduationCap size={12} /> WVU • BS+MS INTEGRATED MARKETING COMMS (4+1)
+            </div>
+            <p className="text-[#bdb6a5] leading-relaxed text-[15px]">{coursework?.body}</p>
+          </div>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-y border-white/10 mb-10 reveal">
-          {(coursework.courses || []).map((c, i) => (
+        <div className="grid grid-cols-2 lg:grid-cols-4 border-y border-white/10 mb-10 reveal">
+          {(coursework?.courses || []).map((course, idx) => (
             <div
-              key={c.code}
-              className={`py-6 px-5 ${i !== 0 ? "lg:border-l" : ""} ${i % 2 === 1 ? "border-l" : ""} border-white/10`}
+              key={course.code}
+              className={`py-6 px-5 ${idx !== 0 ? "lg:border-l" : ""} ${
+                idx % 2 === 1 ? "border-l" : ""
+              } border-white/10`}
             >
-              <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">{c.code}</div>
-              <div className="font-display text-base lg:text-lg text-[#f1ecdf] mt-2 leading-snug">{c.title}</div>
-              <div className="text-sm text-[#bdb6a5] mt-1">{c.instructor}</div>
+              <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">
+                {course.code}
+              </div>
+              <div className="font-display text-base lg:text-lg text-[#f1ecdf] mt-2 leading-snug">
+                {course.title}
+              </div>
+              <div className="font-mono-x text-[10px] tracking-[0.2em] text-[#bdb6a5] mt-1">
+                {String(course.instructor || "").toUpperCase()}
+              </div>
             </div>
           ))}
         </div>
 
-        <div className="flex flex-wrap items-center gap-2 mb-10 reveal">
-          {filters.map((f) => (
-            <button
-              key={f}
-              onClick={() => setActive(f)}
-              className={`font-mono-x text-[11px] tracking-[0.25em] px-4 h-9 border transition-colors ${
-                active === f
-                  ? "bg-[#c9a961] text-[#0a0a0a] border-[#c9a961]"
-                  : "text-[#bdb6a5] border-white/15 hover:border-[#c9a961] hover:text-[#c9a961]"
-              }`}
-            >
-              {f.toUpperCase()}
-            </button>
-          ))}
-          <span className="ml-auto font-mono-x text-[10px] tracking-[0.25em] text-[#5a5446]">
-            {visible.length} ITEMS
+        <div className="flex flex-wrap gap-2 mb-8 reveal">
+          {(coursework?.filters || []).map((f) => {
+            const active = f === filter;
+            return (
+              <button
+                key={f}
+                type="button"
+                onClick={() => setFilter(f)}
+                className={`font-mono-x text-[10px] tracking-[0.25em] px-3 h-8 inline-flex items-center border transition-colors ${
+                  active
+                    ? "border-[#c9a961] text-[#c9a961] bg-[#c9a961]/5"
+                    : "border-white/15 text-[#bdb6a5] hover:border-[#c9a961]/60 hover:text-[#c9a961]"
+                }`}
+              >
+                {f.toUpperCase()}
+              </button>
+            );
+          })}
+          <span className="ml-auto self-center font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">
+            {String(items.length).padStart(2, "0")} /{" "}
+            {String((coursework?.items || []).length).padStart(2, "0")} ENTRIES
           </span>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10 reveal">
-          {visible.map((item) => (
-            <div
-              key={item.id}
-              className="flex flex-col bg-[#0c0c0c] p-6 lg:p-8 hover:bg-[#101010] transition-colors"
-            >
-              <div className="flex items-center justify-between font-mono-x text-[10px] tracking-[0.25em]">
-                <span className="text-[#c9a961]">{item.course}</span>
-                <span className="text-[#5a5446]">{item.unit}</span>
-              </div>
-              <h3 className="mt-4 font-display text-xl lg:text-2xl leading-snug text-[#f1ecdf] tracking-tight">
-                {item.title}
-              </h3>
-              <p className="mt-3 text-sm text-[#bdb6a5] leading-relaxed">{item.summary}</p>
-              {item.file && (
-                <a
-                  href={media(item.file)}
-                  download
-                  className="mt-6 inline-flex items-center gap-2 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] hover:text-[#d8b86b] transition-colors"
-                >
-                  DOWNLOAD {extensionOf(item.file)} <Download size={13} />
-                </a>
-              )}
-            </div>
-          ))}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5 reveal">
+          {items.map((item, idx) => {
+            const isSlides =
+              item.file &&
+              (item.file.toLowerCase().endsWith(".pptx") ||
+                item.file.toLowerCase().endsWith(".ppt"));
+            const Icon = isSlides ? Presentation : FileText;
+            return (
+              <a
+                key={item.id}
+                href={media(item.file)}
+                download
+                className="group relative flex flex-col bg-[#141414] border border-white/8 hover:border-[#c9a961]/60 transition-colors p-6 lg:p-7"
+              >
+                <div className="flex items-center justify-between mb-4">
+                  <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961]">
+                    {String(idx + 1).padStart(2, "0")} • {item.course} •{" "}
+                    {String(item.unit || "").toUpperCase()}
+                  </div>
+                  <span className="font-mono-x text-[9px] tracking-[0.25em] text-[#8a8275]">
+                    {item.year}
+                  </span>
+                </div>
+                <h3 className="font-display text-xl lg:text-2xl text-[#f1ecdf] leading-snug mb-3 group-hover:text-[#c9a961] transition-colors">
+                  {item.title}
+                </h3>
+                <p className="text-[#bdb6a5] text-[14px] leading-relaxed flex-1">
+                  {item.summary}
+                </p>
+                <div className="mt-5 pt-4 border-t border-white/8 flex items-center justify-between">
+                  <span className="inline-flex items-center gap-2 font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275] group-hover:text-[#c9a961]">
+                    <Icon size={13} /> {fileExt(item.file)}
+                  </span>
+                  <span className="inline-flex items-center gap-2 font-mono-x text-[10px] tracking-[0.25em] text-[#bdb6a5] group-hover:text-[#c9a961]">
+                    DOWNLOAD <Download size={12} />
+                  </span>
+                </div>
+              </a>
+            );
+          })}
         </div>
       </div>
     </section>
