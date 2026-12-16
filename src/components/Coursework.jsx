@@ -6,8 +6,8 @@ import { media } from "../data/content";
 const fileExt = (file) => (file ? file.split(".").pop().toUpperCase() : "DOC");
 
 const Coursework = () => {
-  const { coursework, sectionMeta } = useContent();
-  const num = sectionMeta?.coursework?.number || "07";
+  const { coursework } = useContent();
+  const num = "02";
   const [filter, setFilter] = useState("All");
 
   const items = useMemo(() => {

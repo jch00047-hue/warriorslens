@@ -22,8 +22,8 @@ const Field = ({ label, children }) => (
 );
 
 const Contact = () => {
-  const { site, sectionMeta } = useContent();
-  const num = sectionMeta?.contact?.number || "11";
+  const { site } = useContent();
+  const num = "CONTACT";
   const { toast } = useToast();
   const [form, setForm] = useState({ name: "", email: "", unit: "", scope: "", message: "" });
   const [sending, setSending] = useState(false);

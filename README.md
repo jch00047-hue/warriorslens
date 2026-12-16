@@ -1,62 +1,43 @@
 # Warrior’s Lens — SSG Julio C. Hernandez
 
-Portfolio site for **SSG Julio C. Hernandez** (U.S. Army Combat Camera & Public Affairs Specialist, currently assigned to the **5th Armored Brigade at Fort Bliss, Texas**).
+Layered portfolio site for **SSG Julio C. Hernandez** (U.S. Army Combat Camera & Public Affairs Specialist, currently assigned to the **5th Armored Brigade at Fort Bliss, Texas**).
 
-Built with React, Tailwind CSS, and Sveltia CMS (Git-backed, zero database/server), deployed to GitHub Pages via `.github/workflows/deploy.yml`.
+Built with React, React Router, Tailwind CSS, and Sveltia CMS (Git-backed, zero database/server), deployed to GitHub Pages via `.github/workflows/deploy.yml`.
 
 - **Live site:** https://jch00047-hue.github.io/warriorslens/
 - **CMS Editor:** https://jch00047-hue.github.io/warriorslens/admin/
 
 ---
 
-## Managing & Updating Content (No Code Required)
+## Site Layers
 
-Open `/admin/` on the live site and sign in with a GitHub Personal Access Token (`repo` scope or fine-grained `Contents: Read and write`).
-
-### Common Tasks
-- **Update homestation / unit / telemetry / contact:** Open **1 · Identity & homestation** (`public/content/site.json`). Updating `location`, `unitName`, `city`, `state`, `telemetryStation`, `telemetryLine`, or `heroBannerLeft` updates the header telemetry bar, hero, contact block, footer, and build-time SEO / JSON-LD automatically. Also toggle `current: true` on your active duty station under **10 · Field map** and add your assignment under **9 · Service history**.
-- **Add or take down content without deleting it:** Nearly every collection (`hero`, `work`, `stories`, `capabilities`, `volunteer`, `experience`, `map`, `coursework`, `insights`, `press`) has a `hidden` toggle (`published` for blog posts in **13 · Field notes**). Unchecking/toggling takes items down cleanly on the next build while keeping them archived in JSON.
-- **Show, hide, or reorder sections:** Open **2 · Sections & navigation** (`public/content/sections.json`) to toggle entire sections on/off, reorder them, or rename nav labels — section numbers (`01`–`11`) recalculate automatically.
-- **Upload imagery:** Uploaded images are stored in `public/uploads/` and normalized automatically by `media()` across local dev and `/warriorslens/`.
-
----
-
-## Repository Structure
-
-```text
-.github/workflows/deploy.yml   # CI/CD: validates content + assets, builds ./build, deploys to Pages
-public/
-  admin/                       # Sveltia CMS (index.html + config.yml)
-  assets/                      # Self-hosted portfolio imagery (pershing/, wix-archive/, chargers-2021/, wl-logo.svg)
-  content/                     # Single source of truth: 15 modular JSON files
-  files/                       # Downloadable coursework documents (.docx / .pptx)
-  uploads/                     # CMS image uploads
-  index.html                   # HTML shell with auto-synced SEO/JSON-LD block
-scripts/
-  sync-content.mjs             # Validates content/*.json & local asset paths, builds src/data/generated.json, syncs SEO & RSS/JSON feeds
-src/
-  components/
-    common/                    # Shared CollapsibleSection, LightboxModal, ResponsivePicture
-    ...                        # Modular section components wired to ContentProvider
-  data/
-    content.js                 # Media & paragraph helpers
-    ContentProvider.jsx        # Context provider + section registry & visibility filtering
-    generated.json             # Auto-generated build-time fallback from public/content/*.json
-```
+- `/` — **Home**: Rotating Ken Burns Hero, Ticker, About & MOS Lineage, Featured Work Showcase, Off-Duty Spotlight (LA Chargers 2021 & Pershing Hill), Layer Directory, and Contact Brief.
+- `/work` — **Operational Archive & Capabilities**: 66-frame filterable DVIDS archive + 4 capability cards.
+- `/stories` & `/stories/:slug` — **Stories & Off-Duty**: 7 editorial Field Stories plus Off-Duty & Community galleries (**LA Chargers 2021**, **Creating Smiles — Pershing Hill Elementary**).
+- `/service` — **Service & Field Map**: Interactive theater map (`MENA`, `N. AMERICA`, `WORLD`) and chronological deployment record.
+- `/press` — **Press & Circulation**: 55 verified uses with coverage charts, category filters, and search.
+- `/imc` — **WVU IMC & Coursework**: 3 strategy campaigns and 11 downloadable BS+MS deliverables.
+- `/notes` & `/notes/:slug` — **Field Notes (Blog)**: Long-form essays, RSS feed, and email subscription.
+- `/p/:slug` — **Custom Pages**: Standalone pages created directly in `/admin/`.
 
 ---
 
-## Local Development & Verification
+## Managing & Updating Content in `/admin/`
+
+Open `/admin/` on the live site and sign in using a GitHub Personal Access Token (`Sign In Using Access Token`).
+
+- **Add / hide Stories or Off-Duty projects:** Use **1 · Stories & Off-Duty** (`public/content/stories/*.json`) — click **+ New Story / Project**, or toggle `Visible on site` / `Show spotlight card on Home page`.
+- **Publish / unpublish Blog Posts:** Use **2 · Blog Posts (Field Notes)** (`public/content/posts/*.json`) — click **+ New Blog Post** or toggle `Published`.
+- **Add new Custom Sections or Standalone Pages:** Use **3 · Custom Sections & Pages** (`public/content/custom-sections/*.json`) — pick any page placement or `Standalone Page (/p/<slug>)`.
+- **Update Homestation / Unit / Contact:** Use **4 · Identity & Homestation** (`public/content/site.json`). Updating `location`, `unitName`, `city`, `state`, `telemetryStation`, or `telemetryLine` updates the header, hero, contact, footer, and SEO/JSON-LD automatically.
+- **Reorder or toggle top nav pages & Home blocks:** Use **5 · Layout & Navigation** (`public/content/pages.json`).
+
+---
+
+## Local Development
 
 ```bash
 npm install
 npm start          # Runs sync-content.mjs then starts http://localhost:3000
+npm run build      # Validates JSON + assets, builds ./build
 ```
-
-Production build:
-
-```bash
-npm run build      # Runs sync-content.mjs (validates assets + JSON) then outputs ./build
-```
-
-> **GitHub Pages setting:** Make sure **Settings → Pages → Source** is set to **GitHub Actions** so every push or CMS save to `main` builds `./build` cleanly instead of serving static root files.

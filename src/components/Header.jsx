@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { Command, Menu, X } from "lucide-react";
 import { useContent } from "../data/ContentProvider";
 import { Button } from "./ui/button";
@@ -9,9 +10,10 @@ const formatZulu = (d) =>
 
 const Header = ({ onOpenPalette }) => {
   const { site, nav } = useContent();
+  const location = useLocation();
+  const navigate = useNavigate();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const [active, setActive] = useState("");
   const [zulu, setZulu] = useState(() => formatZulu(new Date()));
 
   const holdTimer = useRef(null);
@@ -30,24 +32,32 @@ const Header = ({ onOpenPalette }) => {
   }, []);
 
   useEffect(() => {
-    const sections = nav.map((n) => document.getElementById(n.id)).filter(Boolean);
-    if (!sections.length || !("IntersectionObserver" in window)) return undefined;
-    const io = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible[0]) setActive(visible[0].target.id);
-      },
-      { rootMargin: "-30% 0px -55% 0px", threshold: [0, 0.25, 0.5, 0.75, 1] }
-    );
-    sections.forEach((s) => io.observe(s));
-    return () => io.disconnect();
-  }, [nav]);
-
-  const go = (id) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
     setOpen(false);
+  }, [location.pathname]);
+
+  const goRoute = (path) => {
+    setOpen(false);
+    if (location.pathname === path) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      navigate(path);
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+  };
+
+  const goContact = () => {
+    setOpen(false);
+    if (location.pathname === "/" && document.getElementById("contact")) {
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth", block: "start" });
+    } else {
+      navigate("/contact");
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+  };
+
+  const isRouteActive = (path) => {
+    if (path === "/") return location.pathname === "/";
+    return location.pathname === path || location.pathname.startsWith(`${path}/`);
   };
 
   const clearHold = () => {
@@ -60,7 +70,9 @@ const Header = ({ onOpenPalette }) => {
   return (
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-colors duration-500 ${
-        scrolled ? "bg-[#0a0a0a]/85 backdrop-blur-md border-b border-white/5" : "bg-transparent"
+        scrolled || location.pathname !== "/"
+          ? "bg-[#0a0a0a]/90 backdrop-blur-md border-b border-white/5"
+          : "bg-transparent"
       }`}
     >
       {/* Tactical telemetry status strip */}
@@ -93,14 +105,14 @@ const Header = ({ onOpenPalette }) => {
       </div>
 
       {/* Main bar */}
-      <div className="relative max-w-[1500px] mx-auto px-4 lg:px-8 2xl:px-10 h-20 flex items-center justify-between gap-3">
+      <div className="relative max-w-[1500px] mx-auto px-4 lg:px-8 2xl:px-10 h-20 flex items-center justify-between gap-4">
         <button
           type="button"
           onClick={() => {
             if (heldRef.current) {
               heldRef.current = false;
             } else {
-              go("top");
+              goRoute("/");
             }
           }}
           onPointerDown={() => {
@@ -116,7 +128,7 @@ const Header = ({ onOpenPalette }) => {
           onPointerLeave={clearHold}
           onPointerCancel={clearHold}
           onContextMenu={(e) => e.preventDefault()}
-          className="flex items-center gap-2.5 group select-none shrink-0"
+          className="flex items-center gap-3 group select-none shrink-0"
           title={site.brand}
         >
           <span className="relative w-9 h-9 grid place-items-center border border-[#c9a961]">
@@ -124,7 +136,7 @@ const Header = ({ onOpenPalette }) => {
             <span className="font-display text-[#c9a961] text-base leading-none">WL</span>
           </span>
           <div className="hidden sm:block leading-tight whitespace-nowrap text-left">
-            <div className="font-display tracking-[0.16em] text-sm text-[#e9e3d6]">
+            <div className="font-display tracking-[0.18em] text-sm text-[#e9e3d6]">
               {String(site.brand || "WARRIOR’S LENS").toUpperCase()}
             </div>
             <div className="font-mono-x text-[10px] text-[#8a8275] tracking-widest">
@@ -133,21 +145,21 @@ const Header = ({ onOpenPalette }) => {
           </div>
         </button>
 
-        {/* Desktop navigation — tuned spacing so all items + actions fit cleanly without overflow */}
-        <nav className="hidden xl:flex items-center gap-2.5 2xl:gap-5 min-w-0">
+        {/* Clean 7-layer desktop navigation */}
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-7 2xl:gap-8 min-w-0">
           {nav.map((n) => {
-            const isActive = active === n.id;
+            const isActive = isRouteActive(n.path);
             return (
               <button
                 key={n.id}
                 type="button"
-                onClick={() => go(n.id)}
-                className={`font-mono-x text-[9.5px] 2xl:text-[10.5px] tracking-[0.11em] 2xl:tracking-[0.18em] link-underline whitespace-nowrap transition-colors ${
+                onClick={() => goRoute(n.path)}
+                className={`font-mono-x text-[10.5px] xl:text-[11px] tracking-[0.18em] xl:tracking-[0.22em] link-underline whitespace-nowrap transition-colors ${
                   isActive ? "text-[#c9a961]" : "text-[#bdb6a5] hover:text-[#c9a961]"
                 }`}
-                aria-current={isActive ? "true" : undefined}
+                aria-current={isActive ? "page" : undefined}
               >
-                <span className="text-[#c9a961] mr-1 2xl:mr-1.5">{n.number}</span>
+                <span className="text-[#c9a961] mr-1.5">{n.number}</span>
                 {n.label.toUpperCase()}
               </button>
             );
@@ -158,12 +170,12 @@ const Header = ({ onOpenPalette }) => {
           <button
             type="button"
             onClick={() => onOpenPalette?.()}
-            className="hidden md:inline-flex items-center gap-1.5 h-9 2xl:h-10 px-2.5 2xl:px-3 border border-white/15 hover:border-[#c9a961] text-[#bdb6a5] hover:text-[#c9a961] font-mono-x text-[10px] tracking-[0.18em] transition-colors whitespace-nowrap"
+            className="hidden md:inline-flex items-center gap-1.5 h-10 px-3 border border-white/15 hover:border-[#c9a961] text-[#bdb6a5] hover:text-[#c9a961] font-mono-x text-[10px] tracking-[0.2em] transition-colors whitespace-nowrap"
             aria-label="Open command palette"
             title="Search · ⌘K"
           >
             <Command size={12} />
-            <span className="hidden 2xl:inline">SEARCH</span>
+            <span className="hidden xl:inline">SEARCH</span>
             <kbd className="px-1.5 py-0.5 border border-white/15 rounded-sm text-[9px] text-[#8a8275]">
               ⌘K
             </kbd>
@@ -171,15 +183,15 @@ const Header = ({ onOpenPalette }) => {
 
           <Button
             type="button"
-            onClick={() => go("contact")}
-            className="hidden md:inline-flex bg-[#c9a961] hover:bg-[#d8b86b] text-[#0a0a0a] font-display text-xs tracking-[0.18em] rounded-none h-9 2xl:h-10 px-3.5 2xl:px-5 whitespace-nowrap"
+            onClick={goContact}
+            className="hidden md:inline-flex bg-[#c9a961] hover:bg-[#d8b86b] text-[#0a0a0a] font-display text-xs tracking-[0.2em] rounded-none h-10 px-4 xl:px-5 whitespace-nowrap"
           >
             REQUEST SUPPORT
           </Button>
 
           <button
             type="button"
-            className="xl:hidden w-10 h-10 grid place-items-center border border-white/15"
+            className="lg:hidden w-10 h-10 grid place-items-center border border-white/15"
             onClick={() => setOpen((o) => !o)}
             aria-label={open ? "Close navigation menu" : "Open navigation menu"}
           >
@@ -188,16 +200,18 @@ const Header = ({ onOpenPalette }) => {
         </div>
       </div>
 
-      {/* Mobile / compact drawer */}
+      {/* Mobile drawer */}
       {open && (
-        <div className="xl:hidden bg-[#0a0a0a] border-t border-white/5 max-h-[82vh] overflow-y-auto">
+        <div className="lg:hidden bg-[#0a0a0a] border-t border-white/5 max-h-[82vh] overflow-y-auto">
           <div className="px-6 py-6 flex flex-col gap-4">
             {nav.map((n) => (
               <button
                 key={n.id}
                 type="button"
-                onClick={() => go(n.id)}
-                className="text-left font-display text-2xl tracking-wide text-[#e9e3d6] hover:text-[#c9a961]"
+                onClick={() => goRoute(n.path)}
+                className={`text-left font-display text-2xl tracking-wide ${
+                  isRouteActive(n.path) ? "text-[#c9a961]" : "text-[#e9e3d6] hover:text-[#c9a961]"
+                }`}
               >
                 <span className="font-mono-x text-xs text-[#c9a961] mr-3">{n.number}</span>
                 {n.label}
@@ -205,7 +219,7 @@ const Header = ({ onOpenPalette }) => {
             ))}
             <Button
               type="button"
-              onClick={() => go("contact")}
+              onClick={goContact}
               className="mt-2 bg-[#c9a961] hover:bg-[#d8b86b] text-[#0a0a0a] font-display tracking-[0.2em] rounded-none h-11"
             >
               REQUEST SUPPORT

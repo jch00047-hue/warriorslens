@@ -1,5 +1,5 @@
 import React, { Suspense, lazy, useCallback, useEffect, useMemo, useState } from "react";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import "./App.css";
 import { ContentProvider, useContent } from "./data/ContentProvider";
 import { media } from "./data/content";
@@ -7,43 +7,24 @@ import { Toaster } from "./components/ui/toaster";
 import ScrollProgress from "./components/ScrollProgress";
 import ScrollToTop from "./components/ScrollToTop";
 import Header from "./components/Header";
-import Hero from "./components/Hero";
-import Marquee from "./components/Marquee";
-import About from "./components/About";
-import PortfolioGallery from "./components/PortfolioGallery";
-import Stories from "./components/Stories";
-import Capabilities from "./components/Capabilities";
-import Volunteer from "./components/Volunteer";
-import Experience from "./components/Experience";
-import Coursework from "./components/Coursework";
-import Insights from "./components/Insights";
-import Journal from "./components/Journal";
-import Press from "./components/Press";
-import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import HomePage from "./pages/HomePage";
+import WorkPage from "./pages/WorkPage";
+import StoriesPage from "./pages/StoriesPage";
+import ServicePage from "./pages/ServicePage";
+import PressPage from "./pages/PressPage";
+import ImcPage from "./pages/ImcPage";
+import NotesPage from "./pages/NotesPage";
+import ContactPage from "./pages/ContactPage";
+import CustomPage from "./pages/CustomPage";
 
-const FieldMap = lazy(() => import("./components/FieldMap"));
 const CommandPalette = lazy(() => import("./components/CommandPalette"));
 const LightboxModal = lazy(() => import("./components/common/LightboxModal"));
 const NvgOverlay = lazy(() => import("./components/NvgOverlay"));
 
-const SECTION_REGISTRY = {
-  work: PortfolioGallery,
-  stories: Stories,
-  about: About,
-  capabilities: Capabilities,
-  volunteer: Volunteer,
-  experience: Experience,
-  map: FieldMap,
-  coursework: Coursework,
-  insights: Insights,
-  "field-notes": Journal,
-  press: Press,
-  contact: Contact
-};
-
-const Home = () => {
-  const { sections, work } = useContent();
+const AppShell = () => {
+  const { work } = useContent();
+  const location = useLocation();
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [globalLightboxIdx, setGlobalLightboxIdx] = useState(null);
 
@@ -52,7 +33,19 @@ const Home = () => {
     [work?.projects]
   );
 
-  // Reveal-on-scroll observer (watches dynamically mounted / lazy sections too)
+  // Scroll to top (or hash) on route transitions
+  useEffect(() => {
+    if (location.hash) {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+    }
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }, [location.pathname, location.hash]);
+
+  // Reveal-on-scroll observer across route mounts and lazy sections
   useEffect(() => {
     const io = new IntersectionObserver(
       (entries) => {
@@ -63,7 +56,7 @@ const Home = () => {
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.08 }
     );
 
     const observeInside = (root) => {
@@ -90,9 +83,9 @@ const Home = () => {
       io.disconnect();
       mo.disconnect();
     };
-  }, []);
+  }, [location.pathname]);
 
-  // Global Cmd+K / Ctrl+K / "/" command palette shortcut
+  // Global Cmd+K / Ctrl+K / "/" shortcut
   useEffect(() => {
     const onKeyDown = (e) => {
       const isCmdK = (e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey);
@@ -140,26 +133,25 @@ const Home = () => {
     [lightboxPool]
   );
 
-  const orderedSections = (sections?.items || []).filter((s) => !s.hidden && SECTION_REGISTRY[s.id]);
-
   return (
-    <div className="App grain bg-[#0a0a0a] text-[#e9e3d6] selection:bg-[#c9a961] overflow-x-hidden">
+    <div className="App grain bg-[#0a0a0a] text-[#e9e3d6] selection:bg-[#c9a961] overflow-x-hidden flex flex-col min-h-screen">
       <ScrollProgress />
       <Header onOpenPalette={() => setPaletteOpen(true)} />
-      <main>
-        <Hero />
-        <Marquee />
-        {orderedSections.map((sec) => {
-          const Component = SECTION_REGISTRY[sec.id];
-          if (sec.id === "map") {
-            return (
-              <Suspense key={sec.id} fallback={<div className="h-2" aria-hidden="true" />}>
-                <Component />
-              </Suspense>
-            );
-          }
-          return <Component key={sec.id} />;
-        })}
+      <main className="flex-1">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/work" element={<WorkPage />} />
+          <Route path="/stories" element={<StoriesPage />} />
+          <Route path="/stories/:slug" element={<StoriesPage />} />
+          <Route path="/service" element={<ServicePage />} />
+          <Route path="/press" element={<PressPage />} />
+          <Route path="/imc" element={<ImcPage />} />
+          <Route path="/notes" element={<NotesPage />} />
+          <Route path="/notes/:slug" element={<NotesPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/p/:slug" element={<CustomPage />} />
+          <Route path="*" element={<HomePage />} />
+        </Routes>
       </main>
       <Footer />
       <ScrollToTop />
@@ -191,10 +183,7 @@ function App() {
   return (
     <ContentProvider>
       <BrowserRouter basename={process.env.PUBLIC_URL}>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="*" element={<Home />} />
-        </Routes>
+        <AppShell />
       </BrowserRouter>
     </ContentProvider>
   );

@@ -1,9 +1,20 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowRight, Hash, Image as ImageIcon, Newspaper, Search, X } from "lucide-react";
+import { useNavigate } from "react-router-dom";
+import {
+  ArrowRight,
+  BookOpen,
+  Compass,
+  Hash,
+  Image as ImageIcon,
+  Newspaper,
+  Search,
+  X
+} from "lucide-react";
 import { useContent } from "../data/ContentProvider";
 
 const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
-  const { nav, work, press } = useContent();
+  const { nav, work, press, stories, journal } = useContent();
+  const navigate = useNavigate();
   const [query, setQuery] = useState("");
   const [cursor, setCursor] = useState(0);
   const inputRef = useRef(null);
@@ -15,8 +26,25 @@ const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
         type: "nav",
         id: n.id,
         label: n.label,
-        sub: `Section ${n.number}`,
-        haystack: `${n.label} section ${n.id}`.toLowerCase()
+        sub: `Layer ${n.number} • ${n.path}`,
+        haystack: `${n.label} layer page ${n.path}`.toLowerCase(),
+        path: n.path
+      })),
+      ...(stories?.items || []).map((s) => ({
+        type: "story",
+        id: s.slug,
+        label: s.title,
+        sub: s.group === "off-duty" ? "Off-Duty / Community Story" : "Field Story",
+        haystack: `${s.title} ${s.subtitle || ""} ${s.location || ""} ${s.group}`.toLowerCase(),
+        path: `/stories/${s.slug}`
+      })),
+      ...(journal?.posts || []).map((p) => ({
+        type: "post",
+        id: p.slug,
+        label: p.title,
+        sub: `Blog • ${p.date || ""}`,
+        haystack: `${p.title} ${p.dek || ""} ${p.category || ""}`.toLowerCase(),
+        path: `/notes/${p.slug}`
       })),
       ...(work?.projects || [])
         .filter((p) => p.type === "image" && p.src)
@@ -39,7 +67,7 @@ const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
         payload: item
       }))
     ],
-    [nav, work?.projects, press?.items]
+    [nav, stories?.items, journal?.posts, work?.projects, press?.items]
   );
 
   const results = useMemo(() => {
@@ -48,9 +76,10 @@ const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
     if (!q) {
       return [
         ...items.filter((i) => i.type === "nav"),
-        ...items.filter((i) => i.type === "photo").slice(0, 6),
-        ...items.filter((i) => i.type === "press").slice(0, 6)
-      ].slice(0, 16);
+        ...items.filter((i) => i.type === "story").slice(0, 4),
+        ...items.filter((i) => i.type === "photo").slice(0, 4),
+        ...items.filter((i) => i.type === "press").slice(0, 4)
+      ].slice(0, 18);
     }
     const tokens = q.split(/\s+/);
     return items
@@ -91,8 +120,9 @@ const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
 
   const selectItem = (item) => {
     if (!item) return;
-    if (item.type === "nav") {
-      document.getElementById(item.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (item.type === "nav" || item.type === "story" || item.type === "post") {
+      navigate(item.path);
+      window.scrollTo({ top: 0, behavior: "auto" });
       onClose();
     } else if (item.type === "photo") {
       onClose();
@@ -103,7 +133,13 @@ const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
     }
   };
 
-  const pressCount = (press?.items || []).length;
+  const iconFor = (type) => {
+    if (type === "nav") return Hash;
+    if (type === "story") return Compass;
+    if (type === "post") return BookOpen;
+    if (type === "photo") return ImageIcon;
+    return Newspaper;
+  };
 
   return (
     <div
@@ -134,7 +170,7 @@ const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
                 onClose();
               }
             }}
-            placeholder={`Jump to section, find a photo, or search ${pressCount} press articles...`}
+            placeholder="Jump to layer, Chargers 2021, story, blog post, photo, or press..."
             className="flex-1 bg-transparent outline-none text-[#f1ecdf] placeholder:text-[#5a544a] text-[14px]"
             aria-label="Search"
           />
@@ -156,8 +192,7 @@ const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
           )}
           {results.map((item, idx) => {
             const active = idx === cursor;
-            const Icon =
-              item.type === "nav" ? Hash : item.type === "photo" ? ImageIcon : Newspaper;
+            const Icon = iconFor(item.type);
             return (
               <button
                 key={`${item.type}-${item.id}-${idx}`}
@@ -190,7 +225,7 @@ const CommandPalette = ({ open, onClose, onOpenPhoto }) => {
           })}
         </div>
 
-        <div className="border-t border-white/8 px-5 py-3 flex items-center justify-between font-mono-x text-[10px] tracking-[0.18em] text-[#5a544a]">
+        <div className="border-t border-white/8 px-5 py-3 flex items-center justify-between font-mono-x text-[10px] tracking-[0.18em] text-[#5a5446]">
           <div className="flex gap-4">
             <span>
               <kbd className="px-1.5 py-0.5 border border-white/10 rounded-sm text-[9px]">↑</kbd>

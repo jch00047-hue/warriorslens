@@ -9,30 +9,41 @@ const CONTENT_DIR = path.join(PUBLIC_DIR, 'content');
 const GENERATED_PATH = path.join(ROOT, 'src', 'data', 'generated.json');
 
 const BASE_URL = 'https://jch00047-hue.github.io/warriorslens';
-const CONTENT_KEYS = [
+const SINGLE_FILES = [
   'site',
-  'sections',
+  'pages',
   'hero',
   'marquee',
   'about',
   'work',
-  'stories',
   'capabilities',
-  'volunteer',
   'experience',
   'map',
   'coursework',
   'insights',
-  'journal',
   'press'
 ];
 
-const readJson = (name) => {
+const readJsonFile = (fullPath) => JSON.parse(fs.readFileSync(fullPath, 'utf8'));
+
+const readSingle = (name) => {
   const filePath = path.join(CONTENT_DIR, `${name}.json`);
   if (!fs.existsSync(filePath)) {
     throw new Error(`Missing content file: public/content/${name}.json`);
   }
-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  return readJsonFile(filePath);
+};
+
+const readFolder = (folderName) => {
+  const dir = path.join(CONTENT_DIR, folderName);
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith('.json') && !f.startsWith('_'))
+    .map((f) => ({
+      _file: f,
+      ...readJsonFile(path.join(dir, f))
+    }));
 };
 
 const toPublicRel = (val) => {
@@ -47,8 +58,7 @@ const toPublicRel = (val) => {
 const toAbsoluteUrl = (val) => {
   if (!val) return `${BASE_URL}/assets/wix-archive/wix-4f77d2e9c6ac4c5c9bffb37e106d3ab3.jpg`;
   if (/^https?:\/\//i.test(val)) return val;
-  const rel = toPublicRel(val);
-  return `${BASE_URL}/${rel}`;
+  return `${BASE_URL}/${toPublicRel(val)}`;
 };
 
 const validateAssets = (bundle) => {
@@ -88,9 +98,26 @@ const escapeXml = (str) =>
 
 const sync = () => {
   const bundle = {};
-  for (const key of CONTENT_KEYS) {
-    bundle[key] = readJson(key);
+  for (const key of SINGLE_FILES) {
+    bundle[key] = readSingle(key);
   }
+
+  // Folder collections
+  const storyItems = readFolder('stories').sort((a, b) => (a.order ?? 999) - (b.order ?? 999));
+  const postItems = readFolder('posts').sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const customItems = readFolder('custom-sections').sort((a, b) => (a.order ?? 999) - (b.order ?? 999));
+
+  bundle.stories = {
+    ...(bundle.pages?.storiesPage || {}),
+    items: storyItems
+  };
+  bundle.journal = { posts: postItems };
+  bundle.customSections = { items: customItems };
+
+  // Write runtime-fetchable folder bundles for hot CMS sync
+  fs.writeFileSync(path.join(CONTENT_DIR, 'stories-bundle.json'), JSON.stringify(bundle.stories, null, 2) + '\n');
+  fs.writeFileSync(path.join(CONTENT_DIR, 'posts-bundle.json'), JSON.stringify(bundle.journal, null, 2) + '\n');
+  fs.writeFileSync(path.join(CONTENT_DIR, 'custom-sections-bundle.json'), JSON.stringify(bundle.customSections, null, 2) + '\n');
 
   const missingAssets = validateAssets(bundle);
   if (missingAssets.length) {
@@ -101,13 +128,14 @@ const sync = () => {
   fs.mkdirSync(path.dirname(GENERATED_PATH), { recursive: true });
   fs.writeFileSync(GENERATED_PATH, JSON.stringify(bundle, null, 2) + '\n');
 
-  const { site, about, hero, journal, press } = bundle;
+  const { site, about, hero, journal, press, stories, pages } = bundle;
   const ogImageUrl = toAbsoluteUrl(site.ogImage || hero.image);
   const portraitUrl = toAbsoluteUrl(site.portraitImage || about.portrait);
   const dvidsStat = (hero.stats || []).find((s) => /dvids/i.test(s.label))?.value || '483';
   const publishedPosts = (journal.posts || []).filter((p) => p.published !== false);
+  const publishedStories = (stories.items || []).filter((s) => s.published !== false && !s.hidden);
 
-  // Sync JSON-LD + meta tags in public/index.html
+  // Sync SEO + JSON-LD in public/index.html
   const indexPath = path.join(PUBLIC_DIR, 'index.html');
   if (fs.existsSync(indexPath)) {
     const ldGraph = {
@@ -211,7 +239,7 @@ const sync = () => {
     .map(
       (p) => `    <item>
       <title>${escapeXml(p.title)}</title>
-      <link>${BASE_URL}/#field-notes</link>
+      <link>${BASE_URL}/notes/${escapeXml(p.slug)}</link>
       <guid isPermaLink="false">${escapeXml(p.slug)}</guid>
       <pubDate>${new Date(p.date || Date.now()).toUTCString()}</pubDate>
       <description>${escapeXml(p.dek || '')}</description>
@@ -247,7 +275,7 @@ ${rssItems}
         authors: [{ name: `${site.rank} ${site.owner}`, url: `${BASE_URL}/` }],
         items: publishedPosts.map((p) => ({
           id: p.slug,
-          url: `${BASE_URL}/#field-notes`,
+          url: `${BASE_URL}/notes/${p.slug}`,
           title: p.title,
           summary: p.dek,
           date_published: p.date,
@@ -258,6 +286,26 @@ ${rssItems}
       null,
       2
     ) + '\n'
+  );
+
+  // Sync sitemap.xml across all layered routes
+  const sitemapUrls = [
+    `${BASE_URL}/`,
+    ...(pages?.navItems || [])
+      .filter((n) => !n.hidden && n.path !== '/')
+      .map((n) => `${BASE_URL}${n.path}`),
+    ...publishedStories.map((s) => `${BASE_URL}/stories/${s.slug}`),
+    ...publishedPosts.map((p) => `${BASE_URL}/notes/${p.slug}`),
+    ...customItems.filter((c) => c.published && c.placement === 'page').map((c) => `${BASE_URL}/p/${c.slug}`)
+  ];
+
+  fs.writeFileSync(
+    path.join(PUBLIC_DIR, 'sitemap.xml'),
+    `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapUrls.map((u) => `  <url><loc>${escapeXml(u)}</loc></url>`).join('\n')}
+</urlset>
+`
   );
 
   // Sync llms.txt
@@ -277,7 +325,9 @@ ${rssItems}
 `
   );
 
-  console.log(`[sync-content] Synced ${CONTENT_KEYS.length} content modules, SEO metadata, RSS/JSON feeds, and verified all local assets.`);
+  console.log(
+    `[sync-content] Synced ${SINGLE_FILES.length} settings files, ${storyItems.length} stories/off-duty projects, ${postItems.length} blog posts, ${customItems.length} custom sections, SEO, sitemap, and feeds.`
+  );
 };
 
 sync();

@@ -1,5 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import {
+  ArrowRight,
   ArrowUpRight,
   Calendar,
   Camera,
@@ -60,9 +62,9 @@ const ArchiveCardContent = ({ p, idx }) => (
   </>
 );
 
-const PortfolioGallery = () => {
-  const { work, sectionMeta } = useContent();
-  const num = sectionMeta?.work?.number || "01";
+const PortfolioGallery = ({ featuredOnly = false }) => {
+  const { work } = useContent();
+  const num = "01";
   const allProjects = useMemo(() => work?.projects || [], [work?.projects]);
   const categories = useMemo(() => work?.categories || ["All"], [work?.categories]);
 
@@ -268,8 +270,23 @@ const PortfolioGallery = () => {
           </div>
         )}
 
-        {/* Archive filter bar */}
-        <div className="flex items-center gap-4 mb-8 reveal">
+        {/* Archive filter bar & carousel (full archive page) */}
+        {featuredOnly ? (
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2 reveal">
+            <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">
+              SHOWING {featured.length} FEATURED FRAMES · {allProjects.length} TOTAL IN ARCHIVE
+            </div>
+            <Link
+              to="/work"
+              onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+              className="inline-flex items-center gap-3 font-display tracking-[0.22em] text-sm text-[#0a0a0a] bg-[#c9a961] hover:bg-[#d8b86b] px-6 h-11 w-fit"
+            >
+              EXPLORE FULL ARCHIVE ({allProjects.length}) <ArrowRight size={15} />
+            </Link>
+          </div>
+        ) : (
+          <>
+            <div className="flex items-center gap-4 mb-8 reveal">
           <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961] hidden sm:inline">
             FULL ARCHIVE
           </span>
@@ -399,6 +416,8 @@ const PortfolioGallery = () => {
             </div>
           )}
         </div>
+          </>
+        )}
       </div>
 
       <LightboxModal

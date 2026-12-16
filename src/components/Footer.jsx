@@ -1,11 +1,9 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { useContent } from "../data/ContentProvider";
 
 const Footer = () => {
   const { site, nav } = useContent();
-  const quickNav = nav.filter((n) =>
-    ["work", "about", "capabilities", "volunteer", "experience", "contact"].includes(n.id)
-  );
 
   return (
     <footer className="bg-[#080808] border-t border-white/5">
@@ -20,19 +18,29 @@ const Footer = () => {
 
           <div className="lg:col-span-2">
             <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#5a5446] mb-3">
-              NAV
+              LAYERS
             </div>
             <ul className="space-y-2 text-sm">
-              {quickNav.map((item) => (
+              {nav.map((item) => (
                 <li key={item.id}>
-                  <a
-                    href={`#${item.id}`}
+                  <Link
+                    to={item.path}
+                    onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
                     className="text-[#bdb6a5] hover:text-[#c9a961] link-underline"
                   >
                     {item.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/contact"
+                  onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+                  className="text-[#bdb6a5] hover:text-[#c9a961] link-underline"
+                >
+                  Contact
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -96,7 +104,6 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Right padding clears the fixed back-to-top button */}
         <div className="mt-14 pt-6 border-t border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pr-16 font-mono-x text-[10px] tracking-[0.3em] text-[#5a5446]">
           <div>
             © {new Date().getFullYear()} {String(site.brand || "WARRIOR’S LENS").toUpperCase()} •{" "}

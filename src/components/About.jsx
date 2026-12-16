@@ -4,8 +4,8 @@ import { useContent } from "../data/ContentProvider";
 import { media } from "../data/content";
 
 const About = () => {
-  const { about, site, sectionMeta } = useContent();
-  const num = sectionMeta?.about?.number || "03";
+  const { about, site } = useContent();
+  const num = "01";
   const lineage = about.lineage || [];
 
   return (

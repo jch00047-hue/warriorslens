@@ -1,14 +1,25 @@
 {
-  "eyebrow": "Field Stories",
+  "eyebrow": "Field Stories & Off-Duty",
   "kicker": "PORTFOLIO COLLECTIONS — WARRIOR’S LENS",
-  "title": "Seven collections, one mission set.",
-  "intro": "Editorial field stories — community work, deployed graphic design, infantry leadership portraiture, coalition training, and patrol life. Each collection opens to the full essay and gallery from the field.",
-  "stories": [
+  "title": "Collections & off-duty work.",
+  "intro": "Editorial field collections from deployments and coalition training, alongside off-duty sports documentary work (LA Chargers 2021) and community projects (Pershing Hill Elementary).",
+  "items": [
     {
+      "_file": "leadership-in-focus.json",
       "slug": "leadership-in-focus",
       "title": "Leadership in Focus: Capturing the Essence of The Platoon Sergeant",
+      "subtitle": "",
+      "group": "field-story",
+      "order": 1,
+      "published": true,
+      "featuredOnHome": false,
+      "eyebrow": "FIELD STORY",
+      "date": "",
+      "location": "",
+      "role": "",
       "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/leadership-in-focus-capturing-the-essence-of-the-platoon-sergeant",
       "lead": "/warriorslens/assets/wix-archive/wix-39b16ccf29a844f18c89bb068246b2ae.jpg",
+      "meta": [],
       "paragraphs": [
         "Description:",
         "Throughout my deployment, one figure stood out amidst the chaos and challenges: The Platoon Sergeant. His presence, demeanor, and overall gravitas inspired me to turn my lens towards him, showcasing his effortless decision-making and the gravity of his leadership role within the platoon.",
@@ -29,13 +40,25 @@
         "/warriorslens/assets/wix-archive/wix-40fa4d6efa5d491f9a146a2c65df8b78.jpg",
         "/warriorslens/assets/wix-archive/wix-e3850b3ff46045bda5fb835bf1b4eba1.jpg"
       ],
-      "hidden": false
+      "quote": "",
+      "quoteAttribution": ""
     },
     {
+      "_file": "deployed-designs.json",
       "slug": "deployed-designs",
       "title": "Deployed Designs: A Portfolio Showcase of Graphic Artistry and Unit Logos",
+      "subtitle": "",
+      "group": "field-story",
+      "order": 2,
+      "published": true,
+      "featuredOnHome": false,
+      "eyebrow": "FIELD STORY",
+      "date": "",
+      "location": "",
+      "role": "",
       "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/deployed-designs-a-portfolio-showcase-of-graphic-artistry-and-unit-logos",
       "lead": "/warriorslens/assets/wix-archive/wix-8c6b20dc22814a63a5f9b42ab454f143.jpg",
+      "meta": [],
       "paragraphs": [
         "Amidst the challenges of deployment, my passion for graphic design became a source of solace and creativity. From makeshift workstations in the field to late-night sessions in the barracks, I poured my energy into crafting designs that reflected the unique experiences and emotions of military life.",
         "One of the most enjoyable aspects of my time was creating logos for the various units I had the privilege to work with. From small platoon camaraderie logos to full regimental emblems for patches to be proudly worn, each design was infused with the spirit and identity of the unit it represented.",
@@ -54,13 +77,25 @@
         "/warriorslens/assets/wix-archive/wix-87c5940a77d54006a8a48ea8ae176e88.jpg",
         "/warriorslens/assets/wix-archive/wix-3413648e57ab4e05963081c4aef41184.png"
       ],
-      "hidden": false
+      "quote": "",
+      "quoteAttribution": ""
     },
     {
+      "_file": "frontline-portraits.json",
       "slug": "frontline-portraits",
       "title": "Frontline Portraits",
+      "subtitle": "",
+      "group": "field-story",
+      "order": 3,
+      "published": true,
+      "featuredOnHome": false,
+      "eyebrow": "FIELD STORY",
+      "date": "",
+      "location": "",
+      "role": "",
       "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/frontline-portraits",
       "lead": "/warriorslens/assets/wix-archive/wix-23e4b7ee9eed49cf97b72affab0907a2.jpg",
+      "meta": [],
       "paragraphs": [
         "Frontline Portraits is a recent project that aims to showcase the raw and emotional side of military deployments, offering a unique perspective on the lives of soldiers in the field through captivating and moving photography. Deployments can be tough, pushing soldiers to their limits both physically and emotionally. However, amidst the challenges, there's a special opportunity to capture something profound through photography. Each portrait taken during deployment represents a moment of respite from the demands of duty, revealing a glimpse of the individuals behind the uniforms. It's an exhilarating experience to witness soldiers briefly stepping away from their roles, allowing their humanity to shine through. These images aren't just snapshots; they're snapshots of camaraderie, strength, and the shared experience of serving together. I firmly believe that every person has empathy and compassion within them, even in the toughest environments. Despite the need to prioritize safety and follow strict protocols, these portraits remind us of our ability to connect and understand one another. Through my camera lens, I aim to capture not only the physical appearance of my comrades but also the essence of who they are. These photos are a tribute to their sacrifices and a celebration of their humanity, fostering a sense of unity that transcends the challenges of deployment. In essence, these collections of portraits are windows into the shared experiences, emotions, and bonds formed during deployment. They're a reminder of the resilience, courage, and compassion that define us as individuals and as part of a larger community."
       ],
@@ -93,13 +128,25 @@
         "/warriorslens/assets/wix-archive/wix-be06d8c122da4c3c8224ec16d5c9f236.jpg",
         "/warriorslens/assets/wix-archive/wix-57718cee405843518ec4cc2b47717579.jpg"
       ],
-      "hidden": false
+      "quote": "",
+      "quoteAttribution": ""
     },
     {
+      "_file": "norwegian-combat.json",
       "slug": "norwegian-combat",
       "title": "Norwegian Combat",
+      "subtitle": "",
+      "group": "field-story",
+      "order": 4,
+      "published": true,
+      "featuredOnHome": false,
+      "eyebrow": "FIELD STORY",
+      "date": "",
+      "location": "",
+      "role": "",
       "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/norwegian-combat",
       "lead": "/warriorslens/assets/wix-archive/wix-fff002ede9ec4f1289aad8ae83712771.jpg",
+      "meta": [],
       "paragraphs": [
         "Norway has been a committed member of the coalition forces in Iraq, contributing to efforts aimed at stabilizing the region and countering threats posed by terrorist organizations such as ISIS. The Norwegian contribution includes military support, humanitarian assistance, and capacity-building initiatives. Norwegian troops have been involved in training Iraqi security forces, providing advisory support, and participating in multinational operations to combat terrorism and promote peace and security in Iraq. Additionally, Norway has provided financial aid and humanitarian assistance to support the Iraqi people and facilitate reconstruction efforts in areas affected by conflict. Norway's commitment to the coalition underscores its dedication to global security and its willingness to contribute to international efforts to address shared challenges in the Middle East."
       ],
@@ -128,13 +175,25 @@
         "/warriorslens/assets/wix-archive/wix-1b8b8ddb230c428aa7e7907ff767f57b.jpg",
         "/warriorslens/assets/wix-archive/wix-537dd1a575014a7b90b4ec1092588729.jpg"
       ],
-      "hidden": false
+      "quote": "",
+      "quoteAttribution": ""
     },
     {
+      "_file": "combined-training.json",
       "slug": "combined-training",
       "title": "Combined Training",
+      "subtitle": "",
+      "group": "field-story",
+      "order": 5,
+      "published": true,
+      "featuredOnHome": false,
+      "eyebrow": "FIELD STORY",
+      "date": "",
+      "location": "",
+      "role": "",
       "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/combined-training",
       "lead": "/warriorslens/assets/wix-archive/wix-9357d09500764b699c5f1ec7668aaf0a.jpg",
+      "meta": [],
       "paragraphs": [
         "The combined training between Norwegian and US soldiers offers numerous benefits, fostering collaboration, interoperability, and mutual understanding between the two military forces. Through joint exercises, soldiers from both nations have the opportunity to exchange tactics, techniques, and best practices, enhancing their overall readiness and effectiveness in multinational operations. Additionally, training alongside Norwegian counterparts exposes US soldiers to different terrain, climates, and operational environments, broadening their skillset and adaptability. This cross-cultural interaction promotes camaraderie, builds trust, and strengthens the strategic partnership between Norway and the United States, ultimately contributing to increased security and stability in the region."
       ],
@@ -152,13 +211,25 @@
         "/warriorslens/assets/wix-archive/wix-e048dcbdeb0a471dbb6bfd3256e080ea.jpg",
         "/warriorslens/assets/wix-archive/wix-305ec2dca3744b2fa4d7c30c45b65916.jpg"
       ],
-      "hidden": false
+      "quote": "",
+      "quoteAttribution": ""
     },
     {
+      "_file": "observation-post.json",
       "slug": "observation-post",
       "title": "Observation Post",
+      "subtitle": "",
+      "group": "field-story",
+      "order": 6,
+      "published": true,
+      "featuredOnHome": false,
+      "eyebrow": "FIELD STORY",
+      "date": "",
+      "location": "",
+      "role": "",
       "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/observation-post",
       "lead": "/warriorslens/assets/wix-archive/wix-49e67506e7eb4e4ca44fa90cdbc2fe23.jpg",
+      "meta": [],
       "paragraphs": [
         "Observation posts serve as critical vantage points for military units, providing continuous surveillance and early warning capabilities. Soldiers stationed at these positions maintain constant vigilance, monitoring enemy movements and terrain features to support tactical decision-making.",
         "The strategic placement of observation posts allows units to maintain situational awareness across their area of operations. From these elevated positions, soldiers can identify potential threats, track patterns of life, and relay real-time intelligence to command elements.",
@@ -173,13 +244,25 @@
         "/warriorslens/assets/wix-archive/wix-1a5524640c1446d5adc5c2890b6d79a5.jpg",
         "/warriorslens/assets/wix-archive/wix-ddb4d9c6377f45ff84eed35f1adc39e6.jpg"
       ],
-      "hidden": false
+      "quote": "",
+      "quoteAttribution": ""
     },
     {
+      "_file": "on-patrol.json",
       "slug": "on-patrol",
       "title": "On Patrol",
+      "subtitle": "",
+      "group": "field-story",
+      "order": 7,
+      "published": true,
+      "featuredOnHome": false,
+      "eyebrow": "FIELD STORY",
+      "date": "",
+      "location": "",
+      "role": "",
       "url": "https://jch00047.wixsite.com/warriorslens/portfolio-collections/my-portfolio/project-title-6",
       "lead": "/warriorslens/assets/wix-archive/wix-a559c233d3014acdb71f2a34e25b0100.jpg",
+      "meta": [],
       "paragraphs": [
         "Army foot patrols play a crucial role in military operations, providing a versatile and effective means of reconnaissance, surveillance, and engagement. These patrols are typically conducted by small teams of soldiers on foot, allowing for stealthy movement and access to terrain inaccessible by vehicles.",
         "One of the primary objectives of foot patrols is to gather intelligence about enemy movements, activities, and terrain features. Soldiers on foot have the advantage of being able to observe their surroundings closely, detect signs of enemy presence, and gather valuable information to inform tactical decision-making.",
@@ -192,16 +275,45 @@
         "/warriorslens/assets/wix-archive/wix-6090aae761ab43338faee85787f8803e.jpg",
         "/warriorslens/assets/wix-archive/wix-7191da6da9a5481b978431f6bf4f137a.jpg"
       ],
-      "hidden": false
+      "quote": "",
+      "quoteAttribution": ""
     },
     {
+      "_file": "chargers-2021-season-opener.json",
       "slug": "chargers-2021-season-opener",
-      "title": "LA Chargers 2021: Game Day Through My Lens",
+      "title": "LA Chargers 2021",
+      "subtitle": "Personal Photography • FedExField, Landover, MD",
+      "group": "off-duty",
+      "order": 10,
+      "published": true,
+      "featuredOnHome": true,
+      "eyebrow": "OFF-DUTY • SPORTS DOCUMENTARY",
+      "date": "September 2021",
+      "location": "FedExField, Landover, MD",
+      "role": "Photographer",
       "url": "",
       "lead": "/warriorslens/assets/chargers-2021/DSC_0414.jpg",
+      "meta": [
+        {
+          "k": "PROJECT TYPE",
+          "v": "Personal Photography / Sports Documentary"
+        },
+        {
+          "k": "DATE",
+          "v": "September 2021"
+        },
+        {
+          "k": "LOCATION",
+          "v": "FedExField, Landover, MD"
+        },
+        {
+          "k": "FRAMES",
+          "v": "17 Curated"
+        }
+      ],
       "paragraphs": [
-        "September 2021 — FedExField, Landover, Maryland. I photographed the Chargers season opener against Washington, documenting the atmosphere, fan energy, and key moments from the game.",
-        "This gallery captures the pace and emotion of NFL game day while keeping the same visual tone and storytelling style used throughout the rest of the portfolio."
+        "September 2021 — FedExField, Landover, Maryland. I photographed the Los Angeles Chargers season opener against Washington, documenting the sideline atmosphere, fan energy, and key moments from the game.",
+        "This gallery captures the pace and emotion of NFL game day while keeping the same editorial discipline and storytelling approach used across the military portfolio."
       ],
       "images": [
         "/warriorslens/assets/chargers-2021/DSC_0414.jpg",
@@ -222,7 +334,134 @@
         "/warriorslens/assets/chargers-2021/DSC_0964.jpg",
         "/warriorslens/assets/chargers-2021/DSC_0998.jpg"
       ],
-      "hidden": true
+      "quote": "",
+      "quoteAttribution": ""
+    },
+    {
+      "_file": "creating-smiles-pershing-hill.json",
+      "slug": "creating-smiles-pershing-hill",
+      "title": "Creating Smiles",
+      "subtitle": "Pershing Hill Elementary — Pro Bono Community Project",
+      "group": "off-duty",
+      "order": 11,
+      "published": true,
+      "featuredOnHome": true,
+      "eyebrow": "PRO BONO • PARENT VOLUNTEER",
+      "date": "2024",
+      "location": "Fort Meade, MD",
+      "role": "Parent Volunteer Photographer",
+      "url": "",
+      "lead": "/warriorslens/assets/wix-archive/wix-466cca52283749759aef07007936b0bd.jpg",
+      "meta": [
+        {
+          "k": "PROJECT TYPE",
+          "v": "Volunteer / School Interior Rebeautification"
+        },
+        {
+          "k": "DATE",
+          "v": "Aug — Sep 2025"
+        },
+        {
+          "k": "LOCATION",
+          "v": "Fort George G. Meade, MD"
+        },
+        {
+          "k": "ROLE",
+          "v": "Parent Volunteer Photographer"
+        }
+      ],
+      "paragraphs": [
+        "As a dedicated parent volunteer, I support Pershing Hill Elementary by documenting major school ceremonies and events. This was a special initiative to bring fresh, vibrant visuals to the school’s interior — working directly with the principal over two days to photograph and edit images that replaced outdated posters and rebeautified the school’s halls.",
+        "All children featured were photographed with the explicit consent of their parents. The goal was to capture genuine smiles and cement those happy memories into the very halls they walk every day."
+      ],
+      "images": [
+        "/warriorslens/assets/pershing/F64A1072.jpg",
+        "/warriorslens/assets/pershing/F64A1079.jpg",
+        "/warriorslens/assets/pershing/F64A1080.jpg",
+        "/warriorslens/assets/pershing/F64A1101.jpg",
+        "/warriorslens/assets/pershing/F64A1104.jpg",
+        "/warriorslens/assets/pershing/F64A1113.jpg",
+        "/warriorslens/assets/pershing/F64A1117.jpg",
+        "/warriorslens/assets/pershing/F64A1133.jpg",
+        "/warriorslens/assets/pershing/F64A1139.jpg",
+        "/warriorslens/assets/pershing/F64A1141.jpg",
+        "/warriorslens/assets/pershing/F64A1146.jpg",
+        "/warriorslens/assets/pershing/F64A1160.jpg",
+        "/warriorslens/assets/pershing/F64A1180.jpg",
+        "/warriorslens/assets/pershing/F64A1185.jpg",
+        "/warriorslens/assets/pershing/F64A1189.jpg",
+        "/warriorslens/assets/pershing/F64A1190.jpg",
+        "/warriorslens/assets/pershing/F64A1207.jpg",
+        "/warriorslens/assets/pershing/F64A1214.jpg",
+        "/warriorslens/assets/pershing/F64A1220.jpg",
+        "/warriorslens/assets/pershing/F64A1225.jpg",
+        "/warriorslens/assets/pershing/F64A1226.jpg",
+        "/warriorslens/assets/pershing/F64A1230.jpg",
+        "/warriorslens/assets/pershing/F64A1471_1.jpg",
+        "/warriorslens/assets/pershing/F64A1472_1.jpg",
+        "/warriorslens/assets/pershing/F64A1473_1.jpg",
+        "/warriorslens/assets/pershing/F64A1474_1.jpg",
+        "/warriorslens/assets/pershing/F64A1476_1.jpg",
+        "/warriorslens/assets/pershing/F64A1478_1.jpg",
+        "/warriorslens/assets/pershing/F64A1479_1.jpg",
+        "/warriorslens/assets/pershing/F64A1482_1.jpg",
+        "/warriorslens/assets/pershing/F64A1483_1.jpg",
+        "/warriorslens/assets/pershing/F64A1485.jpg",
+        "/warriorslens/assets/pershing/F64A1491_2.jpg",
+        "/warriorslens/assets/pershing/F64A2303.jpg",
+        "/warriorslens/assets/wix-archive/wix-b241861028274ac193775a9481a9f544.jpg",
+        "/warriorslens/assets/wix-archive/wix-9dd5671d4a7b49bcb1244d060f74b429.jpg",
+        "/warriorslens/assets/wix-archive/wix-7c196c6008554e6e858469099607a7e6.jpg",
+        "/warriorslens/assets/wix-archive/wix-61a8216861af4b83914ff27fbb392b83.jpg",
+        "/warriorslens/assets/wix-archive/wix-c7342bfe404f488a9a5269235e59c4de.jpg",
+        "/warriorslens/assets/wix-archive/wix-622deb46f2b2428287c4583ebf7ab10d.jpg",
+        "/warriorslens/assets/wix-archive/wix-d94b1b9fcdec4e30a41d0c10063011b3.jpg",
+        "/warriorslens/assets/wix-archive/wix-4849984c6173427fbb5215e74a2b66b1.jpg",
+        "/warriorslens/assets/wix-archive/wix-376d5ce174d24f379c189700af1727ca.jpg",
+        "/warriorslens/assets/wix-archive/wix-ad178b1ac4c543cc93130d66a63f1675.jpg",
+        "/warriorslens/assets/wix-archive/wix-ac75c99264f2414e84ee4dc1bbe22b0b.jpg",
+        "/warriorslens/assets/wix-archive/wix-977e00c8b64644c5a4d450ca8c0ebd07.jpg",
+        "/warriorslens/assets/wix-archive/wix-73319456d3354dc19bd0df786daa4999.jpg",
+        "/warriorslens/assets/wix-archive/wix-1be49e346d6c4527907a1ecc73668a4f.jpg",
+        "/warriorslens/assets/wix-archive/wix-3cddd0b4244d4abc8a2db5dcab85e815.jpg",
+        "/warriorslens/assets/wix-archive/wix-5703b046a9ec42afb564cff57fb53c98.jpg",
+        "/warriorslens/assets/wix-archive/wix-20f29d6ba61340a384d5ce5c20bcce64.jpg",
+        "/warriorslens/assets/wix-archive/wix-a4f973beba5d49368bf1c9d4f367efba.jpg",
+        "/warriorslens/assets/wix-archive/wix-9ece6a7988ec44c9a86c613c7704c9fa.jpg",
+        "/warriorslens/assets/wix-archive/wix-9f74d03373f34cf9a3e7caa026704345.jpg",
+        "/warriorslens/assets/wix-archive/wix-3c210efb0a424187be9e9503ac627df5.jpg",
+        "/warriorslens/assets/wix-archive/wix-cc4fb09591e7420b9e3681f17697b35e.jpg",
+        "/warriorslens/assets/wix-archive/wix-e8082ee61c3245c09bb9ad515a68ef0c.jpg",
+        "/warriorslens/assets/wix-archive/wix-331f336e6ac54289af68dd5823d18dc1.jpg",
+        "/warriorslens/assets/wix-archive/wix-924fd905b18c44da95424f49d7232ba9.jpg",
+        "/warriorslens/assets/wix-archive/wix-0d7ccaf5a49e4e26b01ea7beb8a4a0f8.jpg",
+        "/warriorslens/assets/wix-archive/wix-748616eccd2547a8abb7670c339d8934.jpg",
+        "/warriorslens/assets/wix-archive/wix-7283ea068ea346cda8e096624ff3d2f8.jpg",
+        "/warriorslens/assets/wix-archive/wix-de1fa1c55ad5487abf9936730c5b758c.jpg",
+        "/warriorslens/assets/wix-archive/wix-81dc5b2b96c44185b44228706bfb2aba.jpg",
+        "/warriorslens/assets/wix-archive/wix-51e169ce0e1b4c21abc2d70e4791be73.jpg",
+        "/warriorslens/assets/wix-archive/wix-3d2ec7c9a489485fae5ffd351d7e352c.jpg",
+        "/warriorslens/assets/wix-archive/wix-64c7924c685947a1b3b65db5f6c4436a.jpg",
+        "/warriorslens/assets/wix-archive/wix-353093303ca8455699c91e8ac293f605.jpg",
+        "/warriorslens/assets/wix-archive/wix-7d9f807e842444e9aa54ffaca3ee7d15.jpg",
+        "/warriorslens/assets/wix-archive/wix-be86cbf3850245fc9615148b1213ff02.jpg",
+        "/warriorslens/assets/wix-archive/wix-ca961d14baef40c28e31515a276955d8.jpg",
+        "/warriorslens/assets/wix-archive/wix-191168b98edf46ab884a8b7f1ac9b6ff.jpg",
+        "/warriorslens/assets/wix-archive/wix-e5199c9287cf40a19bd4e669965c2b03.jpg",
+        "/warriorslens/assets/wix-archive/wix-fbfd5e67bbd14f20bbe3f8fdc87b981a.jpg",
+        "/warriorslens/assets/wix-archive/wix-e0d0eb6ed0ae480da64e090374952ce6.jpg",
+        "/warriorslens/assets/wix-archive/wix-838b6eaeb36e4e7fb67f6f6bca2beea9.jpg",
+        "/warriorslens/assets/wix-archive/wix-9900b1a571304b4c8d7d2d507008e30f.jpg",
+        "/warriorslens/assets/wix-archive/wix-abc89d7a661243fe82c8e7452e0897c5.jpg",
+        "/warriorslens/assets/wix-archive/wix-7e726ea06ab8493c90d4609803295152.jpg",
+        "/warriorslens/assets/wix-archive/wix-e9986eeb0e5f4efeb4e5904d7143ab98.jpg",
+        "/warriorslens/assets/wix-archive/wix-a02116b5f19347dc84cceb345eb1f921.jpg",
+        "/warriorslens/assets/wix-archive/wix-e18f268c519346329f13403ab3621b94.jpg",
+        "/warriorslens/assets/wix-archive/wix-af4edf02d4c64b95a63a95ed5743a2fb.jpg",
+        "/warriorslens/assets/wix-archive/wix-466cca52283749759aef07007936b0bd.jpg"
+      ],
+      "quote": "The same eye that documents a coalition mission belongs in the hallway of an elementary school.",
+      "quoteAttribution": "SSG J. C. HERNANDEZ"
     }
   ]
 }

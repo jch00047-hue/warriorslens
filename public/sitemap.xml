@@ -1,17 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jch00047-hue.github.io/warriorslens/</loc><lastmod>2026-04-30</lastmod><priority>1.0</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#work</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#about</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#stories</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#capabilities</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#volunteer</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#experience</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#map</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#coursework</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#insights</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#field-notes</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#press</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/#contact</loc><lastmod>2026-04-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://jch00047-hue.github.io/warriorslens/posts/trading-steel-for-carbon-mirrorless-transition.html</loc><lastmod>2026-04-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/work</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/service</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/press</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/imc</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/notes</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/leadership-in-focus</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/deployed-designs</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/frontline-portraits</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/norwegian-combat</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/combined-training</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/observation-post</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/on-patrol</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/chargers-2021-season-opener</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/stories/creating-smiles-pershing-hill</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/notes/trading-steel-for-carbon-mirrorless-transition</loc></url>
+  <url><loc>https://jch00047-hue.github.io/warriorslens/notes/beyond-the-frontlines</loc></url>
 </urlset>

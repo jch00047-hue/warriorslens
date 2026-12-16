@@ -5,8 +5,8 @@ import { useContent } from "../data/ContentProvider";
 const ICONS = [Target, Briefcase, Film];
 
 const Insights = () => {
-  const { insights, sectionMeta } = useContent();
-  const num = sectionMeta?.insights?.number || "08";
+  const { insights } = useContent();
+  const num = "01";
   const campaigns = insights?.campaigns || [];
   const advantage = insights?.advantage;
 

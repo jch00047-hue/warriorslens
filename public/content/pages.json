@@ -1,0 +1,68 @@
+{
+  "navItems": [
+    {
+      "id": "home",
+      "path": "/",
+      "label": "Home",
+      "showInNav": true,
+      "hidden": false
+    },
+    {
+      "id": "work",
+      "path": "/work",
+      "label": "Work",
+      "showInNav": true,
+      "hidden": false
+    },
+    {
+      "id": "stories",
+      "path": "/stories",
+      "label": "Stories",
+      "showInNav": true,
+      "hidden": false
+    },
+    {
+      "id": "service",
+      "path": "/service",
+      "label": "Service",
+      "showInNav": true,
+      "hidden": false
+    },
+    {
+      "id": "press",
+      "path": "/press",
+      "label": "Press",
+      "showInNav": true,
+      "hidden": false
+    },
+    {
+      "id": "imc",
+      "path": "/imc",
+      "label": "IMC",
+      "showInNav": true,
+      "hidden": false
+    },
+    {
+      "id": "notes",
+      "path": "/notes",
+      "label": "Blog",
+      "showInNav": true,
+      "hidden": false
+    }
+  ],
+  "homeBlocks": {
+    "showHero": true,
+    "showMarquee": true,
+    "showAbout": true,
+    "showFeaturedWork": true,
+    "showLayerDirectory": true,
+    "showOffDutySpotlight": true,
+    "showContact": true
+  },
+  "storiesPage": {
+    "eyebrow": "Field Stories & Off-Duty",
+    "kicker": "PORTFOLIO COLLECTIONS — WARRIOR’S LENS",
+    "title": "Collections & off-duty work.",
+    "intro": "Editorial field collections from deployments and coalition training, alongside off-duty sports documentary work (LA Chargers 2021) and community projects (Pershing Hill Elementary)."
+  }
+}

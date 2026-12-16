@@ -2,9 +2,9 @@ import React from "react";
 import { useContent } from "../data/ContentProvider";
 import CollapsibleSection from "./common/CollapsibleSection";
 
-const Experience = () => {
-  const { experience, sectionMeta } = useContent();
-  const num = sectionMeta?.experience?.number || "06";
+const Experience = ({ defaultOpen = false }) => {
+  const { experience } = useContent();
+  const num = "02";
   const entries = experience?.entries || [];
 
   const preview = (
@@ -35,6 +35,7 @@ const Experience = () => {
     <CollapsibleSection
       targetId="experience"
       eyebrow={`${num} / Deployment Record`}
+      defaultOpen={defaultOpen}
       title="Service history."
       subtitle="Thirteen years across military police, multimedia, and public affairs — from Fort Polk patrols to Combat Camera Team Lead and brigade Public Affairs."
       meta={`${entries.length} postings`}

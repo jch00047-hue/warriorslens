@@ -4,8 +4,8 @@ import { useContent } from "../data/ContentProvider";
 import { media, paragraphsOf, PUBLIC_ROOT } from "../data/content";
 
 const Journal = () => {
-  const { journal, site, sectionMeta } = useContent();
-  const num = sectionMeta?.["field-notes"]?.number || "09";
+  const { journal, site } = useContent();
+  const num = "01";
   const posts = journal?.posts || [];
 
   const [openSlug, setOpenSlug] = useState(null);

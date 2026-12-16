@@ -3,15 +3,16 @@ import { ArrowRight } from "lucide-react";
 import { useContent } from "../data/ContentProvider";
 import CollapsibleSection from "./common/CollapsibleSection";
 
-const Capabilities = () => {
-  const { capabilities, sectionMeta } = useContent();
-  const num = sectionMeta?.capabilities?.number || "04";
+const Capabilities = ({ defaultOpen = false }) => {
+  const { capabilities } = useContent();
+  const num = "02";
   const items = capabilities?.items || [];
 
   return (
     <CollapsibleSection
       targetId="capabilities"
       eyebrow={`${num} / Capabilities`}
+      defaultOpen={defaultOpen}
       title="Visual support, end-to-end."
       subtitle="Photo, video, graphics — shaped by an Integrated Marketing Communications framework so every deliverable aligns with theater themes and command messaging."
       meta={`${items.length} services`}

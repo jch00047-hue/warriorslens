@@ -5,8 +5,7 @@ backend:
   auth_methods:
     - token
 
-# Images uploaded in the editor are committed to public/uploads and referenced
-# as /warriorslens/uploads/<file> on the built site.
+# Uploaded images are saved to public/uploads and automatically resolved on dev & GitHub Pages.
 media_folder: "public/uploads"
 public_folder: "/warriorslens/uploads"
 
@@ -17,13 +16,134 @@ logo_url: "/warriorslens/assets/wl-logo.svg"
 publish_mode: simple
 
 collections:
-  - name: site
-    label: "1 · Identity & homestation"
+  # ───────────────────────────────────────────────────────────────────────────
+  # MODULAR FOLDER COLLECTIONS (+ New button for easy adding / taking down)
+  # ───────────────────────────────────────────────────────────────────────────
+  - name: stories
+    label: "1 · Stories & Off-Duty"
+    label_singular: "Story / Project"
+    folder: "public/content/stories"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} [{{group}}] — {{published}}"
+    sortable_fields: ["order", "title", "group"]
+    fields:
+      - { name: published, label: "Visible on site (uncheck to take down)", widget: boolean, default: true }
+      - name: group
+        label: "Category / Layer"
+        widget: select
+        default: "off-duty"
+        options:
+          - { label: "Field Story (Deployment / Military)", value: "field-story" }
+          - { label: "Off-Duty / Community (Chargers, Pershing Hill, etc.)", value: "off-duty" }
+      - { name: featuredOnHome, label: "Show spotlight card on Home page", widget: boolean, required: false, default: false }
+      - { name: order, label: "Display order (1 = first)", widget: number, value_type: int, default: 10 }
+      - { name: slug, label: "URL Slug (e.g. chargers-2021-season-opener)", widget: string }
+      - { name: title, label: "Title", widget: string }
+      - { name: subtitle, label: "Subtitle / Location", widget: string, required: false }
+      - { name: eyebrow, label: "Eyebrow tag", widget: string, required: false, default: "OFF-DUTY • PHOTOGRAPHY" }
+      - { name: date, label: "Date / Year", widget: string, required: false }
+      - { name: location, label: "Location", widget: string, required: false }
+      - { name: role, label: "Role", widget: string, required: false }
+      - { name: url, label: "External link (optional)", widget: string, required: false }
+      - { name: lead, label: "Cover image", widget: image }
+      - name: meta
+        label: "Quick facts strip (optional)"
+        widget: list
+        required: false
+        fields:
+          - { name: k, label: "Label", widget: string }
+          - { name: v, label: "Value", widget: string }
+      - name: paragraphs
+        label: "Story paragraphs"
+        widget: list
+        field: { name: paragraph, label: "Paragraph", widget: text }
+      - name: images
+        label: "Gallery photos"
+        widget: list
+        field: { name: src, label: "Photo", widget: image }
+      - { name: quote, label: "Pull quote (optional)", widget: text, required: false }
+      - { name: quoteAttribution, label: "Quote attribution (optional)", widget: string, required: false }
+
+  - name: posts
+    label: "2 · Blog Posts (Field Notes)"
+    label_singular: "Blog Post"
+    folder: "public/content/posts"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} ({{date}}) — {{published}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { name: published, label: "Published (uncheck to take down)", widget: boolean, default: true }
+      - { name: slug, label: "URL Slug (no spaces)", widget: string }
+      - { name: title, label: "Headline", widget: string }
+      - { name: date, label: "Date (YYYY-MM-DD)", widget: string }
+      - { name: category, label: "Category", widget: string, default: "Field Notes" }
+      - { name: dek, label: "Short summary / dek", widget: text }
+      - { name: image, label: "Cover image", widget: image, required: false }
+      - { name: caption, label: "Image caption / photo credit", widget: string, required: false }
+      - { name: body, label: "Body (leave a blank line between paragraphs)", widget: text }
+      - name: references
+        label: "Links / references"
+        widget: list
+        required: false
+        fields:
+          - { name: text, label: "Link text", widget: string }
+          - { name: url, label: "URL", widget: string }
+
+  - name: custom_sections
+    label: "3 · Custom Sections & Pages"
+    label_singular: "Custom Section / Page"
+    folder: "public/content/custom-sections"
+    extension: "json"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} [{{placement}}] — {{published}}"
+    fields:
+      - { name: published, label: "Visible on site", widget: boolean, default: false }
+      - { name: slug, label: "Slug (used for /p/<slug> if standalone page)", widget: string }
+      - name: placement
+        label: "Where should this appear?"
+        widget: select
+        default: "home"
+        options:
+          - { label: "Home Page", value: "home" }
+          - { label: "Work Page", value: "work" }
+          - { label: "Stories & Off-Duty Page", value: "stories" }
+          - { label: "Service & Map Page", value: "service" }
+          - { label: "Press Page", value: "press" }
+          - { label: "IMC & Coursework Page", value: "imc" }
+          - { label: "Blog Page", value: "notes" }
+          - { label: "Standalone Page (/p/<slug>)", value: "page" }
+      - { name: order, label: "Sort order", widget: number, value_type: int, default: 1 }
+      - { name: eyebrow, label: "Eyebrow label", widget: string, default: "SPECIAL FEATURE" }
+      - { name: title, label: "Section heading", widget: string }
+      - { name: summary, label: "Lead summary", widget: text, required: false }
+      - { name: body, label: "Body copy (blank line between paragraphs)", widget: text, required: false }
+      - { name: image, label: "Feature image (optional)", widget: image, required: false }
+      - name: gallery
+        label: "Gallery images (optional)"
+        widget: list
+        required: false
+        field: { name: src, label: "Photo", widget: image }
+      - { name: ctaLabel, label: "Button label (optional)", widget: string, required: false }
+      - { name: ctaLink, label: "Button link (e.g. /stories or https://...)", widget: string, required: false }
+
+  # ───────────────────────────────────────────────────────────────────────────
+  # SITE SETTINGS & STRUCTURED COLLECTIONS
+  # ───────────────────────────────────────────────────────────────────────────
+  - name: site_settings
+    label: "4 · Identity & Homestation"
     delete: false
     format: json
     files:
       - name: site
-        label: "Identity, homestation, telemetry & contact"
+        label: "Rank, Homestation, Telemetry & Contact"
         file: "public/content/site.json"
         fields:
           - { name: brand, label: "Brand name", widget: string }
@@ -35,20 +155,20 @@ collections:
           - name: location
             label: "Current posting / homestation"
             widget: string
-            hint: "Shows in the hero stats strip, contact block, and footer (e.g. Fort Bliss, TX — 5th Armored Brigade)."
-          - { name: unitName, label: "Unit name (for SEO & JSON-LD)", widget: string }
+            hint: "Updates Hero, Contact, Footer, and SEO automatically (e.g. Fort Bliss, TX — 5th Armored Brigade)."
+          - { name: unitName, label: "Unit name (SEO / Schema)", widget: string }
           - { name: city, label: "Homestation city", widget: string }
-          - { name: state, label: "Homestation state / region", widget: string }
-          - { name: telemetryStation, label: "Top bar station status", widget: string, hint: "e.g. FT BLISS, TX • STATION ON-LINE" }
-          - { name: telemetryLine, label: "Top bar MOS & unit line", widget: string, hint: "e.g. SSG • 31B → 25M → 25V → 46V → 46S • 5TH ARMD BDE" }
+          - { name: state, label: "Homestation state", widget: string }
+          - { name: telemetryStation, label: "Header live status", widget: string }
+          - { name: telemetryLine, label: "Header MOS & unit line", widget: string }
           - { name: heroBannerLeft, label: "Hero top strip left", widget: string }
           - { name: heroBannerCenter, label: "Hero top strip center", widget: string }
           - { name: heroBannerRight, label: "Hero top strip right", widget: string }
-          - { name: email, label: "Email — personal", widget: string }
-          - { name: emailMil, label: "Email — .mil", widget: string, required: false }
-          - { name: contactEmail, label: "Fallback blog subscribe email", widget: string, required: false }
-          - { name: formspreeEndpoint, label: "Contact form endpoint (Formspree URL)", widget: string, required: false }
-          - { name: subscribeEndpoint, label: "Blog subscribe endpoint (Formspree URL)", widget: string, required: false }
+          - { name: email, label: "Personal email", widget: string }
+          - { name: emailMil, label: "Military email (.mil)", widget: string, required: false }
+          - { name: contactEmail, label: "Blog subscribe fallback email", widget: string, required: false }
+          - { name: formspreeEndpoint, label: "Contact form Formspree URL", widget: string, required: false }
+          - { name: subscribeEndpoint, label: "Blog subscribe Formspree URL", widget: string, required: false }
           - { name: ogImage, label: "Social share preview image", widget: image, required: false }
           - { name: portraitImage, label: "Schema portrait image", widget: image, required: false }
           - name: socials
@@ -58,33 +178,52 @@ collections:
               - { name: linkedin, label: "LinkedIn URL", widget: string }
               - { name: dvids, label: "DVIDS portfolio URL", widget: string }
 
-  - name: sections
-    label: "2 · Sections & navigation"
+  - name: layout_pages
+    label: "5 · Layout & Navigation"
     delete: false
     format: json
     files:
-      - name: sections
-        label: "Show/hide sections & nav labels"
-        file: "public/content/sections.json"
+      - name: pages
+        label: "Top menu pages & Home blocks"
+        file: "public/content/pages.json"
         fields:
-          - name: items
-            label: "Sections (ordered top to bottom)"
+          - name: navItems
+            label: "Top navigation pages (drag to reorder, toggle to show/hide)"
             widget: list
-            summary: "{{navLabel}} (#{{id}})"
+            summary: "{{label}} ({{path}})"
             fields:
-              - { name: id, label: "Section ID (do not change)", widget: string }
-              - { name: navLabel, label: "Navigation label", widget: string }
-              - { name: eyebrow, label: "Section eyebrow", widget: string }
-              - { name: showInNav, label: "Show in top navigation", widget: boolean, default: true }
-              - { name: hidden, label: "Hide entire section", widget: boolean, default: false }
+              - { name: id, label: "Page ID (home, work, stories, service, press, imc, notes)", widget: string }
+              - { name: path, label: "Route path", widget: string }
+              - { name: label, label: "Menu label", widget: string }
+              - { name: showInNav, label: "Show in top menu", widget: boolean, default: true }
+              - { name: hidden, label: "Disable page", widget: boolean, default: false }
+          - name: homeBlocks
+            label: "Toggle blocks on Home page"
+            widget: object
+            fields:
+              - { name: showHero, label: "Show Hero", widget: boolean, default: true }
+              - { name: showMarquee, label: "Show Scrolling Credits", widget: boolean, default: true }
+              - { name: showAbout, label: "Show About & MOS Lineage", widget: boolean, default: true }
+              - { name: showFeaturedWork, label: "Show Featured Work Showcase", widget: boolean, default: true }
+              - { name: showOffDutySpotlight, label: "Show Off-Duty Spotlight (Chargers & Pershing Hill)", widget: boolean, default: true }
+              - { name: showLayerDirectory, label: "Show Explore Layers Directory", widget: boolean, default: true }
+              - { name: showContact, label: "Show Contact Brief Form", widget: boolean, default: true }
+          - name: storiesPage
+            label: "Stories & Off-Duty page header"
+            widget: object
+            fields:
+              - { name: eyebrow, label: "Eyebrow", widget: string }
+              - { name: kicker, label: "Kicker", widget: string }
+              - { name: title, label: "Heading", widget: string }
+              - { name: intro, label: "Intro copy", widget: text }
 
-  - name: hero
-    label: "3 · Hero"
+  - name: hero_marquee
+    label: "6 · Hero & Ticker"
     delete: false
     format: json
     files:
       - name: hero
-        label: "Headline, rotating frames & stats strip"
+        label: "Hero headline, frames & stats"
         file: "public/content/hero.json"
         fields:
           - { name: kickerPrefix, label: "Kicker prefix", widget: string }
@@ -92,7 +231,7 @@ collections:
           - { name: firstName, label: "First line", widget: string }
           - { name: lastName, label: "Second line (gold italic)", widget: string }
           - { name: lead, label: "Intro paragraph", widget: text }
-          - { name: image, label: "Fallback hero background image", widget: image }
+          - { name: image, label: "Fallback hero image", widget: image }
           - name: frames
             label: "Rotating hero frames"
             widget: list
@@ -102,7 +241,7 @@ collections:
               - { name: title, label: "Title", widget: string }
               - { name: location, label: "Location", widget: string }
               - { name: year, label: "Year", widget: string }
-              - { name: focal, label: "CSS object-position focal point", widget: string, default: "center" }
+              - { name: focal, label: "Focal point", widget: string, default: "center" }
               - { name: src, label: "Image", widget: image }
               - { name: hidden, label: "Hide frame", widget: boolean, required: false, default: false }
           - name: stats
@@ -112,25 +251,33 @@ collections:
             fields:
               - { name: value, label: "Value", widget: string }
               - { name: label, label: "Label", widget: string }
-              - { name: hidden, label: "Hide this stat", widget: boolean, required: false, default: false }
+              - { name: hidden, label: "Hide stat", widget: boolean, required: false, default: false }
+      - name: marquee
+        label: "Scrolling ticker words"
+        file: "public/content/marquee.json"
+        fields:
+          - name: items
+            label: "Credits / tags"
+            widget: list
+            field: { name: item, label: "Text", widget: string }
 
-  - name: about
-    label: "4 · About & MOS lineage"
+  - name: about_collection
+    label: "7 · About & MOS Lineage"
     delete: false
     format: json
     files:
       - name: about
-        label: "About copy, portrait & MOS lineage"
+        label: "Biography, portrait & MOS lineage"
         file: "public/content/about.json"
         fields:
           - { name: eyebrow, label: "Eyebrow", widget: string }
           - { name: heading, label: "Heading", widget: string }
           - name: body
-            label: "Paragraphs"
+            label: "Bio paragraphs"
             widget: list
             field: { name: paragraph, label: "Paragraph", widget: text }
           - name: highlights
-            label: "Highlight chips"
+            label: "Highlight badges"
             widget: list
             field: { name: highlight, label: "Highlight", widget: string }
           - { name: portrait, label: "Portrait image", widget: image }
@@ -144,83 +291,50 @@ collections:
               - { name: years, label: "Years", widget: string }
               - { name: current, label: "Current MOS", widget: boolean, required: false, default: false }
 
-  - name: work
-    label: "5 · Selected work"
+  - name: work_collection
+    label: "8 · Operational Work"
     delete: false
     format: json
     files:
       - name: work
-        label: "Gallery frames, featured reel & filters"
+        label: "Archive frames & featured showcase"
         file: "public/content/work.json"
         fields:
           - name: categories
-            label: "Filter buttons"
+            label: "Filter buttons (keep 'All' first)"
             widget: list
-            hint: "The first filter must stay \"All\"."
             field: { name: category, label: "Filter", widget: string }
           - name: projects
-            label: "Frames"
+            label: "Archive items"
             widget: list
             summary: "{{title}} — {{category}}"
             fields:
-              - { name: id, label: "ID (unique, no spaces)", widget: string }
+              - { name: id, label: "ID", widget: string }
               - { name: title, label: "Title", widget: string }
-              - { name: type, label: "Media type", widget: select, default: "image", options: ["image", "video", "graphic", "news"] }
-              - { name: category, label: "Filter it belongs to", widget: string }
+              - { name: type, label: "Type", widget: select, default: "image", options: ["image", "video", "graphic", "news"] }
+              - { name: category, label: "Category", widget: string }
               - { name: location, label: "Location", widget: string }
-              - { name: year, label: "Year(s)", widget: string }
-              - { name: dateLabel, label: "Date / unit label", widget: string, required: false }
+              - { name: year, label: "Year", widget: string }
+              - { name: dateLabel, label: "Date label", widget: string, required: false }
               - { name: unit, label: "Unit", widget: string, required: false }
               - { name: dvidsUrl, label: "DVIDS URL", widget: string, required: false }
               - { name: photoCredit, label: "Photo credit", widget: string, required: false }
               - { name: caption, label: "Caption", widget: text, required: false }
-              - { name: featured, label: "Include in Featured Showcase", widget: boolean, required: false, default: false }
-              - { name: hidden, label: "Hide from archive", widget: boolean, required: false, default: false }
+              - { name: featured, label: "Featured on Home & Work showcase", widget: boolean, required: false, default: false }
+              - { name: hidden, label: "Hide from site", widget: boolean, required: false, default: false }
               - { name: src, label: "Image", widget: image }
 
-  - name: stories
-    label: "6 · Field stories"
-    delete: false
-    format: json
-    files:
-      - name: stories
-        label: "Editorial portfolio collections"
-        file: "public/content/stories.json"
-        fields:
-          - { name: eyebrow, label: "Eyebrow", widget: string }
-          - { name: kicker, label: "Kicker", widget: string }
-          - { name: title, label: "Heading", widget: string }
-          - { name: intro, label: "Intro copy", widget: text }
-          - name: stories
-            label: "Collections"
-            widget: list
-            summary: "{{title}}"
-            fields:
-              - { name: slug, label: "Slug", widget: string }
-              - { name: title, label: "Title", widget: string }
-              - { name: url, label: "External link (optional)", widget: string, required: false }
-              - { name: lead, label: "Cover image", widget: image }
-              - name: paragraphs
-                label: "Story essay paragraphs"
-                widget: list
-                field: { name: paragraph, label: "Paragraph", widget: text }
-              - name: images
-                label: "Gallery images"
-                widget: list
-                field: { name: src, label: "Image", widget: image }
-              - { name: hidden, label: "Hide collection", widget: boolean, required: false, default: false }
-
-  - name: capabilities
-    label: "7 · Capabilities"
+  - name: capabilities_collection
+    label: "9 · Capabilities"
     delete: false
     format: json
     files:
       - name: capabilities
-        label: "Capability cards"
+        label: "Service cards"
         file: "public/content/capabilities.json"
         fields:
           - name: items
-            label: "Cards"
+            label: "Capabilities"
             widget: list
             summary: "{{code}} — {{title}}"
             fields:
@@ -228,49 +342,18 @@ collections:
               - { name: title, label: "Title", widget: string }
               - { name: desc, label: "Description", widget: text }
               - name: items
-                label: "Bulleted deliverables"
+                label: "Deliverables"
                 widget: list
                 field: { name: deliverable, label: "Deliverable", widget: string }
               - { name: hidden, label: "Hide card", widget: boolean, required: false, default: false }
 
-  - name: volunteer
-    label: "8 · Volunteer project"
-    delete: false
-    format: json
-    files:
-      - name: volunteer
-        label: "Creating Smiles"
-        file: "public/content/volunteer.json"
-        fields:
-          - { name: hidden, label: "Hide section", widget: boolean, required: false, default: false }
-          - { name: eyebrow, label: "Eyebrow", widget: string }
-          - { name: title, label: "Project title", widget: string }
-          - { name: subtitle, label: "Subtitle", widget: string }
-          - name: meta
-            label: "Meta strip"
-            widget: list
-            fields:
-              - { name: k, label: "Label", widget: string }
-              - { name: v, label: "Value", widget: string }
-          - name: body
-            label: "Body paragraphs"
-            widget: list
-            field: { name: paragraph, label: "Paragraph", widget: text }
-          - { name: hero, label: "Project cover image", widget: image }
-          - name: images
-            label: "Gallery images"
-            widget: list
-            field: { name: src, label: "Image", widget: image }
-          - { name: quote, label: "Pull quote", widget: text, required: false }
-          - { name: quoteAttribution, label: "Quote attribution", widget: string, required: false }
-
-  - name: experience
-    label: "9 · Service history"
+  - name: service_collection
+    label: "10 · Service & Field Map"
     delete: false
     format: json
     files:
       - name: experience
-        label: "Timeline entries"
+        label: "Deployment & assignment timeline"
         file: "public/content/experience.json"
         fields:
           - name: entries
@@ -284,14 +367,8 @@ collections:
               - { name: location, label: "Location", widget: string }
               - { name: body, label: "Description", widget: text }
               - { name: hidden, label: "Hide entry", widget: boolean, required: false, default: false }
-
-  - name: map
-    label: "10 · Field map"
-    delete: false
-    format: json
-    files:
       - name: map
-        label: "Operational footprint waypoints"
+        label: "Field map waypoints"
         file: "public/content/map.json"
         fields:
           - { name: eyebrow, label: "Eyebrow", widget: string }
@@ -302,7 +379,7 @@ collections:
             widget: list
             summary: "{{label}} ({{years}})"
             fields:
-              - { name: key, label: "Key (unique slug)", widget: string }
+              - { name: key, label: "Key", widget: string }
               - { name: label, label: "Location label", widget: string }
               - { name: lat, label: "Latitude", widget: number, value_type: float }
               - { name: lon, label: "Longitude", widget: number, value_type: float }
@@ -312,17 +389,76 @@ collections:
               - { name: current, label: "Current posting", widget: boolean, required: false, default: false }
               - { name: hidden, label: "Hide waypoint", widget: boolean, required: false, default: false }
 
-  - name: coursework
-    label: "11 · Coursework"
+  - name: press_collection
+    label: "11 · Press & Media"
     delete: false
     format: json
     files:
+      - name: press
+        label: "Verified press uses"
+        file: "public/content/press.json"
+        fields:
+          - { name: eyebrow, label: "Eyebrow", widget: string }
+          - { name: title, label: "Heading", widget: string }
+          - { name: subtitle, label: "Subtitle", widget: text }
+          - name: items
+            label: "Articles"
+            widget: list
+            summary: "{{publication}} — {{title}}"
+            fields:
+              - { name: title, label: "Headline", widget: string }
+              - { name: publication, label: "Publication", widget: string }
+              - { name: date, label: "Date (YYYY-MM-DD)", widget: string, required: false }
+              - { name: category, label: "Category override", widget: select, required: false, options: ["", "DoD / Official", "Major Press / Policy", "Defense / Independent", "International"] }
+              - { name: summary, label: "Summary", widget: text, required: false }
+              - { name: url, label: "Article URL", widget: string }
+              - { name: hidden, label: "Hide article", widget: boolean, required: false, default: false }
+
+  - name: imc_collection
+    label: "12 · WVU IMC & Coursework"
+    delete: false
+    format: json
+    files:
+      - name: insights
+        label: "IMC strategy campaigns"
+        file: "public/content/insights.json"
+        fields:
+          - { name: eyebrow, label: "Eyebrow", widget: string, required: false }
+          - { name: title, label: "Heading", widget: string }
+          - { name: kicker, label: "Kicker", widget: string }
+          - { name: intro, label: "Intro", widget: text }
+          - name: campaigns
+            label: "Campaigns"
+            widget: list
+            summary: "{{code}} — {{title}}"
+            fields:
+              - { name: code, label: "Code", widget: string }
+              - { name: course, label: "Course", widget: string }
+              - { name: title, label: "Title", widget: string }
+              - { name: objective, label: "Objective", widget: text }
+              - name: pillars
+                label: "Pillars"
+                widget: list
+                field: { name: pillar, label: "Pillar", widget: string }
+              - name: deliverables
+                label: "Deliverables"
+                widget: list
+                field: { name: deliverable, label: "Deliverable", widget: string }
+              - { name: outcome, label: "Outcome", widget: text }
+              - { name: hidden, label: "Hide campaign", widget: boolean, required: false, default: false }
+          - name: advantage
+            label: "Positioning statement"
+            widget: object
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: body, label: "Body", widget: text }
+              - { name: cta, label: "Call to action", widget: text }
       - name: coursework
-        label: "WVU BS+MS coursework"
+        label: "WVU BS+MS coursework files"
         file: "public/content/coursework.json"
         fields:
-          - { name: eyebrow, label: "Section eyebrow", widget: string }
-          - { name: title, label: "Section title", widget: string }
+          - { name: eyebrow, label: "Eyebrow", widget: string }
+          - { name: title, label: "Title", widget: string }
           - { name: subtitle, label: "Subtitle", widget: string }
           - { name: body, label: "Intro", widget: text }
           - name: courses
@@ -333,11 +469,11 @@ collections:
               - { name: title, label: "Course title", widget: string }
               - { name: instructor, label: "Instructor", widget: string }
           - name: filters
-            label: "Filter buttons"
+            label: "Filters"
             widget: list
             field: { name: filter, label: "Filter", widget: string }
           - name: items
-            label: "Work samples"
+            label: "Deliverables"
             widget: list
             summary: "{{title}}"
             fields:
@@ -347,119 +483,6 @@ collections:
               - { name: unit, label: "Unit", widget: string }
               - { name: title, label: "Title", widget: string }
               - { name: summary, label: "Summary", widget: text }
-              - { name: file, label: "Download path", widget: string }
+              - { name: file, label: "Download file path", widget: string }
               - { name: year, label: "Year", widget: string }
-              - { name: hidden, label: "Hide item", widget: boolean, required: false, default: false }
-
-  - name: insights
-    label: "12 · IMC campaigns"
-    delete: false
-    format: json
-    files:
-      - name: insights
-        label: "Campaign cards"
-        file: "public/content/insights.json"
-        fields:
-          - { name: eyebrow, label: "Section eyebrow", widget: string, required: false }
-          - { name: title, label: "Section title", widget: string }
-          - { name: kicker, label: "Kicker badge", widget: string }
-          - { name: intro, label: "Section intro", widget: text }
-          - name: campaigns
-            label: "Campaigns"
-            widget: list
-            summary: "{{code}} — {{title}}"
-            fields:
-              - { name: code, label: "Number", widget: string }
-              - { name: course, label: "Course", widget: string }
-              - { name: title, label: "Campaign title", widget: string }
-              - { name: objective, label: "Objective", widget: text }
-              - name: pillars
-                label: "Strategic pillars"
-                widget: list
-                field: { name: pillar, label: "Pillar", widget: string }
-              - name: deliverables
-                label: "Key deliverables"
-                widget: list
-                field: { name: deliverable, label: "Deliverable", widget: string }
-              - { name: outcome, label: "Strategic outcome", widget: text }
-              - { name: hidden, label: "Hide campaign", widget: boolean, required: false, default: false }
-          - name: advantage
-            label: "Warrior Communicator Advantage"
-            widget: object
-            fields:
-              - { name: title, label: "Title", widget: string }
-              - { name: body, label: "Body", widget: text }
-              - { name: cta, label: "Call to action", widget: text }
-
-  - name: journal
-    label: "13 · Field notes (blog)"
-    delete: false
-    format: json
-    files:
-      - name: journal
-        label: "Posts"
-        file: "public/content/journal.json"
-        fields:
-          - name: posts
-            label: "Posts (newest first)"
-            widget: list
-            summary: "{{title}} — {{date}}"
-            fields:
-              - { name: published, label: "Published (uncheck to take down)", widget: boolean, default: true }
-              - name: slug
-                label: "Slug"
-                widget: string
-                hint: "URL-safe and unique, e.g. mirrorless-transition-part-2"
-              - { name: title, label: "Headline", widget: string }
-              - { name: date, label: "Date (YYYY-MM-DD)", widget: string }
-              - { name: category, label: "Category", widget: string, default: "Field Notes" }
-              - { name: dek, label: "Dek / summary", widget: text }
-              - { name: image, label: "Cover image", widget: image, required: false }
-              - { name: caption, label: "Image caption / photo credit", widget: string, required: false }
-              - { name: body, label: "Body", widget: text, hint: "Leave a blank line between paragraphs." }
-              - name: references
-                label: "Links / references"
-                widget: list
-                required: false
-                fields:
-                  - { name: text, label: "Link text", widget: string }
-                  - { name: url, label: "URL", widget: string }
-
-  - name: press
-    label: "14 · Press"
-    delete: false
-    format: json
-    files:
-      - name: press
-        label: "Coverage"
-        file: "public/content/press.json"
-        fields:
-          - { name: eyebrow, label: "Section eyebrow", widget: string }
-          - { name: title, label: "Section title", widget: string }
-          - { name: subtitle, label: "Section subtitle", widget: text }
-          - name: items
-            label: "Press items"
-            widget: list
-            summary: "{{publication}} — {{title}}"
-            fields:
-              - { name: title, label: "Article title", widget: string }
-              - { name: publication, label: "Publication", widget: string }
-              - { name: date, label: "Date (YYYY-MM-DD)", widget: string, required: false }
-              - { name: category, label: "Category override (optional)", widget: select, required: false, options: ["", "DoD / Official", "Major Press / Policy", "Defense / Independent", "International"] }
-              - { name: summary, label: "Summary", widget: text, required: false }
-              - { name: url, label: "Article URL", widget: string }
-              - { name: hidden, label: "Hide item", widget: boolean, required: false, default: false }
-
-  - name: marquee
-    label: "15 · Scrolling credits"
-    delete: false
-    format: json
-    files:
-      - name: marquee
-        label: "Marquee words"
-        file: "public/content/marquee.json"
-        fields:
-          - name: items
-            label: "Words"
-            widget: list
-            field: { name: item, label: "Word", widget: string }
+              - { name: hidden, label: "Hide deliverable", widget: boolean, required: false, default: false }

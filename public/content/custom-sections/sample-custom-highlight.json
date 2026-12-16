@@ -1,0 +1,14 @@
+{
+  "slug": "sample-custom-highlight",
+  "title": "Custom Mission Spotlight",
+  "eyebrow": "SPECIAL FEATURE",
+  "placement": "home",
+  "order": 1,
+  "published": false,
+  "summary": "Use this template (or click + New Custom Section) to add a new feature block or standalone page anywhere on the site.",
+  "body": "Write your full story, operational notes, or project summary here. Leave blank lines between paragraphs.",
+  "image": "",
+  "gallery": [],
+  "ctaLabel": "VIEW ARCHIVE",
+  "ctaLink": "/work"
+}

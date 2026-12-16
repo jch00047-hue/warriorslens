@@ -1,8 +1,17 @@
 {
-  "eyebrow": "Featured Project / Off-Duty",
+  "slug": "creating-smiles-pershing-hill",
   "title": "Creating Smiles",
-  "subtitle": "A Project for Pershing Hill Elementary",
-  "heading": "Lens for the <em>community.</em>",
+  "subtitle": "Pershing Hill Elementary — Pro Bono Community Project",
+  "group": "off-duty",
+  "order": 11,
+  "published": true,
+  "featuredOnHome": true,
+  "eyebrow": "PRO BONO • PARENT VOLUNTEER",
+  "date": "2024",
+  "location": "Fort Meade, MD",
+  "role": "Parent Volunteer Photographer",
+  "url": "",
+  "lead": "/warriorslens/assets/wix-archive/wix-466cca52283749759aef07007936b0bd.jpg",
   "meta": [
     {
       "k": "PROJECT TYPE",
@@ -21,29 +30,10 @@
       "v": "Parent Volunteer Photographer"
     }
   ],
-  "body": [
+  "paragraphs": [
     "As a dedicated parent volunteer, I support Pershing Hill Elementary by documenting major school ceremonies and events. This was a special initiative to bring fresh, vibrant visuals to the school’s interior — working directly with the principal over two days to photograph and edit images that replaced outdated posters and rebeautified the school’s halls.",
     "All children featured were photographed with the explicit consent of their parents. The goal was to capture genuine smiles and cement those happy memories into the very halls they walk every day."
   ],
-  "stats": [
-    {
-      "value": "2",
-      "label": "Days On Site"
-    },
-    {
-      "value": "84",
-      "label": "Frames Curated"
-    },
-    {
-      "value": "1",
-      "label": "Principal Brief"
-    },
-    {
-      "value": "0",
-      "label": "Cost To School"
-    }
-  ],
-  "hero": "/warriorslens/assets/wix-archive/wix-466cca52283749759aef07007936b0bd.jpg",
   "images": [
     "/warriorslens/assets/pershing/F64A1072.jpg",
     "/warriorslens/assets/pershing/F64A1079.jpg",
@@ -131,6 +121,5 @@
     "/warriorslens/assets/wix-archive/wix-466cca52283749759aef07007936b0bd.jpg"
   ],
   "quote": "The same eye that documents a coalition mission belongs in the hallway of an elementary school.",
-  "quoteAttribution": "SSG J. C. HERNANDEZ",
-  "hidden": false
+  "quoteAttribution": "SSG J. C. HERNANDEZ"
 }

@@ -163,8 +163,8 @@ const PressCharts = ({ items, onCategoryClick }) => {
 };
 
 const Press = () => {
-  const { press, site, sectionMeta } = useContent();
-  const num = sectionMeta?.press?.number || "10";
+  const { press, site } = useContent();
+  const num = "01";
   const items = useMemo(() => press?.items || [], [press?.items]);
 
   const [activeCat, setActiveCat] = useState(null);
