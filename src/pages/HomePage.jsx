@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Camera, Compass, FileText, Layers, MapPin, Newspaper } from "lucide-react";
 import { useContent } from "../data/ContentProvider";
@@ -14,6 +14,10 @@ const HomePage = () => {
   const { homeBlocks, stories, work, press, coursework, experience, journal } = useContent();
 
   const spotlight = stories?.spotlightOffDuty || [];
+  const allStories = stories?.items || [];
+  const [hoverSlug, setHoverSlug] = useState(null);
+  const previewStory =
+    allStories.find((s) => s.slug === hoverSlug) || spotlight[0] || allStories[0];
 
   const layers = [
     {
@@ -137,6 +141,114 @@ const HomePage = () => {
                   </div>
                 </Link>
               ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Story Index-to-Preview (Documentary portfolio table) */}
+      {allStories.length > 0 && (
+        <section className="py-16 lg:py-24 bg-[#0a0a0a] border-t border-white/5">
+          <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
+            <div className="flex flex-wrap items-center justify-between gap-4 mb-10 reveal">
+              <div>
+                <div className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961] mb-3">
+                  CURATED INDEX · PHOTO ESSAYS &amp; OFF-DUTY
+                </div>
+                <h2 className="font-display text-4xl lg:text-5xl text-[#f1ecdf] tracking-tight leading-[0.95]">
+                  Every story in <span className="italic font-light text-[#c9a961]">sequence.</span>
+                </h2>
+              </div>
+              <Link
+                to="/stories"
+                onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+                className="font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] hover:text-[#d8b86b] inline-flex items-center gap-2 border-b border-[#c9a961]/40 pb-1"
+              >
+                VIEW STORIES PAGE ({allStories.length}) <ArrowUpRight size={12} />
+              </Link>
+            </div>
+
+            <div className="grid lg:grid-cols-12 gap-8 items-start reveal">
+              <div className="lg:col-span-7 divide-y divide-white/10 border-y border-white/10">
+                {allStories.map((story, idx) => {
+                  const isActive = previewStory?.slug === story.slug;
+                  return (
+                    <Link
+                      key={story.slug}
+                      to={`/stories/${story.slug}`}
+                      onMouseEnter={() => setHoverSlug(story.slug)}
+                      onFocus={() => setHoverSlug(story.slug)}
+                      onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+                      className={`group flex items-center justify-between gap-4 py-4 px-2 transition-colors ${
+                        isActive ? "bg-white/[0.03]" : "hover:bg-white/[0.02]"
+                      }`}
+                    >
+                      <div className="flex items-baseline gap-4 min-w-0">
+                        <span className="font-mono-x text-[11px] text-[#c9a961] w-6 shrink-0">
+                          {String(idx + 1).padStart(2, "0")}
+                        </span>
+                        <div className="min-w-0">
+                          <div
+                            className={`font-display text-lg lg:text-xl leading-snug truncate transition-colors ${
+                              isActive
+                                ? "text-[#c9a961]"
+                                : "text-[#f1ecdf] group-hover:text-[#c9a961]"
+                            }`}
+                          >
+                            {story.title}
+                          </div>
+                          <div className="font-mono-x text-[9.5px] tracking-[0.18em] text-[#8a8275] truncate mt-0.5">
+                            {String(story.subtitle || story.location || "COLLECTION").toUpperCase()}
+                          </div>
+                        </div>
+                      </div>
+                      <div className="flex items-center gap-4 shrink-0 font-mono-x text-[10px] tracking-[0.2em] text-[#8a8275]">
+                        <span className="hidden sm:inline">
+                          {(story.images || []).length} FRAMES
+                        </span>
+                        <ArrowUpRight
+                          size={14}
+                          className="text-[#c9a961] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                        />
+                      </div>
+                    </Link>
+                  );
+                })}
+              </div>
+
+              {previewStory && (
+                <Link
+                  to={`/stories/${previewStory.slug}`}
+                  onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+                  className="hidden lg:block lg:col-span-5 sticky top-28 bg-[#141414] border border-white/10 hover:border-[#c9a961]/60 transition-colors overflow-hidden"
+                >
+                  <div className="aspect-[4/3] bg-black overflow-hidden relative">
+                    <img
+                      src={media(previewStory.lead)}
+                      alt={previewStory.title}
+                      loading="eager"
+                      className="w-full h-full object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent" />
+                    <div className="absolute top-3 left-3 font-mono-x text-[9.5px] tracking-[0.22em] text-[#c9a961] bg-[#0a0a0a]/90 border border-[#c9a961]/30 px-2.5 py-1">
+                      {(previewStory.images || []).length} FRAMES
+                    </div>
+                  </div>
+                  <div className="p-6">
+                    <div className="font-mono-x text-[10px] tracking-[0.22em] text-[#8a8275] mb-2">
+                      {String(previewStory.eyebrow || "STORY PREVIEW").toUpperCase()}
+                    </div>
+                    <h3 className="font-display text-2xl text-[#f1ecdf] leading-snug mb-2">
+                      {previewStory.title}
+                    </h3>
+                    {previewStory.paragraphs?.[0] && (
+                      <p className="text-xs text-[#bdb6a5] leading-relaxed line-clamp-2">
+                        {previewStory.paragraphs[0]}
+                      </p>
+                    )}
+                  </div>
+                </Link>
+              )}
             </div>
           </div>
         </section>

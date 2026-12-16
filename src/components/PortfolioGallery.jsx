@@ -9,7 +9,9 @@ import {
   ChevronRight,
   ExternalLink,
   FileText,
+  GalleryHorizontal,
   Layers,
+  LayoutGrid,
   MapPin,
   Play
 } from "lucide-react";
@@ -76,7 +78,8 @@ const PortfolioGallery = ({ featuredOnly = false, embedded = false }) => {
   const [activeCategory, setActiveCategory] = useState("All");
   const [openIdx, setOpenIdx] = useState(null);
   const [featuredIdx, setFeaturedIdx] = useState(0);
-  const [viewAll, setViewAll] = useState(false);
+  const [layoutMode, setLayoutMode] = useState("sheet");
+  const [showAllGrid, setShowAllGrid] = useState(false);
 
   const timerRef = useRef(null);
   const railRef = useRef(null);
@@ -311,7 +314,7 @@ const PortfolioGallery = ({ featuredOnly = false, embedded = false }) => {
                 type="button"
                 onClick={() => {
                   setActiveCategory(cat);
-                  setViewAll(false);
+                  setShowAllGrid(false);
                 }}
                 className={`font-mono-x text-[10px] tracking-[0.25em] px-3.5 h-8 border transition-colors ${
                   activeCategory === cat
@@ -328,63 +331,99 @@ const PortfolioGallery = ({ featuredOnly = false, embedded = false }) => {
           </span>
         </div>
 
-        {/* Archive carousel / grid */}
+        {/* Archive contact sheet grid / horizontal strip */}
         <div className="relative reveal">
-          <div className="flex items-center justify-between mb-4">
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
             <div className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">
-              {viewAll ? "ALL FRAMES" : "DRAG OR USE ARROWS"} ·{" "}
+              {layoutMode === "sheet" ? "CONTACT SHEET" : "EDITORIAL STRIP"} ·{" "}
               {String(items.length).padStart(2, "0")} FRAMES
             </div>
             <div className="flex items-center gap-2">
               <button
                 type="button"
-                onClick={() =>
-                  railRef.current?.scrollBy({
-                    left: -0.85 * railRef.current.clientWidth,
-                    behavior: "smooth"
-                  })
-                }
-                aria-label="scroll archive left"
-                className="w-9 h-9 grid place-items-center border border-white/15 text-[#e9e3d6] hover:text-[#c9a961] hover:border-[#c9a961]"
+                onClick={() => setLayoutMode("sheet")}
+                aria-pressed={layoutMode === "sheet"}
+                className={`inline-flex items-center gap-1.5 font-mono-x text-[10px] tracking-[0.2em] px-3 h-9 border transition-colors ${
+                  layoutMode === "sheet"
+                    ? "bg-[#c9a961] text-[#0a0a0a] border-[#c9a961]"
+                    : "border-white/15 text-[#bdb6a5] hover:border-[#c9a961] hover:text-[#c9a961]"
+                }`}
               >
-                <ChevronLeft size={16} />
+                <LayoutGrid size={13} /> CONTACT SHEET
               </button>
               <button
                 type="button"
-                onClick={() =>
-                  railRef.current?.scrollBy({
-                    left: 0.85 * railRef.current.clientWidth,
-                    behavior: "smooth"
-                  })
-                }
-                aria-label="scroll archive right"
-                className="w-9 h-9 grid place-items-center border border-white/15 text-[#e9e3d6] hover:text-[#c9a961] hover:border-[#c9a961]"
+                onClick={() => setLayoutMode("strip")}
+                aria-pressed={layoutMode === "strip"}
+                className={`inline-flex items-center gap-1.5 font-mono-x text-[10px] tracking-[0.2em] px-3 h-9 border transition-colors ${
+                  layoutMode === "strip"
+                    ? "bg-[#c9a961] text-[#0a0a0a] border-[#c9a961]"
+                    : "border-white/15 text-[#bdb6a5] hover:border-[#c9a961] hover:text-[#c9a961]"
+                }`}
               >
-                <ChevronRight size={16} />
+                <GalleryHorizontal size={13} /> FILMSTRIP
               </button>
-              <button
-                type="button"
-                onClick={() => setViewAll((v) => !v)}
-                className="font-mono-x text-[10px] tracking-[0.25em] px-3 h-9 border border-[#c9a961]/50 text-[#c9a961] hover:bg-[#c9a961] hover:text-[#0a0a0a] transition-colors"
-              >
-                {viewAll ? "COLLAPSE" : "VIEW ALL"}
-              </button>
+              {layoutMode === "strip" && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      railRef.current?.scrollBy({
+                        left: -0.85 * railRef.current.clientWidth,
+                        behavior: "smooth"
+                      })
+                    }
+                    aria-label="scroll archive left"
+                    className="w-9 h-9 grid place-items-center border border-white/15 text-[#e9e3d6] hover:text-[#c9a961] hover:border-[#c9a961]"
+                  >
+                    <ChevronLeft size={16} />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      railRef.current?.scrollBy({
+                        left: 0.85 * railRef.current.clientWidth,
+                        behavior: "smooth"
+                      })
+                    }
+                    aria-label="scroll archive right"
+                    className="w-9 h-9 grid place-items-center border border-white/15 text-[#e9e3d6] hover:text-[#c9a961] hover:border-[#c9a961]"
+                  >
+                    <ChevronRight size={16} />
+                  </button>
+                </>
+              )}
             </div>
           </div>
 
-          {viewAll ? (
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
-              {items.map((p, idx) => (
-                <button
-                  key={p.id}
-                  type="button"
-                  onClick={() => setOpenIdx(idx)}
-                  className="cine-card group relative overflow-hidden bg-[#141414] aspect-[4/3] text-left"
-                >
-                  <ArchiveCardContent p={p} idx={idx} />
-                </button>
-              ))}
-            </div>
+          {layoutMode === "sheet" ? (
+            <>
+              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+                {(showAllGrid ? items : items.slice(0, 16)).map((p, idx) => (
+                  <button
+                    key={p.id}
+                    type="button"
+                    onClick={() => setOpenIdx(idx)}
+                    className="cine-card group relative overflow-hidden bg-[#141414] aspect-[4/3] text-left"
+                  >
+                    <ArchiveCardContent p={p} idx={idx} />
+                  </button>
+                ))}
+              </div>
+              {items.length > 16 && (
+                <div className="mt-8 flex justify-center">
+                  <button
+                    type="button"
+                    onClick={() => setShowAllGrid((v) => !v)}
+                    className="font-mono-x text-[10px] tracking-[0.25em] px-6 h-11 border border-[#c9a961]/60 text-[#c9a961] hover:bg-[#c9a961] hover:text-[#0a0a0a] transition-colors"
+                  >
+                    {showAllGrid
+                      ? "SHOW COMPACT SHEET (16)"
+                      : `LOAD ALL ${items.length} FRAMES`}
+                  </button>
+                </div>
+              )}
+            </>
           ) : (
             <div
               ref={railRef}

@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, ArrowUpRight, HeartHandshake } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Columns, HeartHandshake, LayoutGrid } from "lucide-react";
 import { useContent } from "../data/ContentProvider";
 import { media } from "../data/content";
 import PageBanner from "../components/common/PageBanner";
@@ -11,6 +11,7 @@ import NextLayerBar from "../components/common/NextLayerBar";
 
 const StoryDetailView = ({ story }) => {
   const [lightboxIdx, setLightboxIdx] = useState(null);
+  const [viewMode, setViewMode] = useState("grid");
 
   const lightboxItems = useMemo(
     () =>
@@ -146,28 +147,90 @@ const StoryDetailView = ({ story }) => {
           </aside>
         </div>
 
-        <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961] mb-4">
-          GALLERY ({(story.images || []).length}) — CLICK ANY FRAME
-        </div>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 lg:gap-3">
-          {(story.images || []).map((src, i) => (
+        <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961]">
+            GALLERY ({(story.images || []).length}) — CLICK ANY FRAME
+          </div>
+          <div className="flex items-center gap-2">
             <button
-              key={`${src}-${i}`}
               type="button"
-              onClick={() => setLightboxIdx(i)}
-              className="cine-card relative aspect-square overflow-hidden bg-black border border-white/8 hover:border-[#c9a961]/60 transition-colors group"
-              aria-label={`Open frame ${i + 1}`}
+              onClick={() => setViewMode("grid")}
+              aria-pressed={viewMode === "grid"}
+              className={`inline-flex items-center gap-1.5 font-mono-x text-[10px] tracking-[0.2em] px-3 h-8 border transition-colors ${
+                viewMode === "grid"
+                  ? "bg-[#c9a961] text-[#0a0a0a] border-[#c9a961]"
+                  : "border-white/15 text-[#bdb6a5] hover:border-[#c9a961] hover:text-[#c9a961]"
+              }`}
             >
-              <ResponsivePicture
-                src={src}
-                alt={`${story.title} — frame ${i + 1}`}
-                sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                className="w-full h-full object-cover cine-img"
-                style={{ objectPosition: "center 30%" }}
-              />
+              <LayoutGrid size={12} /> CONTACT SHEET
             </button>
-          ))}
+            <button
+              type="button"
+              onClick={() => setViewMode("essay")}
+              aria-pressed={viewMode === "essay"}
+              className={`inline-flex items-center gap-1.5 font-mono-x text-[10px] tracking-[0.2em] px-3 h-8 border transition-colors ${
+                viewMode === "essay"
+                  ? "bg-[#c9a961] text-[#0a0a0a] border-[#c9a961]"
+                  : "border-white/15 text-[#bdb6a5] hover:border-[#c9a961] hover:text-[#c9a961]"
+              }`}
+            >
+              <Columns size={12} /> ESSAY VIEW
+            </button>
+          </div>
         </div>
+
+        {viewMode === "essay" ? (
+          <div className="space-y-8 max-w-4xl mx-auto">
+            {(story.images || []).map((src, i) => (
+              <figure key={`${src}-${i}`} className="group">
+                <button
+                  type="button"
+                  onClick={() => setLightboxIdx(i)}
+                  className="w-full block overflow-hidden bg-black border border-white/10 hover:border-[#c9a961]/60 transition-colors"
+                  aria-label={`Open frame ${i + 1}`}
+                >
+                  <ResponsivePicture
+                    src={src}
+                    alt={`${story.title} — frame ${i + 1}`}
+                    sizes="(max-width: 1024px) 95vw, 896px"
+                    loading={i < 3 ? "eager" : "lazy"}
+                    className="w-full max-h-[80vh] object-contain mx-auto"
+                  />
+                </button>
+                <figcaption className="mt-2 flex items-center justify-between font-mono-x text-[10px] tracking-[0.22em] text-[#8a8275]">
+                  <span>
+                    FRAME {String(i + 1).padStart(2, "0")} /{" "}
+                    {String((story.images || []).length).padStart(2, "0")}
+                  </span>
+                  <span className="text-[#c9a961] opacity-0 group-hover:opacity-100 transition-opacity">
+                    CLICK TO INSPECT
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        ) : (
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 lg:gap-3">
+            {(story.images || []).map((src, i) => (
+              <button
+                key={`${src}-${i}`}
+                type="button"
+                onClick={() => setLightboxIdx(i)}
+                className="cine-card relative aspect-square overflow-hidden bg-black border border-white/8 hover:border-[#c9a961]/60 transition-colors group"
+                aria-label={`Open frame ${i + 1}`}
+              >
+                <ResponsivePicture
+                  src={src}
+                  alt={`${story.title} — frame ${i + 1}`}
+                  loading={i < 8 ? "eager" : "lazy"}
+                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                  className="w-full h-full object-cover cine-img"
+                  style={{ objectPosition: "center 30%" }}
+                />
+              </button>
+            ))}
+          </div>
+        )}
       </div>
 
       <LightboxModal

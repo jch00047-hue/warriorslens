@@ -87,7 +87,41 @@ const About = () => {
               ))}
             </div>
 
-            <div className="mt-10 grid sm:grid-cols-2 gap-3 max-w-xl reveal">
+            <div className="mt-8 border border-white/10 bg-[#0e0e0e] p-5 reveal">
+              <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961] mb-3">
+                ASSIGNMENT READINESS &amp; CREDENTIALS
+              </div>
+              <dl className="grid sm:grid-cols-2 gap-x-6 gap-y-3 text-xs">
+                <div>
+                  <dt className="font-mono-x text-[9px] tracking-[0.22em] text-[#8a8275]">
+                    HOME STATION
+                  </dt>
+                  <dd className="text-[#e9e3d6] mt-0.5">{site.location}</dd>
+                </div>
+                <div>
+                  <dt className="font-mono-x text-[9px] tracking-[0.22em] text-[#8a8275]">
+                    DISCIPLINES
+                  </dt>
+                  <dd className="text-[#e9e3d6] mt-0.5">Stills · Video · Graphics · IMC Strategy</dd>
+                </div>
+                <div>
+                  <dt className="font-mono-x text-[9px] tracking-[0.22em] text-[#8a8275]">
+                    DEPLOYMENT LEAD EXPERIENCE
+                  </dt>
+                  <dd className="text-[#e9e3d6] mt-0.5">CJTF–OIR (Iraq/Syria) · NAVCENT PA (Bahrain)</dd>
+                </div>
+                <div>
+                  <dt className="font-mono-x text-[9px] tracking-[0.22em] text-[#8a8275]">
+                    DVIDS ARCHIVE
+                  </dt>
+                  <dd className="text-[#e9e3d6] mt-0.5">
+                    483+ released DoD assets · 55+ press publications
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <div className="mt-6 grid sm:grid-cols-2 gap-3 max-w-xl reveal">
               {(about.highlights || []).map((h) => (
                 <div
                   key={h}

@@ -273,7 +273,7 @@ const Header = ({ onOpenPalette }) => {
           </div>
         </button>
 
-        {/* Clean desktop navigation with intuitive dropdown menus */}
+        {/* Direct-click primary nav with clean hover/chevron sub-menus */}
         <nav className="hidden lg:flex items-center gap-7 xl:gap-9" aria-label="Primary">
           <button
             type="button"
@@ -286,71 +286,115 @@ const Header = ({ onOpenPalette }) => {
             OVERVIEW
           </button>
 
-          {groups.portfolioItems.length > 0 && (
+          {!hiddenIds("work") && (
             <div
-              className="relative"
-              onMouseEnter={() => enterMenu("portfolio")}
+              className="relative flex items-center"
+              onMouseEnter={() => enterMenu("work")}
               onMouseLeave={leaveMenu}
             >
               <button
                 type="button"
-                aria-expanded={openMenu === "portfolio"}
-                aria-haspopup="true"
-                onClick={() => setOpenMenu((m) => (m === "portfolio" ? null : "portfolio"))}
-                className={`inline-flex items-center gap-1.5 font-mono-x text-[11px] tracking-[0.22em] whitespace-nowrap transition-colors py-2 ${
-                  portfolioActive || openMenu === "portfolio"
-                    ? "text-[#c9a961]"
-                    : "text-[#bdb6a5] hover:text-[#c9a961]"
+                onClick={() => goRoute("/work")}
+                aria-current={isPathActive("/work") ? "page" : undefined}
+                className={`font-mono-x text-[11px] tracking-[0.22em] link-underline whitespace-nowrap transition-colors py-2 ${
+                  isPathActive("/work") ? "text-[#c9a961]" : "text-[#bdb6a5] hover:text-[#c9a961]"
                 }`}
               >
-                <span>WORK &amp; STORIES</span>
+                WORK
+              </button>
+              <button
+                type="button"
+                aria-label="Work submenu"
+                aria-expanded={openMenu === "work"}
+                onClick={() => setOpenMenu((m) => (m === "work" ? null : "work"))}
+                className="ml-1 p-1 text-[#8a8275] hover:text-[#c9a961] transition-colors"
+              >
                 <ChevronDown
-                  size={13}
+                  size={12}
                   className={`transition-transform duration-200 ${
-                    openMenu === "portfolio" ? "rotate-180 text-[#c9a961]" : ""
+                    openMenu === "work" ? "rotate-180 text-[#c9a961]" : ""
                   }`}
                 />
               </button>
 
-              {openMenu === "portfolio" && (
-                <div className="absolute left-0 top-full pt-2 w-[340px] z-[70]">
-                  <div className="bg-[#0e0e0e] border border-[#c9a961]/35 shadow-2xl shadow-black/90 p-2">
-                    <div className="px-3 py-2 border-b border-white/10 font-mono-x text-[9px] tracking-[0.3em] text-[#8a8275]">
-                      ARCHIVE, OFF-DUTY &amp; COLLECTIONS
-                    </div>
-                    <div className="py-1 space-y-0.5">
-                      {groups.portfolioItems.map((item) => {
-                        const active =
-                          location.pathname === item.path ||
-                          (item.path !== "/stories" &&
-                            item.path !== "/work" &&
-                            location.pathname === item.path);
-                        return (
-                          <Link
-                            key={item.path}
-                            to={item.path}
-                            onClick={() => setOpenMenu(null)}
-                            className={`flex items-start justify-between gap-3 px-3 py-2.5 transition-colors border-l-2 ${
-                              active
-                                ? "bg-[#c9a961]/10 border-[#c9a961]"
-                                : "border-transparent hover:bg-white/[0.04] hover:border-[#c9a961]/60"
-                            }`}
-                          >
-                            <div>
-                              <div className="font-display text-base text-[#f1ecdf] leading-snug">
-                                {item.label}
-                              </div>
-                              <div className="text-[11.5px] text-[#8a8275] leading-snug mt-0.5">
-                                {item.desc}
-                              </div>
+              {openMenu === "work" && (
+                <div className="absolute left-0 top-full pt-2 w-[300px] z-[70]">
+                  <div className="bg-[#0e0e0e] border border-[#c9a961]/35 shadow-2xl shadow-black/90 p-2 space-y-0.5">
+                    {groups.portfolioItems
+                      .filter((i) => i.path.startsWith("/work"))
+                      .map((item) => (
+                        <Link
+                          key={item.path}
+                          to={item.path}
+                          onClick={() => setOpenMenu(null)}
+                          className="block px-3 py-2.5 hover:bg-white/[0.04] border-l-2 border-transparent hover:border-[#c9a961] transition-colors"
+                        >
+                          <div className="font-display text-base text-[#f1ecdf]">{item.label}</div>
+                          <div className="text-[11.5px] text-[#8a8275]">{item.desc}</div>
+                        </Link>
+                      ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          {!hiddenIds("stories") && (
+            <div
+              className="relative flex items-center"
+              onMouseEnter={() => enterMenu("stories")}
+              onMouseLeave={leaveMenu}
+            >
+              <button
+                type="button"
+                onClick={() => goRoute("/stories")}
+                aria-current={isPathActive("/stories") ? "page" : undefined}
+                className={`font-mono-x text-[11px] tracking-[0.22em] link-underline whitespace-nowrap transition-colors py-2 ${
+                  isPathActive("/stories")
+                    ? "text-[#c9a961]"
+                    : "text-[#bdb6a5] hover:text-[#c9a961]"
+                }`}
+              >
+                STORIES
+              </button>
+              <button
+                type="button"
+                aria-label="Stories submenu"
+                aria-expanded={openMenu === "stories"}
+                onClick={() => setOpenMenu((m) => (m === "stories" ? null : "stories"))}
+                className="ml-1 p-1 text-[#8a8275] hover:text-[#c9a961] transition-colors"
+              >
+                <ChevronDown
+                  size={12}
+                  className={`transition-transform duration-200 ${
+                    openMenu === "stories" ? "rotate-180 text-[#c9a961]" : ""
+                  }`}
+                />
+              </button>
+
+              {openMenu === "stories" && (
+                <div className="absolute left-0 top-full pt-2 w-[320px] z-[70]">
+                  <div className="bg-[#0e0e0e] border border-[#c9a961]/35 shadow-2xl shadow-black/90 p-2 space-y-0.5">
+                    {groups.portfolioItems
+                      .filter((i) => i.path.startsWith("/stories"))
+                      .map((item) => (
+                        <Link
+                          key={item.path}
+                          to={item.path}
+                          onClick={() => setOpenMenu(null)}
+                          className="flex items-start justify-between gap-2 px-3 py-2.5 hover:bg-white/[0.04] border-l-2 border-transparent hover:border-[#c9a961] transition-colors"
+                        >
+                          <div>
+                            <div className="font-display text-base text-[#f1ecdf]">
+                              {item.label}
                             </div>
-                            <span className="font-mono-x text-[9px] tracking-[0.2em] text-[#c9a961] shrink-0 pt-1">
-                              {item.tag}
-                            </span>
-                          </Link>
-                        );
-                      })}
-                    </div>
+                            <div className="text-[11.5px] text-[#8a8275]">{item.desc}</div>
+                          </div>
+                          <span className="font-mono-x text-[9px] text-[#c9a961] pt-1 shrink-0">
+                            {item.tag}
+                          </span>
+                        </Link>
+                      ))}
                   </div>
                 </div>
               )}
@@ -359,24 +403,29 @@ const Header = ({ onOpenPalette }) => {
 
           {groups.careerItems.length > 0 && (
             <div
-              className="relative"
+              className="relative flex items-center"
               onMouseEnter={() => enterMenu("career")}
               onMouseLeave={leaveMenu}
             >
               <button
                 type="button"
-                aria-expanded={openMenu === "career"}
-                aria-haspopup="true"
-                onClick={() => setOpenMenu((m) => (m === "career" ? null : "career"))}
-                className={`inline-flex items-center gap-1.5 font-mono-x text-[11px] tracking-[0.22em] whitespace-nowrap transition-colors py-2 ${
-                  careerActive || openMenu === "career"
-                    ? "text-[#c9a961]"
-                    : "text-[#bdb6a5] hover:text-[#c9a961]"
+                onClick={() => goRoute("/service")}
+                aria-current={careerActive ? "page" : undefined}
+                className={`font-mono-x text-[11px] tracking-[0.22em] link-underline whitespace-nowrap transition-colors py-2 ${
+                  careerActive ? "text-[#c9a961]" : "text-[#bdb6a5] hover:text-[#c9a961]"
                 }`}
               >
-                <span>SERVICE &amp; CREDENTIALS</span>
+                SERVICE &amp; PRESS
+              </button>
+              <button
+                type="button"
+                aria-label="Service, Press and IMC submenu"
+                aria-expanded={openMenu === "career"}
+                onClick={() => setOpenMenu((m) => (m === "career" ? null : "career"))}
+                className="ml-1 p-1 text-[#8a8275] hover:text-[#c9a961] transition-colors"
+              >
                 <ChevronDown
-                  size={13}
+                  size={12}
                   className={`transition-transform duration-200 ${
                     openMenu === "career" ? "rotate-180 text-[#c9a961]" : ""
                   }`}
@@ -384,10 +433,10 @@ const Header = ({ onOpenPalette }) => {
               </button>
 
               {openMenu === "career" && (
-                <div className="absolute left-0 top-full pt-2 w-[340px] z-[70]">
+                <div className="absolute left-0 top-full pt-2 w-[330px] z-[70]">
                   <div className="bg-[#0e0e0e] border border-[#c9a961]/35 shadow-2xl shadow-black/90 p-2">
                     <div className="px-3 py-2 border-b border-white/10 font-mono-x text-[9px] tracking-[0.3em] text-[#8a8275]">
-                      SERVICE HISTORY, PRESS &amp; ACADEMICS
+                      SERVICE HISTORY, PRESS &amp; WVU IMC
                     </div>
                     <div className="py-1 space-y-0.5">
                       {groups.careerItems.map((item) => {
