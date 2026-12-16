@@ -7,6 +7,7 @@ import PageBanner from "../components/common/PageBanner";
 import LightboxModal from "../components/common/LightboxModal";
 import ResponsivePicture from "../components/common/ResponsivePicture";
 import CustomSectionList from "../components/common/CustomSectionList";
+import NextLayerBar from "../components/common/NextLayerBar";
 
 const StoryDetailView = ({ story }) => {
   const [lightboxIdx, setLightboxIdx] = useState(null);
@@ -222,7 +223,7 @@ const StoriesPage = () => {
 
       {/* Off-Duty & Community (LA Chargers 2021 + Pershing Hill Creating Smiles + any new off-duty) */}
       {offDuty.length > 0 && (
-        <section className="py-20 lg:py-24 bg-[#0c0c0c]">
+        <section className="py-16 lg:py-20 bg-[#0c0c0c]">
           <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
             <div className="flex items-center gap-4 mb-10 reveal">
               <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961] inline-flex items-center gap-2">
@@ -243,11 +244,12 @@ const StoriesPage = () => {
                     <ResponsivePicture
                       src={item.lead}
                       alt={item.title}
+                      loading="eager"
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="w-full h-full object-cover cine-img"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent" />
-                    <div className="absolute top-4 left-4 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] bg-[#0a0a0a]/80 border border-white/10 px-3 py-1">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-black/15 to-black/55" />
+                    <div className="absolute top-3 left-3 sm:top-4 sm:left-4 max-w-[calc(100%-1.5rem)] font-mono-x text-[9.5px] sm:text-[10px] tracking-[0.2em] text-[#c9a961] bg-[#0a0a0a]/90 backdrop-blur-sm border border-[#c9a961]/30 px-2.5 py-1">
                       {String(idx + 1).padStart(2, "0")} /{" "}
                       {String(item.eyebrow || "OFF-DUTY").toUpperCase()}
                     </div>
@@ -283,7 +285,7 @@ const StoriesPage = () => {
       )}
 
       {/* Field Stories Grid */}
-      <section className="py-20 lg:py-24 bg-[#0a0a0a] border-t border-white/5">
+      <section className="py-16 lg:py-20 bg-[#0a0a0a] border-t border-white/5">
         <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
           <div className="flex items-center gap-4 mb-10 reveal">
             <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">
@@ -292,52 +294,113 @@ const StoriesPage = () => {
             <span className="h-px flex-1 bg-white/10" />
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
-            {fieldStories.map((story, idx) => (
-              <Link
-                key={story.slug}
-                to={`/stories/${story.slug}`}
-                onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
-                className="group relative text-left bg-[#141414] border border-white/8 hover:border-[#c9a961]/60 transition-colors overflow-hidden flex flex-col"
-              >
-                <div className="relative aspect-[4/5] overflow-hidden bg-black">
-                  <img
-                    src={media(story.lead)}
-                    alt={story.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90 group-hover:opacity-95 transition" />
-                  <div className="absolute top-3 left-3 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961]">
-                    {String(idx + 1).padStart(2, "0")} / COLLECTION
-                  </div>
-                  <div className="absolute bottom-0 left-0 right-0 p-5">
-                    <h3 className="font-display text-xl lg:text-2xl text-[#f1ecdf] leading-tight tracking-tight">
-                      {story.title.split(":")[0]}
-                    </h3>
-                    {story.title.includes(":") && (
-                      <p className="font-mono-x text-[10px] tracking-[0.18em] text-[#bdb6a5] mt-1.5 leading-snug">
-                        {story.title.split(":").slice(1).join(":").trim().toUpperCase()}
-                      </p>
-                    )}
-                    <div className="mt-3 flex items-center justify-between">
-                      <span className="font-mono-x text-[10px] tracking-[0.3em] text-[#8a8275]">
-                        {(story.images || []).length} FRAMES
-                      </span>
-                      <ArrowUpRight
-                        size={14}
-                        className="text-[#c9a961] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                      />
-                    </div>
-                  </div>
+          {fieldStories.length % 3 === 1 && fieldStories[0] && (
+            <Link
+              to={`/stories/${fieldStories[0].slug}`}
+              onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+              className="group grid lg:grid-cols-12 bg-[#141414] border border-white/10 hover:border-[#c9a961]/60 transition-colors overflow-hidden mb-5 reveal"
+            >
+              <div className="lg:col-span-7 relative aspect-[16/10] overflow-hidden bg-black">
+                <img
+                  src={media(fieldStories[0].lead)}
+                  alt={fieldStories[0].title}
+                  loading="eager"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/45" />
+                <div className="absolute top-3 left-3 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] bg-[#0a0a0a]/85 backdrop-blur-sm border border-[#c9a961]/30 px-2.5 py-1">
+                  01 / FEATURED COLLECTION
                 </div>
-              </Link>
-            ))}
+              </div>
+              <div className="lg:col-span-5 p-7 lg:p-9 flex flex-col justify-between">
+                <div>
+                  <div className="font-mono-x text-[10px] tracking-[0.22em] text-[#8a8275] mb-3">
+                    {String(fieldStories[0].subtitle || "OPERATIONAL FIELD ESSAY").toUpperCase()}
+                  </div>
+                  <h3 className="font-display text-3xl lg:text-4xl text-[#f1ecdf] group-hover:text-[#c9a961] transition-colors leading-tight mb-4">
+                    {fieldStories[0].title}
+                  </h3>
+                  {fieldStories[0].paragraphs?.[0] && (
+                    <p className="text-sm text-[#bdb6a5] leading-relaxed line-clamp-4">
+                      {fieldStories[0].paragraphs[0]}
+                    </p>
+                  )}
+                </div>
+                <div className="mt-6 pt-4 border-t border-white/8 flex items-center justify-between font-mono-x text-[10px] tracking-[0.25em]">
+                  <span className="text-[#8a8275]">
+                    {(fieldStories[0].images || []).length} FRAMES
+                  </span>
+                  <span className="text-[#c9a961] inline-flex items-center gap-1">
+                    OPEN COLLECTION <ArrowUpRight size={13} />
+                  </span>
+                </div>
+              </div>
+            </Link>
+          )}
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
+            {(fieldStories.length % 3 === 1 ? fieldStories.slice(1) : fieldStories).map(
+              (story, idx) => {
+                const displayIdx = fieldStories.length % 3 === 1 ? idx + 2 : idx + 1;
+                return (
+                  <Link
+                    key={story.slug}
+                    to={`/stories/${story.slug}`}
+                    onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+                    className="group relative text-left bg-[#141414] border border-white/8 hover:border-[#c9a961]/60 transition-colors overflow-hidden flex flex-col"
+                  >
+                    <div className="relative aspect-[4/5] overflow-hidden bg-black">
+                      <img
+                        src={media(story.lead)}
+                        alt={story.title}
+                        loading={idx < 3 ? "eager" : "lazy"}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/35 to-black/55 opacity-95 transition" />
+                      <div className="absolute top-3 left-3 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] bg-[#0a0a0a]/85 backdrop-blur-sm border border-[#c9a961]/25 px-2.5 py-1">
+                        {String(displayIdx).padStart(2, "0")} / COLLECTION
+                      </div>
+                      <div className="absolute bottom-0 left-0 right-0 p-5">
+                        <h3 className="font-display text-xl lg:text-2xl text-[#f1ecdf] leading-tight tracking-tight">
+                          {story.title.split(":")[0]}
+                        </h3>
+                        {story.title.includes(":") && (
+                          <p className="font-mono-x text-[10px] tracking-[0.18em] text-[#bdb6a5] mt-1.5 leading-snug">
+                            {story.title.split(":").slice(1).join(":").trim().toUpperCase()}
+                          </p>
+                        )}
+                        <div className="mt-3 flex items-center justify-between">
+                          <span className="font-mono-x text-[10px] tracking-[0.3em] text-[#8a8275]">
+                            {(story.images || []).length} FRAMES
+                          </span>
+                          <ArrowUpRight
+                            size={14}
+                            className="text-[#c9a961] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </Link>
+                );
+              }
+            )}
           </div>
         </div>
       </section>
 
       <CustomSectionList placement="stories" />
+      <NextLayerBar
+        prev={{
+          path: "/work",
+          title: "Visual Archive & Capabilities",
+          subtitle: "DVIDS photos, video, graphics & news"
+        }}
+        next={{
+          path: "/service",
+          title: "Service & Field Map",
+          subtitle: "Operational footprint & assignment record"
+        }}
+      />
     </>
   );
 };

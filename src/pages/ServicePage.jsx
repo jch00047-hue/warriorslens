@@ -4,6 +4,7 @@ import PageBanner from "../components/common/PageBanner";
 import FieldMap from "../components/FieldMap";
 import Experience from "../components/Experience";
 import CustomSectionList from "../components/common/CustomSectionList";
+import NextLayerBar from "../components/common/NextLayerBar";
 
 const ServicePage = () => {
   const { experience, map, site } = useContent();
@@ -18,8 +19,20 @@ const ServicePage = () => {
         meta={`${(map?.waypoints || []).length} WAYPOINTS · ${(experience?.entries || []).length} POSTINGS`}
       />
       <FieldMap />
-      <Experience defaultOpen />
+      <Experience alwaysOpen />
       <CustomSectionList placement="service" />
+      <NextLayerBar
+        prev={{
+          path: "/stories",
+          title: "Stories & Off-Duty",
+          subtitle: "Field essays, LA Chargers 2021 & Creating Smiles"
+        }}
+        next={{
+          path: "/press",
+          title: "Press & Circulation",
+          subtitle: "55 verified DoD & international media uses"
+        }}
+      />
     </>
   );
 };

@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { ArrowDownRight, Crosshair } from "lucide-react";
 import { useContent } from "../data/ContentProvider";
 import { media } from "../data/content";
@@ -60,7 +61,16 @@ const AnimatedStat = ({ value, label }) => {
 
 const Hero = () => {
   const { site, hero } = useContent();
-  const go = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  const navigate = useNavigate();
+  const go = (id, fallbackRoute) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    } else if (fallbackRoute) {
+      navigate(fallbackRoute);
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+  };
 
   const frames = useMemo(() => {
     const visible = (hero.frames || []).filter((f) => !f.hidden && f.src);
@@ -188,7 +198,7 @@ const Hero = () => {
           <div className="lg:col-span-7 flex flex-col sm:flex-row sm:items-end sm:justify-end gap-6 pointer-events-auto">
             <button
               type="button"
-              onClick={() => go("work")}
+              onClick={() => go("work", "/work")}
               className="group inline-flex items-center gap-3 font-display tracking-[0.25em] text-sm text-[#0a0a0a] bg-[#c9a961] hover:bg-[#d8b86b] px-7 h-12"
             >
               VIEW THE WORK
@@ -199,7 +209,7 @@ const Hero = () => {
             </button>
             <button
               type="button"
-              onClick={() => go("contact")}
+              onClick={() => go("contact", "/contact")}
               className="font-display tracking-[0.25em] text-sm text-[#e9e3d6] border border-[#e9e3d6]/40 hover:border-[#c9a961] hover:text-[#c9a961] px-7 h-12"
             >
               REQUEST SUPPORT

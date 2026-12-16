@@ -46,7 +46,7 @@ const About = () => {
                     MOS LINEAGE
                   </span>
                   <span className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">
-                    13 YRS · {lineage.length} SPECIALTIES
+                    {Math.max(13, new Date().getFullYear() - 2013)} YRS · {lineage.length} SPECIALTIES
                   </span>
                 </div>
                 <ol className="space-y-2.5">

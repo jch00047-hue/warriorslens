@@ -104,11 +104,11 @@ const HomePage = () => {
                     <img
                       src={media(item.lead)}
                       alt={item.title}
-                      loading="lazy"
+                      loading="eager"
                       className="w-full h-full object-cover cine-img"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent" />
-                    <div className="absolute top-4 left-4 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] bg-[#0a0a0a]/80 border border-white/10 px-3 py-1">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-black/15 to-black/50" />
+                    <div className="absolute top-3 left-3 sm:top-4 sm:left-4 max-w-[calc(100%-1.5rem)] font-mono-x text-[9.5px] sm:text-[10px] tracking-[0.2em] text-[#c9a961] bg-[#0a0a0a]/90 backdrop-blur-sm border border-[#c9a961]/30 px-2.5 py-1">
                       {String(item.eyebrow || "OFF-DUTY").toUpperCase()}
                     </div>
                   </div>

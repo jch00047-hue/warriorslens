@@ -14,12 +14,13 @@ export const ContentProvider = ({ children }) => {
   useEffect(() => {
     let cancelled = false;
     const entries = Object.entries(CONTENT_ENDPOINTS);
+    const cacheBust = Date.now();
     const loadAll = async () => {
       const results = await Promise.all(
         entries.map(async ([, file]) => {
           try {
-            const res = await fetch(`${PUBLIC_ROOT}/content/${file}`, {
-              cache: "no-cache"
+            const res = await fetch(`${PUBLIC_ROOT}/content/${file}?v=${cacheBust}`, {
+              cache: "no-store"
             });
             if (!res.ok) return null;
             return await res.json();

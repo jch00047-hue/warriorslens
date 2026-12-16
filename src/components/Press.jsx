@@ -162,12 +162,12 @@ const PressCharts = ({ items, onCategoryClick }) => {
   );
 };
 
-const Press = () => {
+const Press = ({ embedded = false }) => {
   const { press, site } = useContent();
   const num = "01";
   const items = useMemo(() => press?.items || [], [press?.items]);
 
-  const [activeCat, setActiveCat] = useState(null);
+  const [activeCat, setActiveCat] = useState(embedded ? "All" : null);
   const [query, setQuery] = useState("");
 
   const effectiveCat = query.trim() ? activeCat || "All" : activeCat;
@@ -211,31 +211,36 @@ const Press = () => {
   const head = titleWords.join(" ");
 
   return (
-    <section id="press" className="relative py-24 lg:py-32 bg-[#0a0a0a] border-t border-white/5">
+    <section
+      id="press"
+      className={`relative ${embedded ? "py-12 lg:py-16" : "py-24 lg:py-32 border-t border-white/5"} bg-[#0a0a0a]`}
+    >
       <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
-        <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
-          <div className="lg:col-span-7">
-            <div className="flex items-center gap-4 mb-5">
-              <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">
-                {num} / {String(press?.eyebrow || "PRESS").toUpperCase()}
-              </span>
-              <span className="h-px flex-1 bg-white/10" />
+        {!embedded && (
+          <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
+            <div className="lg:col-span-7">
+              <div className="flex items-center gap-4 mb-5">
+                <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">
+                  {num} / {String(press?.eyebrow || "PRESS").toUpperCase()}
+                </span>
+                <span className="h-px flex-1 bg-white/10" />
+              </div>
+              <div className="font-display text-[#c9a961] text-lg tracking-[0.18em] mb-3">
+                FEATURED IN PRINT, POLICY &amp; INTERNATIONAL MEDIA
+              </div>
+              <h2 className="font-display text-5xl lg:text-7xl leading-[0.92] tracking-tight text-[#f1ecdf]">
+                {head} <span className="italic font-light text-[#c9a961]">{tail}</span>
+              </h2>
             </div>
-            <div className="font-display text-[#c9a961] text-lg tracking-[0.18em] mb-3">
-              FEATURED IN PRINT, POLICY &amp; INTERNATIONAL MEDIA
-            </div>
-            <h2 className="font-display text-5xl lg:text-7xl leading-[0.92] tracking-tight text-[#f1ecdf]">
-              {head} <span className="italic font-light text-[#c9a961]">{tail}</span>
-            </h2>
-          </div>
 
-          <div className="lg:col-span-5 lg:pt-6">
-            <div className="inline-flex items-center gap-2 px-3 h-7 border border-[#c9a961]/40 text-[#c9a961] font-mono-x text-[10px] tracking-[0.25em] mb-4">
-              <Newspaper size={12} /> {items.length} VERIFIED USES
+            <div className="lg:col-span-5 lg:pt-6">
+              <div className="inline-flex items-center gap-2 px-3 h-7 border border-[#c9a961]/40 text-[#c9a961] font-mono-x text-[10px] tracking-[0.25em] mb-4">
+                <Newspaper size={12} /> {items.length} VERIFIED USES
+              </div>
+              <p className="text-[#bdb6a5] leading-relaxed text-[15px]">{press?.subtitle}</p>
             </div>
-            <p className="text-[#bdb6a5] leading-relaxed text-[15px]">{press?.subtitle}</p>
           </div>
-        </div>
+        )}
 
         <div className="flex flex-col lg:flex-row gap-4 lg:items-center justify-between mb-10 reveal">
           <div className="flex flex-wrap gap-2">

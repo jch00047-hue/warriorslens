@@ -5,7 +5,42 @@ import { media } from "../data/content";
 
 const fileExt = (file) => (file ? file.split(".").pop().toUpperCase() : "DOC");
 
-const Coursework = () => {
+const CourseworkCard = ({ item, idx }) => {
+  const isSlides =
+    item.file &&
+    (item.file.toLowerCase().endsWith(".pptx") || item.file.toLowerCase().endsWith(".ppt"));
+  const Icon = isSlides ? Presentation : FileText;
+  return (
+    <a
+      href={media(item.file)}
+      download
+      className="group relative flex flex-col bg-[#141414] border border-white/8 hover:border-[#c9a961]/60 transition-colors p-6 lg:p-7"
+    >
+      <div className="flex items-center justify-between gap-2 mb-4">
+        <div className="font-mono-x text-[10px] tracking-[0.22em] text-[#c9a961]">
+          {String(idx + 1).padStart(2, "0")} • {item.course} • {String(item.unit || "").toUpperCase()}
+        </div>
+        <span className="font-mono-x text-[9px] tracking-[0.25em] text-[#8a8275] shrink-0">
+          {item.year}
+        </span>
+      </div>
+      <h3 className="font-display text-xl lg:text-2xl text-[#f1ecdf] leading-snug mb-3 group-hover:text-[#c9a961] transition-colors">
+        {item.title}
+      </h3>
+      <p className="text-[#bdb6a5] text-[14px] leading-relaxed flex-1">{item.summary}</p>
+      <div className="mt-5 pt-4 border-t border-white/8 flex items-center justify-between">
+        <span className="inline-flex items-center gap-2 font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275] group-hover:text-[#c9a961]">
+          <Icon size={13} /> {fileExt(item.file)}
+        </span>
+        <span className="inline-flex items-center gap-2 font-mono-x text-[10px] tracking-[0.25em] text-[#bdb6a5] group-hover:text-[#c9a961]">
+          DOWNLOAD <Download size={12} />
+        </span>
+      </div>
+    </a>
+  );
+};
+
+const Coursework = ({ embedded = false }) => {
   const { coursework } = useContent();
   const num = "02";
   const [filter, setFilter] = useState("All");
@@ -15,8 +50,16 @@ const Coursework = () => {
     return filter === "All" ? all : all.filter((item) => item.tag === filter);
   }, [filter, coursework?.items]);
 
+  // Avoid an empty 1-card orphan slot when count % 3 === 2 on 3-column desktop
+  const splitPair = items.length >= 5 && items.length % 3 === 2;
+  const topPair = splitPair ? items.slice(0, 2) : [];
+  const gridRest = splitPair ? items.slice(2) : items;
+
   return (
-    <section id="coursework" className="relative py-24 lg:py-32 bg-[#0e0e0e]">
+    <section
+      id="coursework"
+      className={`relative ${embedded ? "py-12 lg:py-16" : "py-20 lg:py-24"} bg-[#0e0e0e] border-t border-white/5`}
+    >
       <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
         <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
           <div className="lg:col-span-7">
@@ -87,46 +130,22 @@ const Coursework = () => {
           </span>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5 reveal">
-          {items.map((item, idx) => {
-            const isSlides =
-              item.file &&
-              (item.file.toLowerCase().endsWith(".pptx") ||
-                item.file.toLowerCase().endsWith(".ppt"));
-            const Icon = isSlides ? Presentation : FileText;
-            return (
-              <a
-                key={item.id}
-                href={media(item.file)}
-                download
-                className="group relative flex flex-col bg-[#141414] border border-white/8 hover:border-[#c9a961]/60 transition-colors p-6 lg:p-7"
-              >
-                <div className="flex items-center justify-between mb-4">
-                  <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961]">
-                    {String(idx + 1).padStart(2, "0")} • {item.course} •{" "}
-                    {String(item.unit || "").toUpperCase()}
-                  </div>
-                  <span className="font-mono-x text-[9px] tracking-[0.25em] text-[#8a8275]">
-                    {item.year}
-                  </span>
-                </div>
-                <h3 className="font-display text-xl lg:text-2xl text-[#f1ecdf] leading-snug mb-3 group-hover:text-[#c9a961] transition-colors">
-                  {item.title}
-                </h3>
-                <p className="text-[#bdb6a5] text-[14px] leading-relaxed flex-1">
-                  {item.summary}
-                </p>
-                <div className="mt-5 pt-4 border-t border-white/8 flex items-center justify-between">
-                  <span className="inline-flex items-center gap-2 font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275] group-hover:text-[#c9a961]">
-                    <Icon size={13} /> {fileExt(item.file)}
-                  </span>
-                  <span className="inline-flex items-center gap-2 font-mono-x text-[10px] tracking-[0.25em] text-[#bdb6a5] group-hover:text-[#c9a961]">
-                    DOWNLOAD <Download size={12} />
-                  </span>
-                </div>
-              </a>
-            );
-          })}
+        {topPair.length > 0 && (
+          <div className="grid md:grid-cols-2 gap-4 lg:gap-5 mb-4 lg:mb-5 reveal">
+            {topPair.map((item, idx) => (
+              <CourseworkCard key={item.id} item={item} idx={idx} />
+            ))}
+          </div>
+        )}
+
+        <div
+          className={`grid md:grid-cols-2 ${
+            gridRest.length === 2 ? "" : "lg:grid-cols-3"
+          } gap-4 lg:gap-5 reveal`}
+        >
+          {gridRest.map((item, idx) => (
+            <CourseworkCard key={item.id} item={item} idx={topPair.length + idx} />
+          ))}
         </div>
       </div>
     </section>

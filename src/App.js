@@ -47,21 +47,41 @@ const AppShell = () => {
 
   // Reveal-on-scroll observer across route mounts and lazy sections
   useEffect(() => {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("in");
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08 }
-    );
+    const revealVisible = () => {
+      const cutoff = window.innerHeight + 160;
+      document.querySelectorAll(".reveal:not(.in)").forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= cutoff) {
+          el.classList.add("in");
+        }
+      });
+    };
+
+    const io =
+      "IntersectionObserver" in window
+        ? new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("in");
+                  io.unobserve(entry.target);
+                }
+              });
+            },
+            { rootMargin: "220px 0px", threshold: 0 }
+          )
+        : null;
 
     const observeInside = (root) => {
+      const cutoff = window.innerHeight + 160;
       root?.querySelectorAll?.(".reveal").forEach((el) => {
-        if (!el.classList.contains("in") && !el.dataset.revealObserved) {
+        if (el.classList.contains("in")) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= cutoff || !io) {
+          el.classList.add("in");
+          return;
+        }
+        if (!el.dataset.revealObserved) {
           el.dataset.revealObserved = "1";
           io.observe(el);
         }
@@ -69,6 +89,7 @@ const AppShell = () => {
     };
 
     observeInside(document);
+    requestAnimationFrame(revealVisible);
 
     const mo = new MutationObserver((mutations) => {
       mutations.forEach((m) => {
@@ -79,8 +100,19 @@ const AppShell = () => {
     });
     mo.observe(document.body, { childList: true, subtree: true });
 
+    window.addEventListener("scroll", revealVisible, { passive: true });
+    window.addEventListener("resize", revealVisible, { passive: true });
+
+    // Safety fallback so scrolled/dynamic blocks never stay stuck hidden
+    const fallbackTimer = setTimeout(() => {
+      document.querySelectorAll(".reveal:not(.in)").forEach((el) => el.classList.add("in"));
+    }, 900);
+
     return () => {
-      io.disconnect();
+      clearTimeout(fallbackTimer);
+      window.removeEventListener("scroll", revealVisible);
+      window.removeEventListener("resize", revealVisible);
+      io?.disconnect();
       mo.disconnect();
     };
   }, [location.pathname]);

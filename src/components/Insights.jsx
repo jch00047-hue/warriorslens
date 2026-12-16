@@ -4,7 +4,7 @@ import { useContent } from "../data/ContentProvider";
 
 const ICONS = [Target, Briefcase, Film];
 
-const Insights = () => {
+const Insights = ({ embedded = false }) => {
   const { insights } = useContent();
   const num = "01";
   const campaigns = insights?.campaigns || [];
@@ -13,35 +13,51 @@ const Insights = () => {
   if (!campaigns.length) return null;
 
   return (
-    <section id="insights" className="relative py-20 lg:py-28 bg-[#0a0a0a]">
+    <section
+      id="insights"
+      className={`relative ${embedded ? "py-12 lg:py-16" : "py-20 lg:py-24"} bg-[#0a0a0a]`}
+    >
       <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
-        <div className="flex items-center gap-4 mb-10 lg:mb-14 reveal">
-          <span className="font-mono-x text-[10px] tracking-[0.35em] text-[#c9a961]">
-            {num} / {String(insights?.eyebrow || "STRATEGY · APPLIED COURSEWORK").toUpperCase()}
-          </span>
-          <span className="h-px flex-1 bg-white/10" />
-          <span className="font-mono-x text-[10px] tracking-[0.35em] text-[#8a8275]">
-            STRATEGY · APPLIED COURSEWORK
-          </span>
-        </div>
+        {!embedded && (
+          <>
+            <div className="flex flex-wrap items-center justify-between gap-3 mb-10 reveal">
+              <span className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961]">
+                {num} / {String(insights?.eyebrow || "IMC STRATEGY & CAMPAIGNS").toUpperCase()}
+              </span>
+              <span className="hidden sm:inline-block h-px flex-1 bg-white/10" />
+              <span className="font-mono-x text-[10px] tracking-[0.28em] text-[#8a8275]">
+                WVU GRADUATE STRATEGY
+              </span>
+            </div>
 
-        <div className="grid lg:grid-cols-12 gap-10 mb-12 reveal">
-          <div className="lg:col-span-7">
-            <div className="font-display text-[#c9a961] text-base tracking-[0.22em] mb-4">
-              IMC STRATEGY &amp; CAMPAIGNS
+            <div className="grid lg:grid-cols-12 gap-8 mb-12 reveal">
+              <div className="lg:col-span-7">
+                <h2 className="font-display text-5xl lg:text-7xl leading-[0.95] tracking-tight text-[#f1ecdf]">
+                  Audience research, brand positioning,{" "}
+                  <span className="italic font-light text-[#c9a961]">deployed.</span>
+                </h2>
+              </div>
+              <div className="lg:col-span-5 lg:pt-3">
+                <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961] mb-3">
+                  {String(insights?.kicker || "").toUpperCase()}
+                </div>
+                <p className="text-[#bdb6a5] leading-relaxed text-[15px]">{insights?.intro}</p>
+              </div>
             </div>
-            <h2 className="font-display text-5xl lg:text-7xl leading-[0.95] tracking-tight text-[#f1ecdf]">
-              Audience research, brand positioning,{" "}
-              <span className="italic font-light text-[#c9a961]">deployed.</span>
-            </h2>
+          </>
+        )}
+
+        {embedded && (
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-8 reveal">
+            <span className="font-mono-x text-[10px] tracking-[0.28em] text-[#c9a961]">
+              {campaigns.length} APPLIED CAMPAIGNS
+            </span>
+            <span className="hidden sm:inline-block h-px flex-1 bg-white/10" />
+            <span className="font-mono-x text-[10px] tracking-[0.25em] text-[#8a8275]">
+              {String(insights?.kicker || "WVU — IMC").toUpperCase()}
+            </span>
           </div>
-          <div className="lg:col-span-5 lg:pt-6">
-            <div className="font-mono-x text-[10px] tracking-[0.3em] text-[#c9a961] mb-4">
-              {String(insights?.kicker || "").toUpperCase()}
-            </div>
-            <p className="text-[#bdb6a5] leading-relaxed text-[15px]">{insights?.intro}</p>
-          </div>
-        </div>
+        )}
 
         <div className="grid lg:grid-cols-3 gap-4 lg:gap-5 reveal">
           {campaigns.map((camp, idx) => {
@@ -103,7 +119,7 @@ const Insights = () => {
         </div>
 
         {advantage && (
-          <div className="mt-16 lg:mt-20 grid lg:grid-cols-12 gap-10 items-start reveal">
+          <div className="mt-12 lg:mt-16 pt-10 border-t border-white/10 grid lg:grid-cols-12 gap-8 items-start reveal">
             <div className="lg:col-span-5">
               <div className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961] mb-4">
                 POSITIONING STATEMENT

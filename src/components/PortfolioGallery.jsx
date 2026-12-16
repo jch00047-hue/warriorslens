@@ -34,7 +34,7 @@ const ArchiveCardContent = ({ p, idx }) => (
     <img
       src={media(p.src)}
       alt={p.title}
-      loading="lazy"
+      loading={idx < 4 ? "eager" : "lazy"}
       className="absolute inset-0 w-full h-full object-cover cine-img"
     />
     <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/30 to-transparent opacity-90 group-hover:opacity-100" />
@@ -62,7 +62,7 @@ const ArchiveCardContent = ({ p, idx }) => (
   </>
 );
 
-const PortfolioGallery = ({ featuredOnly = false }) => {
+const PortfolioGallery = ({ featuredOnly = false, embedded = false }) => {
   const { work } = useContent();
   const num = "01";
   const allProjects = useMemo(() => work?.projects || [], [work?.projects]);
@@ -122,24 +122,29 @@ const PortfolioGallery = ({ featuredOnly = false }) => {
   };
 
   return (
-    <section id="work" className="py-20 lg:py-24 bg-[#0a0a0a]">
+    <section
+      id="work"
+      className={`${embedded ? "py-12 lg:py-16" : "py-20 lg:py-24"} bg-[#0a0a0a]`}
+    >
       <div className="max-w-[1500px] mx-auto px-6 lg:px-10">
-        <div className="flex items-end justify-between gap-6 mb-10 reveal">
-          <div>
-            <div className="flex items-center gap-4 mb-5">
-              <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">
-                {num} / SELECTED WORK
-              </span>
+        {!embedded && (
+          <div className="flex items-end justify-between gap-6 mb-10 reveal">
+            <div>
+              <div className="flex items-center gap-4 mb-5">
+                <span className="font-mono-x text-[11px] tracking-[0.3em] text-[#c9a961]">
+                  {num} / SELECTED WORK
+                </span>
+              </div>
+              <h2 className="font-display text-5xl lg:text-7xl leading-[0.95] text-[#f1ecdf] tracking-tight">
+                Operational <br className="hidden sm:block" />
+                <span className="italic font-light text-[#c9a961]">archive.</span>
+              </h2>
             </div>
-            <h2 className="font-display text-5xl lg:text-7xl leading-[0.95] text-[#f1ecdf] tracking-tight">
-              Operational <br className="hidden sm:block" />
-              <span className="italic font-light text-[#c9a961]">archive.</span>
-            </h2>
+            <p className="hidden md:block max-w-sm text-sm text-[#8a8275] leading-relaxed">
+              DVIDS-released photos, video, graphics, and news — plus original Pershing Hill volunteer frames. Every operational asset links directly to its DVIDS record with caption, date, location, and unit preserved as released.
+            </p>
           </div>
-          <p className="hidden md:block max-w-sm text-sm text-[#8a8275] leading-relaxed">
-            DVIDS-released photos, video, graphics, and news — plus original Pershing Hill volunteer frames. Every operational asset links directly to its DVIDS record with caption, date, location, and unit preserved as released.
-          </p>
-        </div>
+        )}
 
         {/* Featured showcase */}
         {currentFeatured && (
@@ -237,8 +242,16 @@ const PortfolioGallery = ({ featuredOnly = false }) => {
               </div>
             </div>
 
-            <div className="lg:col-span-12 grid grid-cols-5 border-t border-white/10">
-              {featured.map((item, idx) => (
+            <div
+              className={`lg:col-span-12 grid border-t border-white/10 ${
+                featured.slice(0, 9).length === 9
+                  ? "grid-cols-3 lg:grid-cols-9"
+                  : featured.slice(0, 9).length === 4
+                    ? "grid-cols-2 sm:grid-cols-4"
+                    : "grid-cols-3 sm:grid-cols-5"
+              }`}
+            >
+              {featured.slice(0, 9).map((item, idx) => (
                 <button
                   key={item.id}
                   type="button"
