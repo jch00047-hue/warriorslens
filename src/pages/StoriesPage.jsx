@@ -435,7 +435,7 @@ const StoriesPage = () => {
                       </h3>
                       {story.paragraphs?.[0] && (
                         <p className="text-sm text-[#bdb6a5] leading-relaxed line-clamp-3">
-                          {story.paragraphs[0]}
+                          {story.paragraphs[0].replace(/^Description:\s*/i, "")}
                         </p>
                       )}
                     </div>
@@ -476,7 +476,6 @@ const StoriesPage = () => {
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                       style={{ objectPosition: "center 22%" }}
                     />
-                      />
                       <div className="absolute inset-0 bg-gradient-to-t from-black via-black/35 to-black/55 opacity-95 transition" />
                       <div className="absolute top-3 left-3 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] bg-[#0a0a0a]/85 backdrop-blur-sm border border-[#c9a961]/25 px-2.5 py-1">
                         {String(displayIdx).padStart(2, "0")} / COLLECTION
