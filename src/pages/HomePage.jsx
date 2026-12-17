@@ -9,6 +9,7 @@ import About from "../components/About";
 import PortfolioGallery from "../components/PortfolioGallery";
 import Contact from "../components/Contact";
 import CustomSectionList from "../components/common/CustomSectionList";
+import FindOutMoreTabs from "../components/common/FindOutMoreTabs";
 
 const HomePage = () => {
   const { homeBlocks, stories, work, press, coursework, experience, journal } = useContent();
@@ -68,6 +69,10 @@ const HomePage = () => {
     <>
       {homeBlocks?.showHero !== false && <Hero />}
       {homeBlocks?.showMarquee !== false && <Marquee />}
+      <FindOutMoreTabs
+        prompt="FIND OUT MORE"
+        subtitle="Jump directly to archive frames, Fort Bliss 2026, LA Chargers 2021, press & blog"
+      />
       {homeBlocks?.showAbout !== false && <About />}
       {homeBlocks?.showFeaturedWork !== false && <PortfolioGallery featuredOnly />}
 

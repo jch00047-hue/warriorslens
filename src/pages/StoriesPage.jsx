@@ -8,6 +8,7 @@ import LightboxModal from "../components/common/LightboxModal";
 import ResponsivePicture from "../components/common/ResponsivePicture";
 import CustomSectionList from "../components/common/CustomSectionList";
 import NextLayerBar from "../components/common/NextLayerBar";
+import FindOutMoreTabs from "../components/common/FindOutMoreTabs";
 
 const StoryDetailView = ({ story }) => {
   const [lightboxIdx, setLightboxIdx] = useState(null);
@@ -24,7 +25,8 @@ const StoryDetailView = ({ story }) => {
   );
 
   return (
-    <section className="pt-32 lg:pt-40 pb-24 bg-[#0a0a0a]">
+    <>
+      <section className="pt-32 lg:pt-40 pb-16 lg:pb-20 bg-[#0a0a0a]">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
         <Link
           to="/stories"
@@ -240,7 +242,12 @@ const StoryDetailView = ({ story }) => {
         onIndexChange={setLightboxIdx}
         footerNote={story.title.split(":")[0].toUpperCase()}
       />
-    </section>
+      </section>
+      <FindOutMoreTabs
+        prompt="FIND OUT MORE"
+        subtitle="Browse other stories, LA Chargers 2021, archive frames & field notes"
+      />
+    </>
   );
 };
 

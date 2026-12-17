@@ -16,6 +16,7 @@ import PageBanner from "../components/common/PageBanner";
 import Journal from "../components/Journal";
 import CustomSectionList from "../components/common/CustomSectionList";
 import NextLayerBar from "../components/common/NextLayerBar";
+import FindOutMoreTabs from "../components/common/FindOutMoreTabs";
 
 const estimateReadMinutes = (post) => {
   const words = paragraphsOf(post).join(" ").trim().split(/\s+/).filter(Boolean).length;
@@ -63,8 +64,9 @@ const NotesPage = () => {
     };
 
     return (
-      <article className="pt-32 lg:pt-40 pb-24 bg-[#0a0a0a]">
-        <div className="max-w-3xl mx-auto px-6 lg:px-10">
+      <>
+        <article className="pt-32 lg:pt-40 pb-16 lg:pb-20 bg-[#0a0a0a]">
+          <div className="max-w-3xl mx-auto px-6 lg:px-10">
           <div className="flex items-center justify-between gap-4 mb-8">
             <Link
               to="/notes"
@@ -196,6 +198,11 @@ const NotesPage = () => {
           )}
         </div>
       </article>
+      <FindOutMoreTabs
+        prompt="FIND OUT MORE"
+        subtitle="Explore related galleries, Fort Bliss 2026 coverage, press & assignments"
+      />
+      </>
     );
   }
 
