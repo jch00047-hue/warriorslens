@@ -401,23 +401,81 @@ const StoriesPage = () => {
             </Link>
           )}
 
+          {fieldStories.length % 3 === 2 && fieldStories.length >= 2 && (
+            <div className="grid md:grid-cols-2 gap-5 mb-5 reveal">
+              {fieldStories.slice(0, 2).map((story, idx) => (
+                <Link
+                  key={story.slug}
+                  to={`/stories/${story.slug}`}
+                  onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+                  className="group bg-[#141414] border border-white/10 hover:border-[#c9a961]/60 transition-colors overflow-hidden flex flex-col"
+                >
+                  <div className="relative aspect-[16/10] overflow-hidden bg-black">
+                    <img
+                      src={media(story.lead)}
+                      alt={story.title}
+                      loading="eager"
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      style={{ objectPosition: "center 25%" }}
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/50" />
+                    <div className="absolute top-3 left-3 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] bg-[#0a0a0a]/85 backdrop-blur-sm border border-[#c9a961]/30 px-2.5 py-1">
+                      {String(idx + 1).padStart(2, "0")} / FEATURED COLLECTION
+                    </div>
+                  </div>
+                  <div className="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                      <div className="font-mono-x text-[10px] tracking-[0.2em] text-[#8a8275] mb-2">
+                        {String(story.subtitle || "OPERATIONAL FIELD ESSAY")
+                          .replace(/^Description:\s*/i, "")
+                          .toUpperCase()}
+                      </div>
+                      <h3 className="font-display text-2xl lg:text-3xl text-[#f1ecdf] group-hover:text-[#c9a961] transition-colors leading-tight mb-3">
+                        {story.title}
+                      </h3>
+                      {story.paragraphs?.[0] && (
+                        <p className="text-sm text-[#bdb6a5] leading-relaxed line-clamp-3">
+                          {story.paragraphs[0]}
+                        </p>
+                      )}
+                    </div>
+                    <div className="mt-5 pt-4 border-t border-white/8 flex items-center justify-between font-mono-x text-[10px] tracking-[0.25em]">
+                      <span className="text-[#8a8275]">{(story.images || []).length} FRAMES</span>
+                      <span className="text-[#c9a961] inline-flex items-center gap-1">
+                        OPEN COLLECTION <ArrowUpRight size={13} />
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          )}
+
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
-            {(fieldStories.length % 3 === 1 ? fieldStories.slice(1) : fieldStories).map(
-              (story, idx) => {
-                const displayIdx = fieldStories.length % 3 === 1 ? idx + 2 : idx + 1;
-                return (
-                  <Link
-                    key={story.slug}
-                    to={`/stories/${story.slug}`}
-                    onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
-                    className="group relative text-left bg-[#141414] border border-white/8 hover:border-[#c9a961]/60 transition-colors overflow-hidden flex flex-col"
-                  >
-                    <div className="relative aspect-[4/5] overflow-hidden bg-black">
-                      <img
-                        src={media(story.lead)}
-                        alt={story.title}
-                        loading={idx < 3 ? "eager" : "lazy"}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            {(fieldStories.length % 3 === 1
+              ? fieldStories.slice(1)
+              : fieldStories.length % 3 === 2
+                ? fieldStories.slice(2)
+                : fieldStories
+            ).map((story, idx) => {
+              const offset =
+                fieldStories.length % 3 === 1 ? 2 : fieldStories.length % 3 === 2 ? 3 : 1;
+              const displayIdx = idx + offset;
+              return (
+                <Link
+                  key={story.slug}
+                  to={`/stories/${story.slug}`}
+                  onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}
+                  className="group relative text-left bg-[#141414] border border-white/8 hover:border-[#c9a961]/60 transition-colors overflow-hidden flex flex-col"
+                >
+                  <div className="relative aspect-[4/5] overflow-hidden bg-black">
+                    <img
+                      src={media(story.lead)}
+                      alt={story.title}
+                      loading={idx < 3 ? "eager" : "lazy"}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      style={{ objectPosition: "center 22%" }}
+                    />
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black via-black/35 to-black/55 opacity-95 transition" />
                       <div className="absolute top-3 left-3 font-mono-x text-[10px] tracking-[0.25em] text-[#c9a961] bg-[#0a0a0a]/85 backdrop-blur-sm border border-[#c9a961]/25 px-2.5 py-1">

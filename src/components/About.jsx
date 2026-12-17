@@ -4,9 +4,12 @@ import { useContent } from "../data/ContentProvider";
 import { media } from "../data/content";
 
 const About = () => {
-  const { about, site } = useContent();
+  const { about, site, hero, press } = useContent();
   const num = "01";
   const lineage = about.lineage || [];
+  const dvidsCount =
+    (hero?.stats || []).find((s) => /dvids/i.test(s.label || ""))?.value || "583";
+  const pressCount = (press?.items || []).length || 55;
 
   return (
     <section id="about" className="relative py-20 lg:py-28">
@@ -115,7 +118,7 @@ const About = () => {
                     DVIDS ARCHIVE
                   </dt>
                   <dd className="text-[#e9e3d6] mt-0.5">
-                    483+ released DoD assets · 55+ press publications
+                    {dvidsCount}+ released DoD assets · {pressCount}+ press publications
                   </dd>
                 </div>
               </dl>

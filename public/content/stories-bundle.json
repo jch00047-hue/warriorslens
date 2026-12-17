@@ -5,6 +5,64 @@
   "intro": "Editorial field collections from deployments and coalition training, alongside off-duty sports documentary work (LA Chargers 2021) and community projects (Pershing Hill Elementary).",
   "items": [
     {
+      "_file": "5th-armored-brigade-fort-bliss-2026.json",
+      "slug": "5th-armored-brigade-fort-bliss-2026",
+      "title": "Dagger Brigade in Motion: 5th Armored Brigade & Pershing Cup",
+      "subtitle": "5th Armored Brigade (First Army Division West) • Fort Bliss, TX & McGregor Range, N.M.",
+      "group": "field",
+      "order": 0,
+      "published": true,
+      "featuredOnHome": false,
+      "eyebrow": "FIELD STORY · FORT BLISS 2026",
+      "date": "July — October 2026",
+      "location": "Fort Bliss, TX & McGregor Range, N.M.",
+      "role": "Public Affairs Mass Comm Specialist (46S)",
+      "url": "https://www.dvidshub.net/portfolio/1685082/julio-hernandez",
+      "lead": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10059023/1000w_q95.jpg",
+      "meta": [
+        {
+          "k": "UNIT",
+          "v": "5th Armored Brigade, First Army Div. West"
+        },
+        {
+          "k": "PERIOD",
+          "v": "July — October 2026"
+        },
+        {
+          "k": "LOCATION",
+          "v": "Fort Bliss, TX & McGregor Range, N.M."
+        },
+        {
+          "k": "DVIDS OUTPUT",
+          "v": "100 Products (91 Photos · 8 Videos · 1 Story)"
+        }
+      ],
+      "paragraphs": [
+        "Between July and October 2026, returning to Fort Bliss with the 5th Armored Brigade generated the first 100 DVIDS products of the assignment — 91 photographs, 8 videos, and 1 written feature spanning garrison heritage, command transitions, and high-tempo mobilization validation across McGregor Range Complex.",
+        "Coverage began in July with Col. Douglas Serie's retirement after 31 years of service and Col. Neil Hollenbeck assuming command of the Dagger Brigade, followed in August by Task Force Stallion and Task Force Kodiak celebrating the 362nd Regiment birthday at Biggs Park.",
+        "Later in August, the 2026 Gen. John J. Pershing Cup brought 23 teams and 46 Observer, Coach/Trainers to Fort Bliss and McGregor Range for four days of PT crucibles, balloon target-tracking live fire, unknown-distance rucking, competitor spotlights, and 8 B-roll and video packages.",
+        "Through September and October, documentation shifted back to core Dagger Brigade readiness: diagnostic Combat Fitness Testing, Table V convoy live-fire validations with mobilizing Army Reserve sustainment teams, and Super Surge 2026 National Guard crew-served M240B and Black Widow sUAS live-fire validations."
+      ],
+      "images": [
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10059023/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10059020/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10059561/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10059560/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2609/9973470/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2609/9973461/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2608/9884942/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2608/9886176/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2608/9884026/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2608/9886155/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2608/9883094/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2608/9857653/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2607/9833578/1000w_q95.jpg",
+        "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2607/9833605/1000w_q95.jpg"
+      ],
+      "quote": "Command presence on the firing line reinforces a culture of safety and combat readiness, demonstrating that personal protective equipment compliance and disciplined execution start at the top during high-risk mobilization validations.",
+      "quoteAttribution": "5th Armored Brigade • McGregor Range Validation"
+    },
+    {
       "_file": "leadership-in-focus.json",
       "slug": "leadership-in-focus",
       "title": "Leadership in Focus: Capturing the Essence of The Platoon Sergeant",

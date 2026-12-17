@@ -131,7 +131,7 @@ const sync = () => {
   const { site, about, hero, journal, press, stories, pages } = bundle;
   const ogImageUrl = toAbsoluteUrl(site.ogImage || hero.image);
   const portraitUrl = toAbsoluteUrl(site.portraitImage || about.portrait);
-  const dvidsStat = (hero.stats || []).find((s) => /dvids/i.test(s.label))?.value || '483';
+  const dvidsStat = (hero.stats || []).find((s) => /dvids/i.test(s.label))?.value || '583';
   const publishedPosts = (journal.posts || []).filter((p) => p.published !== false);
   const publishedStories = (stories.items || []).filter((s) => s.published !== false && !s.hidden);
 
