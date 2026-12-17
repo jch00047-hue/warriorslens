@@ -27,16 +27,21 @@ const categorizePublication = (pub, explicit) => {
     t.includes("coast guard") ||
     t.includes("joint base") ||
     t.includes("darnall") ||
-    t.includes("ohio national guard")
+    t.includes("ohio national guard") ||
+    t.includes("u.s. army") ||
+    t.includes("fort hood media center")
   ) {
     return "DoD / Official";
   }
   if (
     t.includes("stripes") ||
     t.includes("military times") ||
+    t.includes("army times") ||
     t.includes("air force times") ||
     t.includes("newsweek") ||
     t.includes("national review") ||
+    t.includes("reason") ||
+    t.includes("wilson center") ||
     t.includes("washington institute") ||
     t.includes("middle east institute") ||
     t.includes("breaking defense") ||
@@ -51,7 +56,8 @@ const categorizePublication = (pub, explicit) => {
     t.includes("izvestia") ||
     t.includes("πτήση") ||
     t.includes("ir-ia") ||
-    t.includes("all arab")
+    t.includes("all arab") ||
+    t.includes("all israel")
   ) {
     return "International";
   }
